@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% set c = t.contact %}
+{% block main %}
+{{ page_hero(c.h1, c.lead, t.nav.contact) }}
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="card reveal">
+      <h2 style="font-size:2rem">{{ c.info_title }}</h2>
+      <ul class="cinfo">
+        <li><div class="ic">{{ icon('pin')|safe }}</div><div><b>{{ c.address_l }}</b><span>{{ company.address_html|safe }}</span></div></li>
+        <li><div class="ic">{{ icon('phone')|safe }}</div><div><b>{{ c.phone_l }}</b><a href="tel:{{ company.tel_e164 }}">{{ company.tel }}</a></div></li>
+        <li><div class="ic">{{ icon('whatsapp')|safe }}</div><div><b>{{ c.wa_l }}</b><a href="{{ wa_link }}" target="_blank" rel="noopener">{{ company.mobile }}</a></div></li>
+        <li><div class="ic">{{ icon('mail')|safe }}</div><div><b>{{ c.email_l }}</b><a href="mailto:{{ company.email }}">{{ company.email }}</a></div></li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <h2 style="font-size:2rem">{{ c.form_title }}</h2>
+      <p class="note" style="margin-bottom:20px">{{ c.form_text }}</p>
+      <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}">
+        <div class="row">
+          <div><label for="f-name">{{ c.f_name }}</label><input id="f-name" name="{{ c.f_name }}" required autocomplete="name"></div>
+          <div><label for="f-company">{{ c.f_company }}</label><input id="f-company" name="{{ c.f_company }}" autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div><label for="f-phone">{{ c.f_phone }}</label><input id="f-phone" name="{{ c.f_phone }}" type="tel" autocomplete="tel"></div>
+          <div><label for="f-email">{{ c.f_email }}</label><input id="f-email" name="{{ c.f_email }}" type="email" autocomplete="email"></div>
+        </div>
+        <label for="f-interest">{{ c.f_interest }}</label>
+        <select id="f-interest" name="{{ c.f_interest }}">
+          {% for i in c.f_interests %}<option>{{ i }}</option>{% endfor %}
+        </select>
+        <label for="f-message">{{ c.f_message }}</label>
+        <textarea id="f-message" name="{{ c.f_message }}"></textarea>
+        <div class="btn-row">
+          <button class="btn btn--wa" type="submit" data-via="wa">{{ icon('whatsapp')|safe }} {{ c.f_send_wa }}</button>
+          <button class="btn btn--navy" type="submit" data-via="email">{{ icon('mail')|safe }} {{ c.f_send_email }}</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="container" style="margin-top:32px">
+    <iframe class="map" title="{{ c.map_title }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lorong+Sena+Jaya+1,+Taman+Sena+Jaya,+13200+Kepala+Batas,+Pulau+Pinang&output=embed"></iframe>
+  </div>
+</section>
+{% endblock %}

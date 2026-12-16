@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% set p = t.projects %}
+{% block main %}
+{{ page_hero(p.h1, p.lead, t.nav.projects) }}
+
+<section class="section">
+  <div class="container">
+    <div class="notice">{{ icon('info')|safe }}<div>{{ p.notice }}</div></div>
+    <div class="stats" style="margin-bottom:64px">
+      {% for s in p.stats %}<div class="stat reveal"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}
+    </div>
+    {% for c in p.cats %}
+    {% set outer = loop %}
+    <div class="cat">
+      <div class="cat-head">
+        <div class="ico-circle"{% if outer.index is even %} style="background:linear-gradient(135deg,#0A43A8,#082C63)"{% endif %}>{{ icon(c[0])|safe }}</div>
+        <div><h2>{{ c[1] }}</h2><p>{{ c[2] }}</p></div>
+      </div>
+      <div class="grid {% if c[3]|length == 3 %}g-3{% else %}g-2{% endif %}">
+        {% for pr in c[3] %}
+        <article class="proj reveal{% if outer.index is even %} navy{% endif %}">
+          <div class="meta">{% for m in pr[3] %}<span>{{ m|safe }}</span>{% endfor %}</div>
+          <h3>{{ pr[1]|safe }}</h3>
+          <div class="client">{{ p.client_label }}: {{ pr[2]|safe }}</div>
+          <p>{{ pr[4]|safe }}</p>
+          <ul>{% for x in pr[5] %}<li>{{ x|safe }}</li>{% endfor %}</ul>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

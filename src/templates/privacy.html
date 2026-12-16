@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% block main %}
+{{ page_hero(t.privacy.h1, '', t.ui.privacy) }}
+<section class="section"><div class="container legal" style="max-width:860px">{{ t.privacy.body|safe }}</div></section>
+{% endblock %}

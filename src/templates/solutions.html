@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero, underline with context %}
+{% set s = t.solutions %}
+{% block main %}
+{{ page_hero(s.h1, s.lead, t.nav.solutions) }}
+
+<section class="section">
+  <div class="container grid g-3">
+    {% for sv in s.services %}
+    <article class="tcard reveal" id="s{{ loop.index }}">
+      <div class="tcard-head {{ sv[1] }}">{{ icon(sv[0])|safe }}<h3>{{ sv[2] }}</h3></div>
+      <div class="tcard-body">
+        <p>{{ sv[3] }}</p>
+        <ul>{% for x in sv[4] %}<li>{{ icon('tick')|safe }}<span>{{ x|safe }}</span></li>{% endfor %}</ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ s.products_eyebrow }}</span><h2>{{ s.products_title|safe }}</h2>{{ underline() }}<p class="lead" style="margin-top:14px">{{ s.products_text }}</p></div>
+    <div class="grid g-3">
+      {% for p in s.products %}
+      <div class="card center reveal"><div class="ico-circle {{ loop.cycle('', 'navy', 'cyan') }}">{{ icon(p[0])|safe }}</div><h3>{{ p[1] }}</h3><p>{{ p[2] }}</p><span class="bar"></span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ s.sectors_eyebrow }}</span><h2>{{ s.sectors_title|safe }}</h2>{{ underline() }}</div>
+    <ul class="pill-list" style="justify-content:center">
+      {% for x in s.sectors %}<li>{{ x }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--soft section--tight">
+  <div class="container split split--rev">
+    <div class="reveal">
+      <div class="offer-badge"><div><small>{{ t.ehc.offer_from }}</small><div class="price">{{ t.ehc.offer_price }}</div></div><small>{{ t.ehc.offer_note|safe }}</small></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">{{ t.home.ehc_eyebrow }}</span>
+      <h2>{{ t.home.ehc_title|safe }}</h2>
+      <a class="btn btn--green" href="{{ link('health_check') }}">{{ t.home.ehc_btn }} {{ icon('arrow')|safe }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

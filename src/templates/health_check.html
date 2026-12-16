@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero, underline with context %}
+{% set e = t.ehc %}
+{% block main %}
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / {{ t.nav.health_check }}</div>
+    <h1>{{ e.h1|safe }}</h1>
+    <p class="lead">{{ e.lead }}</p>
+    <div class="offer-badge"><div><small>{{ e.offer_from }}</small><div class="price">{{ e.offer_price }}</div></div><small>{{ e.offer_note|safe }}</small></div>
+    <div class="btn-row">
+      <a class="btn btn--green" href="{{ link('contact') }}?interest=0">{{ e.btn_book }} {{ icon('arrow')|safe }}</a>
+      <a class="btn btn--wa" href="{{ wa_link_ehc }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
+    </div>
+  </div>
+  {% from "_macros.html" import wave %}{{ wave() }}
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.areas_eyebrow }}</span><h2>{{ e.areas_title|safe }}</h2>{{ underline() }}</div>
+    <div class="areas">
+      {% for a in e.areas %}<div class="area reveal"><div class="n">{{ loop.index }}</div><div><h3>{{ a[0] }}</h3><p>{{ a[1] }}</p></div></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="packages">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.pk_eyebrow }}</span><h2>{{ e.pk_title|safe }}</h2>{{ underline() }}<p class="lead" style="margin-top:14px">{{ e.pk_text }}</p></div>
+    <div class="grid g-3">
+      {% for p in e.packages %}
+      <div class="pkg reveal{% if loop.first %} featured{% endif %}">
+        <div class="pkg-head">{% if p[3] %}<span class="ribbon">{{ p[3] }}</span>{% endif %}<div class="tag">{{ p[0] }}</div><h3>{{ p[1]|safe }}</h3><div class="price">{{ p[2] }}</div></div>
+        <div class="pkg-body">
+          <p>{{ p[4] }}</p>
+          <ul>{% for x in p[5] %}<li>{{ icon('tick')|safe }}<span>{{ x }}</span></li>{% endfor %}</ul>
+          <a class="btn {% if loop.first %}btn--green{% else %}btn--outline{% endif %}" href="{{ link('contact') }}?interest={{ loop.index0 }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="note center" style="margin-top:20px">* {{ e.pk_note }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.deliv_eyebrow }}</span><h2>{{ e.deliv_title|safe }}</h2>{{ underline() }}</div>
+    <div class="deliv">
+      {% for d in e.deliverables %}<div class="reveal">{{ icon(d[0])|safe }}{{ d[1] }}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.j_eyebrow }}</span><h2>{{ e.j_title|safe }}</h2>{{ underline() }}</div>
+    <div class="journey">
+      {% for j in e.journey %}<div class="step reveal"><span class="phase">{{ j[0] }}</span><div class="n">{{ loop.index }}</div><h3>{{ j[1] }}</h3><p>{{ j[2] }}</p></div>{% endfor %}
+    </div>
+    <div class="timeline">
+      {% for x in e.timeline %}<div><b>{{ x[0]|safe }}</b><span>{{ x[1] }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:860px">
+    <div class="sec-head"><h2>{{ e.faq_title|safe }}</h2>{{ underline() }}</div>
+    <div class="faq">
+      {% for q in e.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

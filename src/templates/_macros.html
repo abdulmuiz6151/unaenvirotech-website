@@ -1,0 +1,40 @@
+{% macro wave() -%}
+<svg class="wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 70 C 240 140, 520 10, 820 60 S 1260 120, 1440 40 L1440 140 L0 140Z" fill="#0A43A8" opacity=".9"/>
+  <path d="M0 95 C 300 150, 560 40, 860 82 S 1280 130, 1440 70 L1440 140 L0 140Z" fill="#078C45"/>
+  <path d="M0 112 C 320 150, 600 80, 900 104 S 1300 140, 1440 100 L1440 140 L0 140Z" fill="#39A935" opacity=".85"/>
+  <path d="M0 124 C 340 150, 640 108, 940 122 S 1320 146, 1440 124 L1440 140 L0 140Z" fill="#fff"/>
+</svg>
+{%- endmacro %}
+
+{% macro page_hero(title, lead, crumb) -%}
+<section class="page-hero">
+  <svg class="leaf-deco" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+  <div class="container">
+    <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / {{ crumb }}</div>
+    <h1>{{ title|safe }}</h1>
+    <p class="lead">{{ lead|safe }}</p>
+  </div>
+  {{ wave() }}
+</section>
+{%- endmacro %}
+
+{% macro values_band(title) -%}
+<section class="values">
+  <div class="container">
+    <h2>{{ title|safe }}</h2>
+    <div class="values-grid">
+      {% for v in t['values'] %}
+      <div class="value reveal">
+        <div class="letter">{{ v[0] }}</div>
+        <div><h3>{{ v[1] }}</h3><p>{{ v[2] }}</p></div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro underline() -%}
+<svg class="underline" viewBox="0 0 120 10" aria-hidden="true"><path d="M2 7 C 30 2, 70 2, 118 5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+{%- endmacro %}

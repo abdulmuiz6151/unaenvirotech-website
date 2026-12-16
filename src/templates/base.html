@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="{{ t.html_lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ meta.title }}</title>
+<meta name="description" content="{{ meta.description }}">
+<link rel="canonical" href="{{ canonical }}">
+{% for alt in alternates %}<link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}">
+{% endfor %}<meta name="theme-color" content="#0B2F73">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UNA Envirotech">
+<meta property="og:title" content="{{ meta.title }}">
+<meta property="og:description" content="{{ meta.description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site_url }}/assets/img/og-image.jpg">
+<meta property="og:locale" content="{{ t.html_lang | replace('-', '_') }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ root }}favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{{ root }}assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
+<script type="application/ld+json">{{ org_jsonld }}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{ t.ui.skip }}</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ link('home') }}" aria-label="UNA Envirotech – {{ t.nav.home }}">
+      <img src="{{ root }}assets/img/logo-una.png" alt="UNA Envirotech" width="720" height="226">
+      <span class="brand-tag">Innovating <b>Green</b> Solution</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      {% for key in ['home','about','solutions','health_check','projects','contact'] %}
+      <a href="{{ link(key) }}"{% if key == page %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
+      {% endfor %}
+      <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="navigation" aria-label="Language">
+        {% for l in languages %}<a href="{{ lang_link(l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == t.lang %} class="active" aria-current="true"{% endif %}>{{ l.label }}</a>{% endfor %}
+      </div>
+      <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
+      <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="{{ t.ui.menu }}">{{ icon('menu')|safe }}</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+{% if page != 'contact' and page != '404' %}
+<section class="cta">
+  <div class="cta-bg"><picture><source srcset="{{ root }}assets/img/cta.webp" type="image/webp"><img src="{{ root }}assets/img/cta.jpg" alt="" loading="lazy" width="1600" height="654"></picture></div>
+  <div class="container cta-inner">
+    <h2>{{ t.ui.cta_title_1 }}<br>{{ t.ui.cta_title_2 }} <span class="script">{{ t.ui.cta_title_script }}</span></h2>
+    <div class="cta-right">
+      <p>{{ t.ui.cta_text }}</p>
+      <div class="btn-row">
+        <a class="btn btn--white" href="{{ link('contact') }}">{{ t.ui.contact_today }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--wa" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <img src="{{ root }}assets/img/logo-una-white.png" alt="UNA Envirotech" width="720" height="226" loading="lazy">
+      <div class="ftag">Innovating Green Solution</div>
+      <p>{{ t.ui.footer_about }}</p>
+    </div>
+    <div>
+      <h4>{{ t.ui.quick_links }}</h4>
+      <ul class="flinks">
+        {% for key in ['home','about','solutions','health_check','projects','contact'] %}<li><a href="{{ link(key) }}">{{ t.nav[key] }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h4>{{ t.ui.our_solutions }}</h4>
+      <ul class="flinks">
+        {% for s in t.solutions.services %}<li><a href="{{ link('solutions') }}#s{{ loop.index }}">{{ s[2] }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h4>{{ t.ui.contact }}</h4>
+      <ul class="fcontact">
+        <li>{{ icon('pin')|safe }}<span>{{ company.address_html|safe }}</span></li>
+        <li>{{ icon('phone')|safe }}<span><a href="tel:{{ company.tel_e164 }}">{{ company.tel }}</a> &middot; <a href="tel:{{ company.mobile_e164 }}">{{ company.mobile }}</a></span></li>
+        <li>{{ icon('mail')|safe }}<a href="mailto:{{ company.email }}">{{ company.email }}</a></li>
+        <li>{{ icon('globe')|safe }}<a href="{{ link('home') }}">www.unaenvirotech.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-pillars container">{{ t.ui.pillars|join('<span>&bull;</span>')|safe }}</div>
+  <div class="container footer-bottom">
+    <div>&copy; {{ year }} <b>UNA ENVIROTECH SDN. BHD.</b> ({{ t.ui.reg }} {{ company.reg }}). {{ t.ui.all_rights }}</div>
+    <div><a href="{{ link('privacy') }}">{{ t.ui.privacy }}</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="{{ wa_link }}" target="_blank" rel="noopener" aria-label="{{ t.ui.whatsapp_us }}">{{ icon('whatsapp')|safe }}</a>
+<script src="{{ root }}assets/js/main.js?v={{ version }}" defer></script>
+</body>
+</html>

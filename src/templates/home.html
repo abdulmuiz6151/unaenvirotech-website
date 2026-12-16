@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave, values_band, underline with context %}
+{% set h = t.home %}
+{% block main %}
+<section class="hero">
+  <div class="hero-bg"><picture><source srcset="{{ root }}assets/img/hero.webp" type="image/webp"><img src="{{ root }}assets/img/hero.jpg" alt="UNA Envirotech engineers at a wastewater treatment plant" width="1983" height="793" fetchpriority="high"></picture></div>
+  <div class="container">
+    <div class="hero-copy">
+      <h1>{{ h.hero_h1_a }} <span class="hl-green">{{ h.hero_h1_b }}</span></h1>
+      <p class="sub">{{ h.hero_sub|safe }}</p>
+      <p class="desc">{{ h.hero_desc }}</p>
+      <div class="btn-row">
+        <a class="btn btn--green" href="{{ link('solutions') }}">{{ h.hero_btn1 }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--outline" href="{{ link('contact') }}">{{ h.hero_btn2 }} {{ icon('arrow')|safe }}</a>
+      </div>
+    </div>
+  </div>
+  {{ wave() }}
+</section>
+
+<section class="strip">
+  <div class="container">
+    <div class="strip-card">
+      {% for s in h.strip %}
+      <div class="strip-item"><div class="ico">{{ icon(s[0])|safe }}</div><h3>{{ s[1] }}</h3></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">{{ h.who_eyebrow }}</span>
+      <h2>{{ h.who_title|safe }}</h2>
+      <p>{{ h.who_text }}</p>
+      <ul class="checks">
+        {% for c in h.who_checks %}<li>{{ icon('check')|safe }}{{ c }}</li>{% endfor %}
+      </ul>
+      <a class="btn btn--navy" href="{{ link('about') }}">{{ h.who_btn }} {{ icon('arrow')|safe }}</a>
+    </div>
+    <div class="reveal">
+      <picture><source srcset="{{ root }}assets/img/who-we-are.webp" type="image/webp"><img src="{{ root }}assets/img/who-we-are.jpg" alt="{{ h.who_img_alt }}" width="1100" height="733" loading="lazy"></picture>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">{{ h.sol_eyebrow }}</span>
+      <h2>{{ h.sol_title|safe }}</h2>
+      {{ underline() }}
+    </div>
+    <div class="grid g-6">
+      {% for s in h.solutions %}
+      <a class="card center reveal" href="{{ link('solutions') }}" style="text-decoration:none">
+        <div class="ico-circle {{ s[1] }}">{{ icon(s[0])|safe }}</div>
+        <h3>{{ s[2] }}</h3>
+        <p>{{ s[3] }}</p>
+        <span class="bar"></span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ values_band(h.values_title) }}
+
+<section class="section">
+  <div class="container split split--rev">
+    <div class="reveal">
+      <div class="card" style="padding:36px">
+        <span class="eyebrow">UNA Environmental Health Check&trade;</span>
+        <div class="offer-badge"><div><small>{{ t.ehc.offer_from }}</small><div class="price">{{ t.ehc.offer_price }}</div></div><small>{{ t.ehc.offer_note|safe }}</small></div>
+        <ul class="checks checks--one">
+          {% for p in h.ehc_points %}<li>{{ icon('check')|safe }}{{ p }}</li>{% endfor %}
+        </ul>
+        <a class="btn btn--green" href="{{ link('health_check') }}">{{ h.ehc_btn }} {{ icon('arrow')|safe }}</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">{{ h.ehc_eyebrow }}</span>
+      <h2>{{ h.ehc_title|safe }}</h2>
+      <p class="lead">{{ h.ehc_text|safe }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight section--soft">
+  <div class="container">
+    <div class="industries">
+      <div class="intro">
+        <h2>{{ h.ind_title }}</h2>
+        <p>{{ h.ind_text }}</p>
+        <a class="btn btn--outline" href="{{ link('solutions') }}" style="padding:9px 18px;font-size:.85rem">{{ h.ind_btn }} {{ icon('arrow')|safe }}</a>
+      </div>
+      {% for i in h.industries %}<div class="ind">{{ icon(i[0])|safe }}<span>{{ i[1] }}</span></div>{% endfor %}
+    </div>
+    <div class="why">
+      {% for w in h.why %}<div>{{ icon(w[0])|safe }}<span>{{ w[1] }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

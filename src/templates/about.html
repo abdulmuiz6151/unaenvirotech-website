@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero, values_band, underline with context %}
+{% set a = t.about %}
+{% block main %}
+{{ page_hero(a.h1, a.lead, t.nav.about) }}
+
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">{{ a.story_eyebrow }}</span>
+      <h2>{{ a.story_title }}</h2>
+      {% for p in a.story %}<p>{{ p }}</p>{% endfor %}
+      <ul class="pill-list" style="margin-top:22px">
+        {% for f in a.facts %}<li>{{ f[1] }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="reveal">
+      <picture><source srcset="{{ root }}assets/img/who-we-are.webp" type="image/webp"><img src="{{ root }}assets/img/who-we-are.jpg" alt="{{ t.home.who_img_alt }}" width="1100" height="733" loading="lazy"></picture>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft section--tight">
+  <div class="container vm">
+    <div class="card reveal"><div class="ico-circle">{{ icon('target')|safe }}</div><h3>{{ a.vm_vision_t }}</h3><p>{{ a.vm_vision }}</p></div>
+    <div class="card reveal"><div class="ico-circle navy">{{ icon('leaf')|safe }}</div><h3>{{ a.vm_mission_t }}</h3><p>{{ a.vm_mission }}</p></div>
+  </div>
+</section>
+
+{{ values_band(t.home.values_title) }}
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ a.journey_eyebrow }}</span><h2>{{ a.journey_title|safe }}</h2>{{ underline() }}</div>
+    <div class="journey4">
+      {% for j in a.journey %}
+      <div class="card reveal"><div class="k">0{{ loop.index }} &middot; {{ j[0] }}</div><h3>{{ j[1]|safe }}</h3><p>{{ j[2] }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ a.roadmap_eyebrow }}</span><h2>{{ a.roadmap_title|safe }}</h2>{{ underline() }}</div>
+    <div class="roadmap">
+      {% for r in a.roadmap %}<div class="rm reveal"><div class="dot">{{ r[0] }}</div><div><h3>{{ r[1] }}</h3><p>{{ r[2] }}</p></div></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ a.lead_eyebrow }}</span><h2>{{ a.lead_title|safe }}</h2>{{ underline() }}</div>
+    <div class="grid g-2">
+      {% for l in a.leaders %}
+      <div class="card leader reveal">
+        <div class="avatar">{{ l[0] }}</div>
+        <div><h3>{{ l[1] }}</h3><div class="role">{{ l[2] }}</div><p>{{ l[3] }}</p><ul>{% for x in l[4] %}<li>{{ x|safe }}</li>{% endfor %}</ul></div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

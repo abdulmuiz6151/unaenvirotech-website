@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% block main %}
+{{ page_hero(t.notfound.h1, t.notfound.lead, '404') }}
+<section class="section center"><a class="btn btn--green" href="{{ link('home') }}">{{ t.notfound.btn }} {{ icon('arrow')|safe }}</a></section>
+{% endblock %}

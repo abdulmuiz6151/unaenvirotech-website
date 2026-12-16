@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Build the UNA Envirotech static website.
+
+Content lives in src/content/<lang>.json, layout in src/templates/.
+Run:  python3 build.py     -> writes the finished site into docs/ (served by GitHub Pages)
+
+To add a language (e.g. Chinese or Tamil): copy src/content/en.json to zh.json / ta.json,
+translate the text, and add it to LANGUAGES below.
+"""
+import json
+import shutil
+import datetime
+from pathlib import Path
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+import sys
+sys.path.insert(0, str(Path(__file__).parent / "src"))
+from icons import icon  # noqa: E402
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "docs"
+SITE_URL = "https://www.unaenvirotech.com"
+
+# First language is the default and lives at the site root; others live under /<code>/
+LANGUAGES = [
+    {"code": "en", "label": "EN", "hreflang": "en"},
+    {"code": "ms", "label": "BM", "hreflang": "ms"},
+    # {"code": "zh", "label": "中文", "hreflang": "zh"},
+    # {"code": "ta", "label": "தமிழ்", "hreflang": "ta"},
+]
+
+# page key -> (template, url path relative to language root, content key for <title>/<meta>)
+PAGES = {
+    "home": ("home.html", "", "home"),
+    "about": ("about.html", "about/", "about"),
+    "solutions": ("solutions.html", "solutions/", "solutions"),
+    "health_check": ("health_check.html", "health-check/", "ehc"),
+    "projects": ("projects.html", "projects/", "projects"),
+    "contact": ("contact.html", "contact/", "contact"),
+    "privacy": ("privacy.html", "privacy/", "privacy"),
+}
+
+COMPANY = {
+    "name": "UNA Envirotech Sdn. Bhd.",
+    "reg": "202601036775 (1698870-W)",
+    "address_html": "No. 29, Lorong Sena Jaya 1,<br>Taman Sena Jaya, 13200 Kepala Batas,<br>Pulau Pinang, Malaysia",
+    "tel": "04-518 4947",
+    "tel_e164": "+6045184947",
+    "mobile": "011-1211 8547",
+    "mobile_e164": "+601112118547",
+    "wa_number": "601112118547",
+    "email": "info@unaenvirotech.com",
+}
+
+
+def lang_prefix(code):
+    return "" if code == LANGUAGES[0]["code"] else code + "/"
+
+
+def org_jsonld():
+    data = {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "UNA Envirotech Sdn. Bhd.",
+        "alternateName": "UNA Envirotech",
+        "slogan": "Innovating Green Solution",
+        "url": SITE_URL + "/",
+        "logo": SITE_URL + "/assets/img/icon-512.png",
+        "image": SITE_URL + "/assets/img/og-image.jpg",
+        "email": COMPANY["email"],
+        "telephone": COMPANY["tel_e164"],
+        "identifier": "202601036775",
+        "foundingDate": "2026-09-10",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No. 29, Lorong Sena Jaya 1, Taman Sena Jaya",
+            "addressLocality": "Kepala Batas",
+            "postalCode": "13200",
+            "addressRegion": "Pulau Pinang",
+            "addressCountry": "MY",
+        },
+        "areaServed": "MY",
+        "knowsAbout": ["Environmental consultancy", "Wastewater treatment", "Air pollution control",
+                        "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring"],
+    }
+    return json.dumps(data, ensure_ascii=False)
+
+
+def build():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(ROOT / "assets", OUT / "assets")
+    for f in ["favicon.png", "favicon.ico"]:
+        shutil.copy(ROOT / f, OUT / f)
+
+    env = Environment(loader=FileSystemLoader(ROOT / "src" / "templates"),
+                      autoescape=select_autoescape(["html"]))
+    version = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M")
+    year = datetime.date.today().year
+    sitemap = []
+
+    for L in LANGUAGES:
+        t = json.loads((ROOT / "src" / "content" / f"{L['code']}.json").read_text(encoding="utf-8"))
+        for key, (tpl, path, meta_key) in list(PAGES.items()) + [("404", ("404.html", "404.html", "notfound"))]:
+            if key == "404" and L is not LANGUAGES[0]:
+                continue
+            rel = lang_prefix(L["code"]) + path            # e.g. "ms/about/"
+            out_file = OUT / (rel if rel.endswith(".html") else rel + "index.html")
+            depth = 0 if key == "404" else rel.count("/")
+            root = "../" * depth if key != "404" else "/"
+
+            def link(k, _L=L, _root=root):
+                return _root + lang_prefix(_L["code"]) + PAGES[k][1]
+
+            def lang_link(code, _key=key, _root=root):
+                p = PAGES.get(_key, ("", "", ""))[1]
+                return _root + lang_prefix(code) + p
+
+            canonical = SITE_URL + "/" + rel
+            alternates = []
+            if key in PAGES:
+                for A in LANGUAGES:
+                    alternates.append({"hreflang": A["hreflang"], "href": SITE_URL + "/" + lang_prefix(A["code"]) + path})
+                alternates.append({"hreflang": "x-default", "href": SITE_URL + "/" + path})
+                sitemap.append((canonical, alternates))
+
+            wa_text = t["contact"]["f_intro"]
+            html = env.get_template(tpl).render(
+                t=t, page=key, meta=t[meta_key], root=root, link=link, lang_link=lang_link,
+                languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
+                company=COMPANY, icon=icon, version=version, year=year, org_jsonld=org_jsonld(),
+                wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),
+                wa_link_ehc=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text + " (Environmental Health Check)"),
+            )
+            out_file.parent.mkdir(parents=True, exist_ok=True)
+            out_file.write_text(html, encoding="utf-8")
+
+    # sitemap.xml with hreflang alternates
+    today = datetime.date.today().isoformat()
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for loc, alts in sitemap:
+        xml.append(f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod>")
+        for a in alts:
+            xml.append(f'    <xhtml:link rel="alternate" hreflang="{a["hreflang"]}" href="{a["href"]}"/>')
+        xml.append("  </url>")
+    xml.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    # Custom domain: uncomment once DNS points to GitHub Pages
+    cname = ROOT / "CNAME"
+    if cname.exists():
+        shutil.copy(cname, OUT / "CNAME")
+    print(f"Built {len(sitemap)} pages into {OUT}/")
+
+
+def quote(s):
+    from urllib.parse import quote as q
+    return q(s)
+
+
+if __name__ == "__main__":
+    build()
