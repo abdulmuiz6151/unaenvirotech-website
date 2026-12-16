@@ -50,6 +50,7 @@ COMPANY = {
     "mobile_e164": "+601112118547",
     "wa_number": "601112118547",
     "email": "info@unaenvirotech.com",
+    "linkedin": "https://www.linkedin.com/company/143883030/",
 }
 
 
@@ -80,6 +81,7 @@ def org_jsonld():
             "addressCountry": "MY",
         },
         "areaServed": "MY",
+        "sameAs": [COMPANY["linkedin"]],
         "knowsAbout": ["Environmental consultancy", "Wastewater treatment", "Air pollution control",
                         "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring"],
     }
