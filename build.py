@@ -85,7 +85,7 @@ def org_jsonld():
         "knowsAbout": ["Environmental consultancy", "Wastewater treatment", "Air pollution control",
                         "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring"],
     }
-    return json.dumps(data, ensure_ascii=False)
+    return data
 
 
 def build():

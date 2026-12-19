@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
-<script type="application/ld+json">{{ org_jsonld }}</script>
+<script type="application/ld+json">{{ org_jsonld|tojson }}</script>
 </head>
 <body>
 <a class="skip" href="#main">{{ t.ui.skip }}</a>

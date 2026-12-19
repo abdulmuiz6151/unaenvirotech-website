@@ -7,18 +7,20 @@
       var open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    nav.parentElement.classList.add('menu-ready');
   }
 
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (e.isIntersecting) { e.target.classList.remove('pending'); io.unobserve(e.target); }
       });
     }, { rootMargin: '0px 0px -40px 0px' });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
+    items.forEach(function (el) {
+      io.observe(el);
+      el.classList.add('pending');
+    });
   }
 
   var form = document.getElementById('enquiry');
@@ -45,5 +47,7 @@
         window.open('https://wa.me/' + form.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
       }
     });
+    // Prevent default GET submission of personal details if JS fails to load.
+    document.getElementById('enquiry-panel').hidden = false;
   }
 })();

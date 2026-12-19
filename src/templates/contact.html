@@ -16,7 +16,7 @@
         <li><div class="ic">{{ icon('linkedin')|safe }}</div><div><b>LinkedIn</b><a href="{{ company.linkedin }}" target="_blank" rel="noopener">UNA Envirotech Sdn Bhd</a></div></li>
       </ul>
     </div>
-    <div class="card reveal">
+    <div class="card reveal" id="enquiry-panel" hidden>
       <h2 style="font-size:2rem">{{ c.form_title }}</h2>
       <p class="note" style="margin-bottom:20px">{{ c.form_text }}</p>
       <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}">
