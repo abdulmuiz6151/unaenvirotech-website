@@ -2,7 +2,8 @@
 {% from "_macros.html" import page_hero, underline with context %}
 {% set e = t.ehc %}
 {% block main %}
-<section class="page-hero">
+<section class="page-hero has-img">
+  <div class="ph-img" aria-hidden="true"><img src="{{ root }}assets/img/ph-team.webp" alt=""></div>
   <div class="container">
     <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / {{ t.nav.health_check }}</div>
     <h1>{{ e.h1|safe }}</h1>

@@ -3,7 +3,7 @@
 {% set h = t.home %}
 {% block main %}
 <section class="hero">
-  <div class="hero-bg"><picture><source srcset="{{ root }}assets/img/hero.webp" type="image/webp"><img src="{{ root }}assets/img/hero.jpg" alt="UNA Envirotech engineers at a wastewater treatment plant" width="1983" height="793" fetchpriority="high"></picture></div>
+  <div class="hero-bg"><picture><source srcset="{{ root }}assets/img/hero.webp" type="image/webp"><img src="{{ root }}assets/img/hero.jpg" alt="UNA Envirotech engineers at a wastewater treatment plant" width="1800" height="1240" fetchpriority="high"></picture></div>
   <div class="container">
     <div class="hero-copy">
       <h1>{{ h.hero_h1_a }} <span class="hl-green">{{ h.hero_h1_b }}</span></h1>
@@ -40,7 +40,7 @@
       <a class="btn btn--navy" href="{{ link('about') }}">{{ h.who_btn }} {{ icon('arrow')|safe }}</a>
     </div>
     <div class="reveal">
-      <picture><source srcset="{{ root }}assets/img/who-we-are.webp" type="image/webp"><img src="{{ root }}assets/img/who-we-are.jpg" alt="{{ h.who_img_alt }}" width="1100" height="733" loading="lazy"></picture>
+      <div class="blend-wrap"><img class="blend-img" src="{{ root }}assets/img/who-we-are-blend.webp" alt="{{ h.who_img_alt }}" width="700" height="600" loading="lazy"></div>
     </div>
   </div>
 </section>
