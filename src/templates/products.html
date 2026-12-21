@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero, underline with context %}
+{% set p = t.products %}
+{% block main %}
+{{ page_hero(p.h1, p.lead, p.crumb) }}
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ p.eyebrow }}</span><h2>{{ p.grid_title|safe }}</h2>{{ underline() }}<p class="lead" style="margin-top:14px">{{ p.grid_text }}</p></div>
+    <div class="prod-grid">
+      {% for k in p.order %}{% set c = p.cats[k] %}
+      <a class="prod-card reveal" href="{{ link(k) }}">
+        <div class="prod-visual {{ p.colors[k] }}">{{ icon(p.icons[k])|safe }}{% if c.soon %}<span class="soon">{{ p.coming_soon }}</span>{% endif %}</div>
+        <div class="prod-body">
+          <h3>{{ c.name }}</h3>
+          <p>{{ c.short }}</p>
+          <span class="prod-link">{{ p.view }} {{ icon('arrow')|safe }}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ p.why_eyebrow }}</span><h2>{{ p.why_title|safe }}</h2>{{ underline() }}</div>
+    <div class="grid g-4">
+      {% for w in p.why %}
+      <div class="card center reveal"><div class="ico-circle {{ loop.cycle('', 'navy', 'cyan', 'amber') }}">{{ icon(w[0])|safe }}</div><h3>{{ w[1] }}</h3><p>{{ w[2] }}</p><span class="bar"></span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ p.how_eyebrow }}</span><h2>{{ p.how_title|safe }}</h2>{{ underline() }}</div>
+    <div class="journey">
+      {% for h in p.how %}<div class="step reveal"><div class="n">{{ loop.index }}</div><h3>{{ h[0] }}</h3><p>{{ h[1] }}</p></div>{% endfor %}
+    </div>
+    <p class="buyers-note">{{ icon('info')|safe }}<span>{{ p.buyers_note }}</span></p>
+    <div class="btn-row center" style="justify-content:center;margin-top:24px">
+      <a class="btn btn--green" href="{{ link('contact') }}?interest=7">{{ p.quote_btn }} {{ icon('arrow')|safe }}</a>
+      <a class="btn btn--wa" href="https://wa.me/{{ company.wa_number }}?text={{ (p.wa_text ~ ' ...')|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

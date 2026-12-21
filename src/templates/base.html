@@ -33,8 +33,8 @@
       <span class="brand-tag">Innovating <b>Green</b> Solution</span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
-      {% for key in ['home','about','solutions','health_check','projects','contact'] %}
-      <a href="{{ link(key) }}"{% if key == page %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
+      {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}
+      <a href="{{ link(key) }}"{% if key == page or (key == 'products' and page.startswith('prod_')) %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
       {% endfor %}
       <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
     </nav>
@@ -78,7 +78,7 @@
     <div>
       <h4>{{ t.ui.quick_links }}</h4>
       <ul class="flinks">
-        {% for key in ['home','about','solutions','health_check','projects','contact'] %}<li><a href="{{ link(key) }}">{{ t.nav[key] }}</a></li>{% endfor %}
+        {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}<li><a href="{{ link(key) }}">{{ t.nav[key] }}</a></li>{% endfor %}
       </ul>
     </div>
     <div>

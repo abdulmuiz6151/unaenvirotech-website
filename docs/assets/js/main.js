@@ -28,6 +28,11 @@
     var sel = form.querySelector('select');
     var m = /[?&]interest=(\d+)/.exec(location.search);
     if (m && sel && sel.options[+m[1]]) sel.selectedIndex = +m[1];
+    var pm = /[?&]product=([^&]*)/.exec(location.search);
+    var msg = form.querySelector('textarea');
+    if (pm && msg && !msg.value) {
+      try { msg.value = form.getAttribute('data-quote') + ' ' + decodeURIComponent(pm[1].replace(/\+/g, ' ')).slice(0, 80) + '.'; } catch (e) {}
+    }
     var via = 'wa';
     form.querySelectorAll('button[type=submit]').forEach(function (b) {
       b.addEventListener('click', function () { via = b.getAttribute('data-via'); });

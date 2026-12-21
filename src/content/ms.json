@@ -27,7 +27,7 @@
   "nav": {
     "home": "Utama",
     "about": "Tentang Kami",
-    "solutions": "Penyelesaian",
+    "solutions": "Penyelesaian", "products": "Produk",
     "health_check": "Pemeriksaan Kesihatan",
     "projects": "Projek",
     "contact": "Hubungi"
@@ -157,6 +157,7 @@
     "products_eyebrow": "Produk & Teknologi",
     "products_title": "Produk <span class=\"script\">Alam Sekitar</span>",
     "products_text": "Selain perkhidmatan, kami membekalkan produk alam sekitar yang praktikal untuk tapak industri, dan membangunkan teknologi sendiri hasil penyelidikan.",
+    "products_btn": "Lihat Semua Produk",
     "products": [
       ["box", "Penyerap Industri", "Penyerap minyak dan bahan kimia untuk pengemasan harian dan tindak balas tumpahan."],
       ["shield-check", "Kit Tumpahan", "Kit tindak balas tumpahan sedia guna untuk bengkel, loji dan gudang."],
@@ -261,6 +262,358 @@
       ]]
     ]
   },
+  "products": {
+    "title": "Produk & Bekalan Industri | Kimia Rawatan Air, Karbon Teraktif, Kit Tumpahan | UNA Envirotech",
+    "description": "Kimia rawatan air dan air sisa, karbon teraktif, resin penukar ion, kit ujian air dan kit tumpahan untuk kilang di utara Malaysia. Minta sebut harga daripada UNA Envirotech.",
+    "h1": "Produk & <span>Bekalan</span>",
+    "lead": "Bahan guna habis yang memastikan sistem rawatan anda berjalan lancar dan tapak anda patuh, dicadangkan oleh pasukan yang sama yang menilai tapak anda.",
+    "crumb": "Produk",
+    "eyebrow": "Apa Yang Kami Bekalkan",
+    "grid_title": "Lima Kategori <span class=\"script\">Produk</span>",
+    "grid_text": "Pilih kategori untuk melihat produk, fungsinya dan di mana ia digunakan. Harga bergantung kepada gred dan kuantiti, jadi setiap pesanan bermula dengan sebut harga.",
+    "view": "Lihat produk",
+    "coming_soon": "Akan datang",
+    "why_eyebrow": "Kenapa Beli Daripada UNA",
+    "why_title": "Lebih Daripada <span class=\"script\">Pembekal</span>",
+    "why": [
+      [
+        "search",
+        "Produk tepat, diuji dahulu",
+        "Kami semak sistem anda dan, jika perlu, buat jar test di tapak sebelum mencadangkan produk dan dos."
+      ],
+      [
+        "file",
+        "Dokumen keselamatan disertakan",
+        "Setiap produk berbahaya disertakan Risalah Data Keselamatan (SDS) dalam Bahasa Malaysia dan Bahasa Inggeris."
+      ],
+      [
+        "handshake",
+        "Rakan bekalan dipercayai",
+        "Kami bekerjasama dengan pengeluar tempatan dan pembekal berlesen, dengan penghantaran ke seluruh wilayah utara."
+      ],
+      [
+        "recycle",
+        "Nasihat bahan terpakai",
+        "Kami terangkan cara menyimpan dan melupuskan karbon, penyerap dan bekas terpakai sebagai sisa terjadual."
+      ]
+    ],
+    "how_eyebrow": "Cara Membuat Pesanan",
+    "how_title": "Dari Pertanyaan ke <span class=\"script\">Penghantaran</span>",
+    "how": [
+      [
+        "Hantar pertanyaan",
+        "Beritahu kami produk, kuantiti dan lokasi tapak anda melalui borang atau WhatsApp."
+      ],
+      [
+        "Kami cadangkan",
+        "Kami sahkan gred yang sesuai dan, jika perlu, lawat atau uji air anda dahulu."
+      ],
+      [
+        "Terima sebut harga",
+        "Anda terima sebut harga bertulis dengan harga, penghantaran dan terma bayaran."
+      ],
+      [
+        "Penghantaran & sokongan",
+        "Kami uruskan penghantaran, beri SDS dan bantu pasukan anda menggunakan produk dengan betul."
+      ]
+    ],
+    "buyers_note": "Produk kami dibekalkan kepada perniagaan untuk kegunaan industri dan komersial. Sesetengah bahan kimia dikawal di bawah undang-undang Malaysia dan mungkin memerlukan permit pembeli; kami akan nasihatkan anda sebelum membuat pesanan.",
+    "quote_btn": "Minta Sebut Harga",
+    "wa_text": "Salam UNA Envirotech, saya ingin sebut harga untuk",
+    "products_title": "Produk Dalam <span class=\"script\">Kategori Ini</span>",
+    "used_title": "Siapa Yang Menggunakan",
+    "provide_title": "Apa Yang Anda Terima Bersama Setiap Pesanan",
+    "provide": [
+      "Sebut harga dengan gred, saiz pek dan penghantaran",
+      "Risalah Data Keselamatan (SDS) dan data teknikal jika berkaitan",
+      "Nasihat penyimpanan dan pengendalian selamat",
+      "Panduan pelupusan bahan terpakai"
+    ],
+    "other_title": "Kategori Lain",
+    "back": "Semua produk",
+    "cats": {
+      "prod_chem": {
+        "title": "Kimia Rawatan Air | UNA Envirotech",
+        "description": "Koagulan, flokulan, pelaras pH, antibuih, nutrien, kultur bakteria, disinfektan dan kawalan bau untuk sistem rawatan efluen perindustrian.",
+        "name": "Kimia Rawatan Air",
+        "short": "Koagulan, polimer, pelaras pH, antibuih, nutrien, bakteria dan disinfektan untuk sistem rawatan efluen.",
+        "lead": "Bahan kimia yang membantu Sistem Rawatan Efluen Perindustrian (IETS) anda mematuhi had pelepasan setiap hari, dibekalkan melalui rakan pembekal berlesen.",
+        "intro": "Kebanyakan loji rawatan kilang memerlukan bahan kimia di setiap peringkat: menjernihkan air keruh, memendapkan pepejal, membetulkan pH, mengawal buih dan memastikan bakteria sihat. Produk atau dos yang salah membazir wang dan boleh menyebabkan ketidakpatuhan, jadi kami mencadangkan produk selepas menyemak sistem anda dan membuat jar test jika perlu.",
+        "items": [
+          [
+            "Koagulan",
+            "Polialuminium klorida (PAC), alum dan ferik klorida mengumpulkan zarah halus supaya air sisa keruh menjadi jernih.",
+            "Penjernihan, buang warna dan pepejal"
+          ],
+          [
+            "Flokulan (polimer)",
+            "Polimer anionik, kationik dan bukan ionik mengikat zarah menjadi gumpalan besar yang cepat mendap.",
+            "Tangki penjernih, pemekatan dan pengeringan enap cemar"
+          ],
+          [
+            "Pelaras pH",
+            "Soda kaustik, soda ash, asid hidroklorik dan asid sulfurik membawa efluen ke julat pH yang dibenarkan.",
+            "Tangki peneutralan"
+          ],
+          [
+            "Antibuih",
+            "Antibuih berasaskan silikon dan bebas silikon menghentikan buih di tangki pengudaraan dan air proses.",
+            "Tangki pengudaraan, pemprosesan makanan"
+          ],
+          [
+            "Nutrien & kultur bakteria",
+            "Nutrien nitrogen dan fosforus serta bakteria terpilih memastikan rawatan biologi berfungsi dengan baik.",
+            "Enap cemar teraktif, permulaan dan pemulihan sistem"
+          ],
+          [
+            "Disinfektan",
+            "Natrium hipoklorit untuk pembasmian kuman dan pengoksidaan air terawat.",
+            "Loji rawatan kumbahan, pelepasan akhir"
+          ],
+          [
+            "Kawalan bau",
+            "Peneutral bau untuk tangki, enap cemar dan kawasan air sisa.",
+            "Tangki penyeimbang, pengendalian enap cemar"
+          ]
+        ],
+        "used": [
+          "Makanan & minuman",
+          "Ayam & ternakan",
+          "Getah & sarung tangan",
+          "Penyaduran logam",
+          "Elektronik",
+          "Tekstil & percetakan",
+          "Loji rawatan kumbahan"
+        ],
+        "note": "Soda kaustik dan asid ialah bahan terkawal di Malaysia. Ia dibekalkan melalui rakan berlesen dan tidak dijual kepada orang awam.",
+        "soon": false
+      },
+      "prod_carbon": {
+        "title": "Karbon Teraktif | GAC dan Serbuk Tempurung Kelapa | UNA Envirotech",
+        "description": "Karbon teraktif berbutir (GAC) tempurung kelapa, karbon teraktif serbuk dan karbon basuh asid buatan Malaysia, dengan servis penukaran karbon.",
+        "name": "Karbon Teraktif",
+        "short": "Karbon teraktif tempurung kelapa berbutir dan serbuk untuk penapis air, air sisa dan bau, dengan servis penukaran.",
+        "lead": "Karbon teraktif tempurung kelapa buatan Malaysia yang membuang bau, warna, klorin dan bahan organik daripada air dan udara.",
+        "intro": "Karbon teraktif ialah arang yang dirawat dengan wap sehingga penuh liang halus, jadi ia boleh memerangkap bau, warna dan bahan organik. Penapis karbon hilang keupayaan dari masa ke masa dan perlu ditukar, biasanya setiap 6 hingga 12 bulan. Kami bekalkan gred yang sesuai dan boleh menukar karbon untuk anda.",
+        "items": [
+          [
+            "Karbon teraktif berbutir (GAC)",
+            "Butiran tempurung kelapa dalam saiz mesh standard untuk tangki penapis karbon.",
+            "Air proses, pra-rawatan RO, penapis air minuman"
+          ],
+          [
+            "Karbon teraktif serbuk",
+            "Serbuk karbon halus yang didos terus ke dalam air sisa.",
+            "Mengurangkan warna dan COD dalam efluen"
+          ],
+          [
+            "Karbon basuh asid",
+            "Karbon rendah abu untuk kegunaan sensitif.",
+            "Makanan, farmaseutikal dan air ketulenan tinggi"
+          ],
+          [
+            "Karbon untuk penapis bau dan udara",
+            "Media karbon untuk scrubber, unit bau dan penapis ekzos.",
+            "Kawalan pencemaran udara, kawalan bau"
+          ],
+          [
+            "Servis penukaran karbon",
+            "Kami keluarkan karbon terpakai, isi semula tangki dan uruskan pelupusan melalui kontraktor berlesen.",
+            "Penapis karbon sedia ada"
+          ]
+        ],
+        "used": [
+          "Makanan & minuman",
+          "Elektronik",
+          "Farmaseutikal",
+          "Tekstil & percetakan",
+          "Hotel & hospital",
+          "Pembotolan air"
+        ],
+        "note": "Karbon teraktif terpakai biasanya ialah sisa terjadual (SW 411). Kami boleh nasihatkan cara penyimpanan dan pelupusan.",
+        "soon": false
+      },
+      "prod_resin": {
+        "title": "Resin Penukar Ion | Pelembut dan Demineralisasi | UNA Envirotech",
+        "description": "Resin pelembut, resin kation dan anion demineralisasi, resin mixed bed dan garam penjanaan semula, dengan servis penukaran resin untuk dandang dan air proses.",
+        "name": "Resin Penukar Ion",
+        "short": "Resin pelembut, demineralisasi dan mixed bed untuk dandang dan air proses, dengan servis penukaran resin.",
+        "lead": "Resin yang membuang kekerasan dan garam terlarut, melindungi dandang, menara penyejuk dan peralatan pengeluaran anda daripada kerak.",
+        "intro": "Resin penukar ion ialah lapisan manik plastik kecil di dalam tangki tekanan. Apabila air melaluinya, manik menukar mineral yang tidak diingini dengan mineral yang tidak berbahaya. Resin biasanya tahan 3 hingga 5 tahun; kitaran yang makin pendek atau air keluar yang lebih keras menunjukkan ia perlu diperiksa. Kami semak sistem anda sebelum mencadangkan penukaran.",
+        "items": [
+          [
+            "Resin pelembut",
+            "Resin kation asid kuat yang membuang kalsium dan magnesium (kekerasan).",
+            "Air suapan dandang, menara penyejuk, dobi"
+          ],
+          [
+            "Resin demineralisasi",
+            "Resin kation dan anion yang membuang hampir semua garam terlarut.",
+            "Dandang tekanan tinggi, makmal, elektronik"
+          ],
+          [
+            "Resin mixed bed",
+            "Campuran resin sedia guna untuk penggilapan air ketulenan tinggi.",
+            "Air ultra tulen, kartrij"
+          ],
+          [
+            "Resin khas dan inert",
+            "Resin untuk bahan cemar tertentu dan lapisan pemisah inert.",
+            "Penyaduran logam, kegunaan khas"
+          ],
+          [
+            "Garam penjanaan semula",
+            "Garam untuk menjana semula resin pelembut.",
+            "Pelembut air"
+          ],
+          [
+            "Servis penukaran resin",
+            "Semakan sistem, pengeluaran resin lama, pengisian semula dan pengujian.",
+            "Pelembut dan sistem DI sedia ada"
+          ]
+        ],
+        "used": [
+          "Makanan & minuman",
+          "Kilang sawit",
+          "Produk getah",
+          "Dobi",
+          "Hospital & hotel",
+          "Elektronik & makmal"
+        ],
+        "note": "Resin yang sesuai bergantung kepada analisis air anda. Klorin dan besi boleh merosakkan resin, jadi pra-rawatan seperti penapis karbon mungkin diperlukan.",
+        "soon": false
+      },
+      "prod_test": {
+        "title": "Kit Ujian dan Meter Air | pH, DO, COD | UNA Envirotech",
+        "description": "Meter pH, EC/TDS, oksigen terlarut dan multiparameter, fotometer, ujian COD dan kit ujian kimia untuk pemantauan efluen harian, dengan latihan operator.",
+        "name": "Kit Ujian & Meter",
+        "short": "Meter pH, oksigen terlarut, konduktiviti dan COD, kit ujian, reagen dan latihan operator untuk pemantauan harian.",
+        "lead": "Alat yang mudah dan boleh dipercayai supaya operator anda boleh menyemak kualiti efluen setiap hari, bukan hanya apabila pegawai datang.",
+        "intro": "Pemantauan harian membantu anda mengesan masalah sebelum ia menjadi ketidakpatuhan. Kami bantu anda memilih alat yang sesuai dengan sistem anda dan melatih operator menggunakan, menentukur dan merekod bacaan dengan betul.",
+        "items": [
+          [
+            "Penguji dan meter pH",
+            "Penguji poket serta meter pH mudah alih atau bangku.",
+            "Tangki peneutralan, pelepasan akhir"
+          ],
+          [
+            "Meter konduktiviti (EC/TDS)",
+            "Mengukur garam terlarut dalam air.",
+            "Air dandang, sistem RO, air bilas"
+          ],
+          [
+            "Meter oksigen terlarut (DO)",
+            "Menyemak oksigen dalam tangki pengudaraan supaya bakteria terus hidup.",
+            "Rawatan biologi"
+          ],
+          [
+            "Meter multiparameter",
+            "Satu meter untuk pH, konduktiviti, DO dan suhu.",
+            "Pemantauan tapak"
+          ],
+          [
+            "Fotometer dan ujian COD",
+            "Mengukur COD, ammonia, fosfat, klorin dan logam dengan reagen.",
+            "Pemantauan efluen sebelum ujian makmal"
+          ],
+          [
+            "Kit ujian kimia",
+            "Kit kos rendah untuk klorin, kekerasan, besi dan lain-lain.",
+            "Semakan pantas oleh operator"
+          ],
+          [
+            "Penimbal, reagen dan probe",
+            "Larutan penentukuran, reagen dan probe gantian.",
+            "Bekalan berterusan"
+          ],
+          [
+            "Latihan operator",
+            "Latihan amali pensampelan, ujian, penentukuran dan penyimpanan rekod.",
+            "Operator baharu dan sedia ada"
+          ]
+        ],
+        "used": [
+          "Semua kilang dengan IETS",
+          "Loji rawatan kumbahan",
+          "Operator dandang dan RO",
+          "Makmal kilang",
+          "Universiti"
+        ],
+        "note": "Sesetengah reagen ujian dikelaskan sebagai barangan berbahaya. Ia dibekalkan bersama SDS, dan vial COD terpakai mesti dilupuskan sebagai sisa terjadual.",
+        "soon": false
+      },
+      "prod_spill": {
+        "title": "Kit Tumpahan dan Penyerap Industri | UNA Envirotech",
+        "description": "Kit tumpahan minyak, universal dan kimia, pad, sock, boom dan bantal penyerap, serta palet tumpahan untuk dram dan IBC, dengan latihan tindak balas tumpahan.",
+        "name": "Kit Tumpahan & Penyerap",
+        "short": "Kit tumpahan minyak, universal dan kimia, pad, sock dan bantal penyerap, palet tumpahan dan latihan.",
+        "lead": "Bersedia untuk menahan tumpahan minyak dan bahan kimia sebelum ia sampai ke longkang.",
+        "intro": "Tumpahan kecil yang masuk ke longkang boleh menjadi insiden alam sekitar. Kit tumpahan membolehkan pasukan anda menahan dan menyerap bocoran dengan cepat. Kami bantu anda memilih jenis yang sesuai untuk setiap kawasan berisiko dan melatih pasukan anda bertindak balas.",
+        "items": [
+          [
+            "Pad dan gulungan penyerap",
+            "Kepingan yang menyerap minyak atau bahan kimia dari lantai dan mesin.",
+            "Bengkel, kawasan mesin"
+          ],
+          [
+            "Sock dan boom",
+            "Penghadang penyerap panjang yang menghalang tumpahan merebak.",
+            "Kawasan punggah, longkang, kawasan luar"
+          ],
+          [
+            "Bantal penyerap",
+            "Bantal untuk tumpahan besar dan titisan berterusan.",
+            "Di bawah bocoran, kawasan tangki"
+          ],
+          [
+            "Kit tumpahan",
+            "Kit lengkap dalam beg atau tong beroda, jenis minyak, universal dan kimia.",
+            "Stor kimia, stor sisa terjadual, bilik genset"
+          ],
+          [
+            "Palet tumpahan",
+            "Palet takungan untuk dram dan tangki IBC.",
+            "Penyimpanan kimia dan minyak"
+          ],
+          [
+            "Pek isi semula dan latihan",
+            "Penyerap gantian dan latihan tindak balas tumpahan untuk pasukan anda.",
+            "Selepas digunakan, latihan tahunan"
+          ]
+        ],
+        "used": [
+          "Stor kimia dan minyak",
+          "Stor sisa terjadual",
+          "Bengkel",
+          "Kawasan genset dan bahan api",
+          "Gudang dan kawasan punggah"
+        ],
+        "note": "Penyerap terpakai ialah sisa terjadual (SW 410) dan mesti diserahkan kepada kontraktor berlesen. Bekalan untuk kategori ini sedang dimuktamadkan; anda dialu-alukan untuk mendaftar minat sekarang.",
+        "soon": true
+      }
+    },
+    "order": [
+      "prod_chem",
+      "prod_carbon",
+      "prod_resin",
+      "prod_test",
+      "prod_spill"
+    ],
+    "icons": {
+      "prod_chem": "flask",
+      "prod_carbon": "granules",
+      "prod_resin": "beads",
+      "prod_test": "meter",
+      "prod_spill": "shield-check"
+    },
+    "colors": {
+      "prod_chem": "",
+      "prod_carbon": "navy",
+      "prod_resin": "cyan",
+      "prod_test": "navy",
+      "prod_spill": "amber"
+    }
+  },
   "contact": {
     "title": "Hubungi Kami | UNA Envirotech Sdn Bhd, Kepala Batas, Pulau Pinang",
     "description": "Hubungi UNA Envirotech Sdn Bhd di Kepala Batas, Pulau Pinang. Telefon 04-518 4947, WhatsApp 011-1211 8547 atau e-mel info@unaenvirotech.com.",
@@ -278,7 +631,7 @@
     "f_phone": "Telefon",
     "f_email": "E-mel",
     "f_interest": "Saya berminat dengan",
-    "f_interests": ["Pemeriksaan Kesihatan Alam Sekitar (Pakej A)", "Pemeriksaan Kesihatan Teknikal (Pakej B)", "Tindakan Pembetulan & Penambahbaikan (Pakej C)", "Air & Air Sisa", "Kawalan Pencemaran Udara & Tenaga", "Kelestarian & ESG", "Latihan", "Produk Alam Sekitar", "Sesi Penerokaan Alam Sekitar Percuma", "Lain-lain"],
+    "f_interests": ["Pemeriksaan Kesihatan Alam Sekitar (Pakej A)", "Pemeriksaan Kesihatan Teknikal (Pakej B)", "Tindakan Pembetulan & Penambahbaikan (Pakej C)", "Air & Air Sisa", "Kawalan Pencemaran Udara & Tenaga", "Kelestarian & ESG", "Latihan", "Produk & Bekalan (Sebut Harga)", "Sesi Penerokaan Alam Sekitar Percuma", "Lain-lain"],
     "f_message": "Mesej",
     "f_send_wa": "Hantar melalui WhatsApp",
     "f_send_email": "Hantar melalui E-mel",

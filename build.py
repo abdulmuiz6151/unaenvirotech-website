@@ -34,6 +34,12 @@ PAGES = {
     "home": ("home.html", "", "home"),
     "about": ("about.html", "about/", "about"),
     "solutions": ("solutions.html", "solutions/", "solutions"),
+    "products": ("products.html", "products/", "products"),
+    "prod_chem": ("product_category.html", "products/water-treatment-chemicals/", "prod_chem"),
+    "prod_carbon": ("product_category.html", "products/activated-carbon/", "prod_carbon"),
+    "prod_resin": ("product_category.html", "products/ion-exchange-resin/", "prod_resin"),
+    "prod_test": ("product_category.html", "products/test-kits/", "prod_test"),
+    "prod_spill": ("product_category.html", "products/spill-kits/", "prod_spill"),
     "health_check": ("health_check.html", "health-check/", "ehc"),
     "projects": ("projects.html", "projects/", "projects"),
     "contact": ("contact.html", "contact/", "contact"),
@@ -129,7 +135,7 @@ def build():
 
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
-                t=t, page=key, meta=t[meta_key], root=root, link=link, lang_link=lang_link,
+                t=t, page=key, meta=(t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]), root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
                 company=COMPANY, icon=icon, version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),

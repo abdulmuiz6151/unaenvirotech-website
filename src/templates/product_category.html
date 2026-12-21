@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave, underline with context %}
+{% set p = t.products %}
+{% set c = p.cats[page] %}
+{% set wa = "https://wa.me/" ~ company.wa_number ~ "?text=" ~ (p.wa_text ~ " " ~ c.name)|urlencode %}
+{% set quote = link('contact') ~ "?interest=7&product=" ~ c.name|urlencode %}
+{% block main %}
+<section class="page-hero">
+  <svg class="leaf-deco" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+  <div class="container prod-hero">
+    <div>
+      <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / <a href="{{ link('products') }}">{{ p.crumb }}</a> / {{ c.name }}</div>
+      {% if c.soon %}<span class="soon-pill">{{ p.coming_soon }}</span>{% endif %}
+      <h1>{{ c.name }}</h1>
+      <p class="lead">{{ c.lead }}</p>
+      <div class="btn-row">
+        <a class="btn btn--green" href="{{ quote }}">{{ p.quote_btn }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--wa" href="{{ wa }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
+      </div>
+    </div>
+    <div class="prod-visual big {{ p.colors[page] }}" aria-hidden="true">{{ icon(p.icons[page])|safe }}</div>
+  </div>
+  {{ wave() }}
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:900px">
+    <p class="lead prod-intro">{{ c.intro }}</p>
+  </div>
+  <div class="container">
+    <div class="sec-head" style="margin-top:40px"><h2>{{ p.products_title|safe }}</h2>{{ underline() }}</div>
+    <div class="grid g-3">
+      {% for it in c["items"] %}
+      <article class="card item-card reveal">
+        <div class="ico-circle {{ p.colors[page] }}">{{ icon(p.icons[page])|safe }}</div>
+        <h3>{{ it[0] }}</h3>
+        <p>{{ it[1] }}</p>
+        <p class="item-use">{{ icon('target')|safe }}<span>{{ it[2] }}</span></p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">{{ c.name }}</span>
+      <h2>{{ p.used_title }}</h2>
+      <ul class="pill-list">{% for u in c.used %}<li>{{ u }}</li>{% endfor %}</ul>
+      <p class="buyers-note" style="margin-top:24px">{{ icon('info')|safe }}<span>{{ c.note }}</span></p>
+    </div>
+    <div class="card reveal">
+      <h3>{{ p.provide_title }}</h3>
+      <ul class="checks checks--one">{% for x in p.provide %}<li>{{ icon('tick')|safe }}<span>{{ x }}</span></li>{% endfor %}</ul>
+      <div class="btn-row" style="margin-top:22px">
+        <a class="btn btn--green" href="{{ quote }}">{{ p.quote_btn }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--wa" href="{{ wa }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
+      </div>
+      <p class="note" style="margin-top:16px">{{ p.buyers_note }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="sec-head"><h2>{{ p.other_title }}</h2>{{ underline() }}</div>
+    <div class="other-cats">
+      {% for k in p.order if k != page %}
+      <a href="{{ link(k) }}">{{ icon(p.icons[k])|safe }}<span>{{ p.cats[k].name }}</span></a>
+      {% endfor %}
+      <a href="{{ link('products') }}" class="all">{{ p.back }} {{ icon('arrow')|safe }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

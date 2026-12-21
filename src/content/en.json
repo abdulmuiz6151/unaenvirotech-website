@@ -27,7 +27,7 @@
   "nav": {
     "home": "Home",
     "about": "About Us",
-    "solutions": "Solutions",
+    "solutions": "Solutions", "products": "Products",
     "health_check": "Health Check",
     "projects": "Projects",
     "contact": "Contact"
@@ -157,6 +157,7 @@
     "products_eyebrow": "Products & Technology",
     "products_title": "Environmental <span class=\"script\">Products</span>",
     "products_text": "Alongside our services, we supply practical environmental products for industrial sites, and develop our own technologies from research.",
+    "products_btn": "View All Products",
     "products": [
       ["box", "Industrial Absorbents", "Oil and chemical absorbents for everyday housekeeping and spill response."],
       ["shield-check", "Spill Kits", "Ready-to-use spill response kits for workshops, plants and warehouses."],
@@ -261,6 +262,358 @@
       ]]
     ]
   },
+  "products": {
+    "title": "Industrial Products & Supplies | Water Treatment Chemicals, Activated Carbon, Spill Kits | UNA Envirotech",
+    "description": "Water and wastewater treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits for factories in Northern Malaysia. Request a quotation from UNA Envirotech.",
+    "h1": "Products & <span>Supplies</span>",
+    "lead": "Consumables that keep your treatment systems running and your site compliant, recommended by the same team that assesses your site.",
+    "crumb": "Products",
+    "eyebrow": "What We Supply",
+    "grid_title": "Five Product <span class=\"script\">Categories</span>",
+    "grid_text": "Choose a category to see the products, what they do and where they are used. Prices depend on grade and quantity, so every order starts with a quotation.",
+    "view": "View products",
+    "coming_soon": "Coming soon",
+    "why_eyebrow": "Why Buy From UNA",
+    "why_title": "More Than a <span class=\"script\">Supplier</span>",
+    "why": [
+      [
+        "search",
+        "Right product, tested first",
+        "We check your system and, where needed, run a jar test on site before recommending a product and dose."
+      ],
+      [
+        "file",
+        "Safety documents included",
+        "Every hazardous product comes with its Safety Data Sheet (SDS) in Bahasa Malaysia and English."
+      ],
+      [
+        "handshake",
+        "Trusted supply partners",
+        "We work with established Malaysian manufacturers and licensed suppliers, with delivery across the northern region."
+      ],
+      [
+        "recycle",
+        "Advice on used materials",
+        "We explain how to store and dispose of spent carbon, absorbents and containers as scheduled waste."
+      ]
+    ],
+    "how_eyebrow": "How to Order",
+    "how_title": "From Enquiry to <span class=\"script\">Delivery</span>",
+    "how": [
+      [
+        "Send an enquiry",
+        "Tell us the product, quantity and your site location by form or WhatsApp."
+      ],
+      [
+        "We recommend",
+        "We confirm the right grade and, if needed, visit or test your water first."
+      ],
+      [
+        "Get a quotation",
+        "You receive a written quotation with price, delivery and payment terms."
+      ],
+      [
+        "Delivery & support",
+        "We arrange delivery, share the SDS and help your team use the product correctly."
+      ]
+    ],
+    "buyers_note": "Our products are supplied to businesses for industrial and commercial use. Some chemicals are controlled under Malaysian law and may require a buyer's permit; we will advise you before you order.",
+    "quote_btn": "Request a Quotation",
+    "wa_text": "Hello UNA Envirotech, I would like a quotation for",
+    "products_title": "Products in This <span class=\"script\">Category</span>",
+    "used_title": "Who Uses It",
+    "provide_title": "What You Get With Every Order",
+    "provide": [
+      "Quotation with grade, pack size and delivery",
+      "Safety Data Sheet (SDS) and technical data where applicable",
+      "Advice on safe storage and handling",
+      "Guidance on disposal of used materials"
+    ],
+    "other_title": "Other Categories",
+    "back": "All products",
+    "cats": {
+      "prod_chem": {
+        "title": "Water Treatment Chemicals | UNA Envirotech",
+        "description": "Coagulants, flocculants, pH adjusters, antifoam, nutrients, bacteria cultures, disinfectants and odour control for industrial wastewater treatment systems.",
+        "name": "Water Treatment Chemicals",
+        "short": "Coagulants, polymers, pH adjusters, antifoam, nutrients, bacteria and disinfectants for effluent treatment systems.",
+        "lead": "Chemicals that help your Industrial Effluent Treatment System (IETS) meet discharge limits every day, supplied through licensed partner suppliers.",
+        "intro": "Most factory treatment plants need chemicals at each stage: to clear cloudy water, settle solids, correct pH, control foam and keep bacteria healthy. Using the wrong product or dose wastes money and can lead to non-compliance, so we recommend products after checking your system and running a jar test where needed.",
+        "items": [
+          [
+            "Coagulants",
+            "Polyaluminium chloride (PAC), alum and ferric chloride gather fine particles so turbid wastewater becomes clear.",
+            "Clarification, colour and solids removal"
+          ],
+          [
+            "Flocculants (polymers)",
+            "Anionic, cationic and non-ionic polymers bind particles into large flocs that settle fast.",
+            "Clarifiers, sludge thickening and dewatering"
+          ],
+          [
+            "pH adjusters",
+            "Caustic soda, soda ash, hydrochloric acid and sulphuric acid bring effluent within the permitted pH range.",
+            "Neutralisation tanks"
+          ],
+          [
+            "Antifoam",
+            "Silicone-based and silicone-free defoamers stop foam in aeration tanks and process water.",
+            "Aeration tanks, food processing"
+          ],
+          [
+            "Nutrients & bacteria cultures",
+            "Nitrogen and phosphorus nutrients and selected bacteria keep biological treatment working well.",
+            "Activated sludge, start-up and recovery"
+          ],
+          [
+            "Disinfectants",
+            "Sodium hypochlorite for disinfection and oxidation of treated water.",
+            "Sewage treatment plants, final discharge"
+          ],
+          [
+            "Odour control",
+            "Odour neutralisers for tanks, sludge and wastewater areas.",
+            "Equalisation tanks, sludge handling"
+          ]
+        ],
+        "used": [
+          "Food & beverage",
+          "Poultry & livestock",
+          "Rubber & gloves",
+          "Metal finishing",
+          "Electronics",
+          "Textile & printing",
+          "Sewage treatment plants"
+        ],
+        "note": "Caustic soda and acids are controlled substances in Malaysia. They are supplied through licensed partners and are not sold to the public.",
+        "soon": false
+      },
+      "prod_carbon": {
+        "title": "Activated Carbon | Coconut Shell GAC and Powder | UNA Envirotech",
+        "description": "Coconut shell granular activated carbon (GAC), powdered activated carbon and acid-washed carbon made in Malaysia, with carbon change-out service.",
+        "name": "Activated Carbon",
+        "short": "Coconut shell granular and powdered activated carbon for water, wastewater and odour filters, with change-out service.",
+        "lead": "Malaysian-made coconut shell activated carbon that removes odour, colour, chlorine and organic contaminants from water and air.",
+        "intro": "Activated carbon is charcoal treated with steam until it is full of tiny pores, so it can trap odour, colour and organic matter. Carbon filters lose their capacity over time and must be replaced, typically every 6 to 12 months. We supply the right grade and can replace the carbon for you.",
+        "items": [
+          [
+            "Granular activated carbon (GAC)",
+            "Coconut shell granules in standard mesh sizes for carbon filter vessels.",
+            "Process water, RO pre-treatment, drinking water filters"
+          ],
+          [
+            "Powdered activated carbon",
+            "Fine carbon powder dosed directly into wastewater.",
+            "Colour and COD reduction in effluent"
+          ],
+          [
+            "Acid-washed carbon",
+            "Low-ash carbon for sensitive applications.",
+            "Food, pharmaceutical and high-purity water"
+          ],
+          [
+            "Carbon for odour and air filters",
+            "Carbon media for scrubbers, odour units and exhaust filters.",
+            "Air pollution control, odour control"
+          ],
+          [
+            "Carbon change-out service",
+            "We remove spent carbon, refill the vessel and arrange disposal of spent carbon through a licensed contractor.",
+            "Existing carbon filters"
+          ]
+        ],
+        "used": [
+          "Food & beverage",
+          "Electronics",
+          "Pharmaceutical",
+          "Textile & printing",
+          "Hotels & hospitals",
+          "Water bottling"
+        ],
+        "note": "Spent activated carbon is usually a scheduled waste (SW 411). We can advise on storage and disposal.",
+        "soon": false
+      },
+      "prod_resin": {
+        "title": "Ion Exchange Resin | Softener and Demineralisation | UNA Envirotech",
+        "description": "Softener resin, cation and anion demineralisation resin, mixed-bed resin and regeneration salt, with resin replacement service for boilers and process water.",
+        "name": "Ion Exchange Resin",
+        "short": "Softener, demineralisation and mixed-bed resins for boilers and process water, with resin replacement service.",
+        "lead": "Resins that remove hardness and dissolved salts, protecting your boilers, cooling towers and production equipment from scale.",
+        "intro": "Ion exchange resin is a bed of small plastic beads inside a pressure vessel. As water passes through, the beads swap unwanted minerals for harmless ones. Resin usually lasts 3 to 5 years; shorter cycles or harder outlet water are signs it needs attention. We check your system before recommending a replacement.",
+        "items": [
+          [
+            "Softener resin",
+            "Strong acid cation resin that removes calcium and magnesium (hardness).",
+            "Boiler feed water, cooling towers, laundries"
+          ],
+          [
+            "Demineralisation resins",
+            "Cation and anion resins that remove almost all dissolved salts.",
+            "High-pressure boilers, laboratories, electronics"
+          ],
+          [
+            "Mixed-bed resin",
+            "Ready-to-use mixed resin for high-purity polishing.",
+            "Ultra-pure water, cartridges"
+          ],
+          [
+            "Specialty and inert resins",
+            "Resins for specific contaminants and inert separation layers.",
+            "Metal finishing, special applications"
+          ],
+          [
+            "Regeneration salt",
+            "Salt for regenerating softener resin.",
+            "Water softeners"
+          ],
+          [
+            "Resin replacement service",
+            "System check, resin removal, refilling and start-up.",
+            "Existing softeners and DI systems"
+          ]
+        ],
+        "used": [
+          "Food & beverage",
+          "Palm oil mills",
+          "Rubber products",
+          "Laundries",
+          "Hospitals & hotels",
+          "Electronics & laboratories"
+        ],
+        "note": "The right resin depends on your water analysis. Chlorine and iron can damage resin, so pre-treatment such as a carbon filter may be needed.",
+        "soon": false
+      },
+      "prod_test": {
+        "title": "Water Test Kits and Meters | pH, DO, COD | UNA Envirotech",
+        "description": "pH, EC/TDS, dissolved oxygen and multiparameter meters, photometers, COD testing and chemical test kits for daily effluent monitoring, with operator training.",
+        "name": "Test Kits & Meters",
+        "short": "pH, dissolved oxygen, conductivity and COD meters, test kits, reagents and operator training for daily monitoring.",
+        "lead": "Simple, reliable instruments so your operators can check effluent quality every day, not only when the inspector visits.",
+        "intro": "Daily monitoring lets you catch a problem before it becomes a non-compliance. We help you choose instruments that suit your system and train your operators to use, calibrate and record readings correctly.",
+        "items": [
+          [
+            "pH testers and meters",
+            "Pocket testers and portable or benchtop pH meters.",
+            "Neutralisation tanks, final discharge"
+          ],
+          [
+            "Conductivity (EC/TDS) meters",
+            "Measure dissolved salts in water.",
+            "Boiler water, RO systems, rinse water"
+          ],
+          [
+            "Dissolved oxygen (DO) meters",
+            "Check oxygen in aeration tanks to keep bacteria alive.",
+            "Biological treatment"
+          ],
+          [
+            "Multiparameter meters",
+            "One meter for pH, conductivity, DO and temperature.",
+            "Site monitoring"
+          ],
+          [
+            "Photometers and COD testing",
+            "Measure COD, ammonia, phosphate, chlorine and metals with reagents.",
+            "Effluent monitoring before lab testing"
+          ],
+          [
+            "Chemical test kits",
+            "Low-cost kits for chlorine, hardness, iron and more.",
+            "Quick checks by operators"
+          ],
+          [
+            "Buffers, reagents and probes",
+            "Calibration solutions, reagents and replacement probes.",
+            "Ongoing supply"
+          ],
+          [
+            "Operator training",
+            "Hands-on training on sampling, testing, calibration and record keeping.",
+            "New and existing operators"
+          ]
+        ],
+        "used": [
+          "All factories with an IETS",
+          "Sewage treatment plants",
+          "Boiler and RO operators",
+          "Factory laboratories",
+          "Universities"
+        ],
+        "note": "Some test reagents are classified as dangerous goods. They are supplied with an SDS, and used COD vials must be disposed of as scheduled waste.",
+        "soon": false
+      },
+      "prod_spill": {
+        "title": "Spill Kits and Industrial Absorbents | UNA Envirotech",
+        "description": "Oil, universal and chemical spill kits, absorbent pads, socks, booms and pillows, and spill pallets for drums and IBCs, with spill response training.",
+        "name": "Spill Kits & Absorbents",
+        "short": "Oil, universal and chemical spill kits, absorbent pads, socks and pillows, spill pallets and training.",
+        "lead": "Be ready to contain oil and chemical spills before they reach the drain.",
+        "intro": "A small spill that reaches a drain can become an environmental incident. Spill kits let your team contain and absorb leaks quickly. We help you choose the right type for each risk area and train your team to respond.",
+        "items": [
+          [
+            "Absorbent pads and rolls",
+            "Sheets that soak up oil or chemicals from floors and machines.",
+            "Workshops, machine areas"
+          ],
+          [
+            "Socks and booms",
+            "Long absorbent barriers that stop a spill from spreading.",
+            "Loading bays, drains, outdoor areas"
+          ],
+          [
+            "Absorbent pillows",
+            "Pillows for larger spills and continuous drips.",
+            "Under leaks, tank areas"
+          ],
+          [
+            "Spill kits",
+            "Complete kits in bags or wheeled bins, in oil-only, universal and chemical types.",
+            "Chemical stores, scheduled waste stores, genset rooms"
+          ],
+          [
+            "Spill pallets",
+            "Containment pallets for drums and IBC tanks.",
+            "Chemical and oil storage"
+          ],
+          [
+            "Refill packs and training",
+            "Replacement absorbents and spill response training for your team.",
+            "After use, annual drills"
+          ]
+        ],
+        "used": [
+          "Chemical and oil stores",
+          "Scheduled waste stores",
+          "Workshops",
+          "Genset and fuel areas",
+          "Warehouses and loading bays"
+        ],
+        "note": "Used absorbents are scheduled waste (SW 410) and must go to a licensed contractor. Supply for this category is being finalised; you are welcome to register your interest now.",
+        "soon": true
+      }
+    },
+    "order": [
+      "prod_chem",
+      "prod_carbon",
+      "prod_resin",
+      "prod_test",
+      "prod_spill"
+    ],
+    "icons": {
+      "prod_chem": "flask",
+      "prod_carbon": "granules",
+      "prod_resin": "beads",
+      "prod_test": "meter",
+      "prod_spill": "shield-check"
+    },
+    "colors": {
+      "prod_chem": "",
+      "prod_carbon": "navy",
+      "prod_resin": "cyan",
+      "prod_test": "navy",
+      "prod_spill": "amber"
+    }
+  },
   "contact": {
     "title": "Contact Us | UNA Envirotech Sdn Bhd, Kepala Batas, Penang",
     "description": "Contact UNA Envirotech Sdn Bhd in Kepala Batas, Penang. Call 04-518 4947, WhatsApp 011-1211 8547 or email info@unaenvirotech.com.",
@@ -278,7 +631,7 @@
     "f_phone": "Phone",
     "f_email": "Email",
     "f_interest": "I'm interested in",
-    "f_interests": ["Environmental Health Check (Package A)", "Technical Health Check (Package B)", "Corrective Action & Improvement (Package C)", "Water & Wastewater", "Air Pollution Control & Energy", "Sustainability & ESG", "Training", "Environmental Products", "Free Environmental Discovery Session", "Other"],
+    "f_interests": ["Environmental Health Check (Package A)", "Technical Health Check (Package B)", "Corrective Action & Improvement (Package C)", "Water & Wastewater", "Air Pollution Control & Energy", "Sustainability & ESG", "Training", "Products & Supplies (Quotation)", "Free Environmental Discovery Session", "Other"],
     "f_message": "Message",
     "f_send_wa": "Send via WhatsApp",
     "f_send_email": "Send via Email",

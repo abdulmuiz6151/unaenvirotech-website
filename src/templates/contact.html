@@ -19,7 +19,7 @@
     <div class="card reveal" id="enquiry-panel" hidden>
       <h2 style="font-size:2rem">{{ c.form_title }}</h2>
       <p class="note" style="margin-bottom:20px">{{ c.form_text }}</p>
-      <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}">
+      <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}" data-quote="{{ t.products.wa_text }}">
         <div class="row">
           <div><label for="f-name">{{ c.f_name }}</label><input id="f-name" name="{{ c.f_name }}" required autocomplete="name"></div>
           <div><label for="f-company">{{ c.f_company }}</label><input id="f-company" name="{{ c.f_company }}" autocomplete="organization"></div>

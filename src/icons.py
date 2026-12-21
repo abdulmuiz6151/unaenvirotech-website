@@ -46,6 +46,9 @@ ICONS = {
     "menu": '<path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>',
     "linkedin": '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
     "calendar": '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
+    "granules": '<circle cx="7" cy="8" r="3"/><circle cx="16" cy="7" r="2.5"/><circle cx="12" cy="15" r="3.5"/><circle cx="5" cy="17" r="2"/><circle cx="19" cy="16" r="2.5"/>',
+    "beads": '<circle cx="6" cy="6" r="2.5"/><circle cx="12" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="9" cy="12" r="2.5"/><circle cx="15" cy="12" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/>',
+    "meter": '<rect x="6" y="2" width="12" height="14" rx="2"/><rect x="8.5" y="4.5" width="7" height="4" rx="1"/><path d="M12 16v3"/><path d="M10 22h4l-1-3h-2Z"/><path d="M9 12h.01"/><path d="M12 12h.01"/><path d="M15 12h.01"/>',
     "chart-up": '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/>',
 }
 

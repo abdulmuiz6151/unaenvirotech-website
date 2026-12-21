@@ -26,6 +26,7 @@
       <div class="card center reveal"><div class="ico-circle {{ loop.cycle('', 'navy', 'cyan') }}">{{ icon(p[0])|safe }}</div><h3>{{ p[1] }}</h3><p>{{ p[2] }}</p><span class="bar"></span></div>
       {% endfor %}
     </div>
+    <div class="center" style="margin-top:28px"><a class="btn btn--green" href="{{ link('products') }}">{{ s.products_btn }} {{ icon('arrow')|safe }}</a></div>
   </div>
 </section>
 
