@@ -170,13 +170,13 @@
     "sectors": ["Semikonduktor & E&E", "Kimia & Petrokimia", "Makanan & Minuman", "Sawit, Biojisim & Agro", "Farmaseutikal & Kesihatan", "Perbandaran & Utiliti", "Pembinaan & Infrastruktur", "Pengurusan Sisa", "PKS", "Agensi Kerajaan", "Universiti & Penyelidikan"]
   },
   "ehc": {
-    "title": "Pemeriksaan Kesihatan Alam Sekitar UNA | Saringan Pematuhan dari RM1,500 | UNA Envirotech",
-    "description": "Kenal pasti risiko alam sekitar sebelum ia menjadi masalah besar. Pemeriksaan Kesihatan Alam Sekitar UNA: penilaian tapak 6 bidang utama, laporan dan pelan tindakan. Tawaran perkenalan dari RM1,500.",
+    "title": "Pemeriksaan Kesihatan Alam Sekitar UNA | Saringan Pematuhan dari RM2,500 | UNA Envirotech",
+    "description": "Kenal pasti risiko alam sekitar sebelum ia menjadi masalah besar. Pemeriksaan Kesihatan Alam Sekitar UNA: penilaian tapak 6 bidang utama, laporan dalam 5 hari bekerja dan pelan tindakan. Pakej A dari RM2,500, dengan harga perkenalan RM1,500 untuk 10 pelanggan pertama.",
     "h1": "Pemeriksaan Kesihatan <span>Alam Sekitar UNA&trade;</span>",
     "lead": "Kenal pasti risiko alam sekitar anda sebelum ia menjadi masalah yang lebih besar. Penilaian berstruktur dan praktikal ke atas premis anda, dengan laporan jelas dan pelan tindakan mengikut keutamaan.",
     "offer_from": "dari",
     "offer_price": "RM1,500",
-    "offer_note": "Tawaran perkenalan, Pakej A<br>bagi setiap premis layak",
+    "offer_note": "Harga perkenalan, Pakej A1<br>10 pelanggan pertama sahaja &middot; <u>lihat syarat</u>",
     "btn_book": "Tempah Pemeriksaan",
     "areas_eyebrow": "Apa Yang Kami Nilai",
     "areas_title": "6 Bidang <span class=\"script\">Utama</span>",
@@ -192,11 +192,22 @@
     "pk_title": "Pilih <span class=\"script\">Pakej</span> Yang Sesuai",
     "pk_text": "Setiap pakej boleh diambil secara berasingan. Kebanyakan pelanggan bermula dengan Pakej A, kemudian meneruskan dengan Pakej B atau C berdasarkan penemuan.",
     "packages": [
-      ["Pakej A", "Pemeriksaan Kesihatan Alam Sekitar &ndash; Umum", "Dari RM1,500", "Paling popular", "Saringan awal pematuhan dan operasi bagi kesemua 6 bidang utama.", ["Penilaian tapak oleh pasukan teknikal kami", "Laporan penuh dengan ringkasan penemuan & gambar tapak", "Pelan tindakan mengikut keutamaan", "Pembentangan penemuan"]],
+      ["Pakej A", "Pemeriksaan Kesihatan Alam Sekitar &ndash; Umum", "Dari RM2,500", "Paling popular", "Saringan awal pematuhan dan operasi bagi kesemua 6 bidang utama, dalam tiga tahap (A1 hingga A3) mengikut tapak anda.", ["Penilaian tapak oleh pasukan teknikal kami", "Laporan penuh dengan ringkasan penemuan & gambar tapak", "Pelan tindakan mengikut keutamaan", "Pembentangan penemuan"]],
       ["Pakej B", "Pemeriksaan Kesihatan Teknikal", "Sebut harga mengikut skop", "", "Penilaian teknikal mendalam bagi sistem terpilih.", ["IETS & rawatan air sisa", "Sistem kawalan pencemaran udara (APCS)", "Pengurusan sisa terjadual", "Garis dasar ESG & kecekapan sumber", "Semakan dokumentasi pematuhan"]],
       ["Pakej C", "Tindakan Pembetulan & Penambahbaikan", "Sebut harga atas permintaan", "", "Kami bantu anda menutup jurang dan meningkatkan prestasi.", ["Perancangan tindakan & penambahbaikan proses", "Latihan & pembangunan kapasiti", "Pemantauan alam sekitar", "Kajian teknikal", "Dokumentasi alam sekitar"]]
     ],
-    "pk_note": "Tawaran perkenalan Pakej A adalah bagi setiap premis yang layak. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang. Setiap pakej adalah berasingan.",
+    "pk_note": "Harga Pakej A bergantung pada tahap (A1 hingga A3). Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang. Setiap pakej adalah berasingan.",
+    "tiers_eyebrow": "Harga Pakej A",
+    "tiers_title": "Tiga Tahap, Harga Yang <span class=\"script\">Jelas</span>",
+    "tiers_text": "Tahap ditentukan oleh bilangan titik pemeriksaan dan sistem di tapak anda, bukan bilangan pekerja. Titik air, udara dan sisa dikira bersama, dan kami sahkan tahap anda dalam sebut harga.",
+    "tiers": [
+      ["A1", "Asas", "RM2,500", "RM1,500 untuk 10 pelanggan pertama", ["Hingga 5 titik pemeriksaan", "Satu bangunan proses, tiada sistem rawatan efluen atau satu sistem kecil, hingga 2 cerobong", "Kira-kira 3.5 hingga 4 jam di tapak", "Laporan ringkas dan pelan tindakan"]],
+      ["A2", "Standard", "Dari RM4,500", "", ["6 hingga 10 titik pemeriksaan", "Satu tapak dengan satu sistem rawatan efluen dan 3 hingga 5 cerobong", "Kira-kira 5 hingga 6 jam di tapak, 2 orang", "Laporan penuh dan pelan tindakan"]],
+      ["A3", "Komprehensif", "Dari RM8,000", "", ["11 hingga 20 titik pemeriksaan", "Atau lebih satu sistem rawatan, lebih 5 cerobong, lebih satu bangunan, atau industri berisiko tinggi", "Kira-kira 1.5 hingga 2 hari di tapak, 2 hingga 3 orang", "Laporan penuh ikut kawasan dan pelan tindakan"]]
+    ],
+    "tier_example": "Contoh: kilang makanan dengan Sistem Rawatan Efluen Perindustrian (IETS), satu dandang, stor sisa, stor kimia dan longkang ada 7 titik, jadi ia tahap A2.",
+    "terms_title": "Syarat &amp; terma harga",
+    "terms": ["Harga perkenalan RM1,500 hanya untuk Pakej A1, bagi 10 pelanggan Pemeriksaan Kesihatan UNA yang pertama, satu premis setiap pelanggan. Selepas itu, A1 berharga RM2,500.", "Industri berisiko tinggi seperti penyaduran logam, kimia, farmaseutikal dan kilang sawit dinilai sebagai A3.", "Anda nyatakan bilangan titik pemeriksaan dalam borang pra-penilaian kami, dan tahap serta harga disahkan dalam sebut harga bertulis sebelum kerja bermula.", "Jika kami dapati titik pemeriksaan di tapak melebihi tahap anda, ia direkod sebagai variasi dan kami minta kelulusan anda sebelum sebarang caj tambahan.", "Laporan anda diserahkan dalam 5 hari bekerja selepas lawatan tapak.", "Kerja disahkan dengan pesanan perkhidmatan yang ditandatangani dan deposit.", "Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang.", "Pakej B dan C disebut harga secara berasingan, mengikut skop."],
     "deliv_eyebrow": "Apa Yang Anda Terima",
     "deliv_title": "Hasil Jelas Yang Boleh <span class=\"script\">Dilaksanakan</span>",
     "deliverables": [
@@ -212,7 +223,7 @@
       ["Sebelum", "Penglibatan Awal", "Ceritakan tentang premis dan keperluan anda. Kami sahkan pakej yang sesuai."],
       ["Sebelum", "Cadangan & Perjanjian", "Anda menerima sebut harga dan pesanan kerja. Kerja disahkan dengan deposit."],
       ["Sebelum", "Pra-Penilaian", "Anda melengkapkan borang pra-penilaian ringkas supaya lawatan kami lebih fokus."],
-      ["Di Tapak", "Lawatan Tapak", "Kira-kira satu hari di tapak, merangkumi 6 bidang utama dan titik pemeriksaan penting."],
+      ["Di Tapak", "Lawatan Tapak", "Antara setengah hari hingga dua hari di tapak, mengikut tahap anda (A1 hingga A3), merangkumi 6 bidang utama dan titik pemeriksaan penting."],
       ["Selepas", "Laporan", "Laporan penuh berserta ringkasan eksekutif untuk pihak pengurusan."],
       ["Selepas", "Pembentangan Penemuan", "Kami terangkan penemuan dan cadangan kepada pasukan anda."],
       ["Selepas", "Pengesahan Selesai", "Pengesahan penyiapan dan invois akhir."],
@@ -220,12 +231,13 @@
     ],
     "timeline": [
       ["1&ndash;2 minggu", "Persediaan sebelum lawatan tapak"],
-      ["1 hari", "Penilaian di tapak"],
+      ["&frac12;&ndash;2 hari", "Penilaian di tapak"],
       ["5 hari bekerja", "Laporan selepas lawatan tapak, diikuti pembentangan penemuan"]
     ],
     "faq_title": "Soalan <span class=\"script\">Lazim</span>",
     "faq": [
       ["Untuk siapa Pemeriksaan Kesihatan ini?", "Kilang, loji dan premis komersial yang mahukan gambaran jelas tentang pematuhan dan prestasi alam sekitar mereka, termasuk pembuatan, kimia, sawit, makanan & minuman, farmaseutikal, utiliti, pembinaan dan pengurusan sisa."],
+      ["Bagaimana harga Pakej A ditentukan?", "Mengikut tahap anda. A1 untuk hingga 5 titik pemeriksaan, A2 untuk 6 hingga 10 dan A3 untuk 11 hingga 20 atau tapak berisiko tinggi. Ceritakan tentang tapak anda dan kami akan sahkan tahap serta harga dalam sebut harga bertulis."],
       ["Adakah ini audit rasmi?", "Tidak. Ia saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan lebih awal. Jika perlu, kami akan mencadangkan kerja teknikal lanjut atau proses peraturan yang berkaitan."],
       ["Adakah anda melayani tapak di luar Pulau Pinang?", "Ya. Kami melayani pelanggan di seluruh Malaysia. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang."],
       ["Bolehkah saya terus ke Pakej B atau C?", "Boleh. Setiap pakej adalah berasingan. Jika anda sudah tahu sistem mana yang perlu diberi perhatian, kami boleh terus menskop Pakej B atau C."]
@@ -320,6 +332,15 @@
       ]
     ],
     "buyers_note": "Produk kami dibekalkan kepada perniagaan untuk kegunaan industri dan komersial. Sesetengah bahan kimia dikawal di bawah undang-undang Malaysia dan mungkin memerlukan permit pembeli; kami akan nasihatkan anda sebelum membuat pesanan.",
+    "gallery_title": "Contoh <span class=\"script\">Gambar</span>",
+    "gallery_note": "Gambar contoh sahaja. Produk yang kami bekalkan bergantung pada gred dan pembekal. Klik gambar untuk paparan besar berserta kreditnya.",
+    "photo": "Foto",
+    "view_larger": "Lihat gambar lebih besar",
+    "lb_close": "Tutup",
+    "lb_prev": "Gambar sebelum",
+    "lb_next": "Gambar seterusnya",
+    "photos_count": "gambar",
+    "credits_link": "Kredit foto",
     "quote_btn": "Minta Sebut Harga",
     "wa_text": "Salam UNA Envirotech, saya ingin sebut harga untuk",
     "products_title": "Produk Dalam <span class=\"script\">Kategori Ini</span>",

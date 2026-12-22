@@ -72,7 +72,7 @@
     <div class="reveal">
       <div class="card" style="padding:36px">
         <span class="eyebrow">UNA Environmental Health Check&trade;</span>
-        <div class="offer-badge"><div><small>{{ t.ehc.offer_from }}</small><div class="price">{{ t.ehc.offer_price }}</div></div><small>{{ t.ehc.offer_note|safe }}</small></div>
+        <a class="offer-badge" href="{{ link('health_check') }}#pricing-terms"><div><small>{{ t.ehc.offer_from }}</small><div class="price">{{ t.ehc.offer_price }}</div></div><small>{{ t.ehc.offer_note|safe }}</small></a>
         <ul class="checks checks--one">
           {% for p in h.ehc_points %}<li>{{ icon('check')|safe }}{{ p }}</li>{% endfor %}
         </ul>

@@ -1,0 +1,129 @@
+{
+ "prod_chem": [
+  {
+   "f": "chem-caustic",
+   "en": "Caustic soda (sodium hydroxide) pellets, used to raise pH",
+   "ms": "Butiran soda kaustik (natrium hidroksida), untuk menaikkan pH",
+   "author": "Walkerma",
+   "license": "Public domain",
+   "license_url": "https://en.wikipedia.org/wiki/Public_domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sodium_hydroxide.jpg"
+  },
+  {
+   "f": "chem-alum",
+   "en": "Alum crystals, a common coagulant for clearing turbid water",
+   "ms": "Kristal tawas (alum), koagulan biasa untuk menjernihkan air keruh",
+   "author": "Walkerma",
+   "license": "Public domain",
+   "license_url": "https://en.wikipedia.org/wiki/Public_domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alum.jpg"
+  },
+  {
+   "f": "chem-plant",
+   "en": "Flocculation and settling tanks at a treatment plant, where these chemicals are dosed",
+   "ms": "Tangki flokulasi dan enapan di loji rawatan, tempat bahan kimia ini didos",
+   "author": "Brandonrush",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Fort_Smith_Municipal_Water_Plant_02.jpg"
+  }
+ ],
+ "prod_carbon": [
+  {
+   "f": "carbon-block",
+   "en": "Activated carbon in powder and block form",
+   "ms": "Karbon teraktif dalam bentuk serbuk dan blok",
+   "author": "Ravedave",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5/",
+   "source": "https://commons.wikimedia.org/wiki/File:Activated_Carbon.jpg"
+  },
+  {
+   "f": "carbon-powder",
+   "en": "Powdered activated carbon sample",
+   "ms": "Sampel serbuk karbon teraktif",
+   "author": "Aariuser I",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Activated_carbon_A.jpg"
+  },
+  {
+   "f": "carbon-glasses",
+   "en": "Activated carbon removing colour from a liquid (left) compared with untreated liquid (right)",
+   "ms": "Karbon teraktif menyingkirkan warna daripada cecair (kiri) berbanding cecair tanpa rawatan (kanan)",
+   "author": "Pixelmaniac pictures",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Activated_carbon.JPG"
+  },
+  {
+   "f": "carbon-filters",
+   "en": "Activated carbon filter vessels in a water treatment room",
+   "ms": "Tangki penapis karbon teraktif di bilik rawatan air",
+   "author": "Ventrovert",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Activated_Carbon_Filters.png"
+  }
+ ],
+ "prod_resin": [
+  {
+   "f": "resin-pile",
+   "en": "Ion exchange resin beads",
+   "ms": "Manik resin penukar ion",
+   "author": "Tomásdearg92",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Ion_Exchange_Resin_Beads_2.jpg"
+  },
+  {
+   "f": "resin-beads",
+   "en": "Close-up of ion exchange resin beads",
+   "ms": "Gambar dekat manik resin penukar ion",
+   "author": "Bugman (English Wikipedia)",
+   "license": "Public domain",
+   "license_url": "https://en.wikipedia.org/wiki/Public_domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ion_exchange_resin_beads.jpg"
+  }
+ ],
+ "prod_test": [
+  {
+   "f": "ph-strips",
+   "en": "pH indicator paper showing different colours for acidic and alkaline samples",
+   "ms": "Kertas penunjuk pH menunjukkan warna berbeza bagi sampel berasid dan beralkali",
+   "author": "AgrisR",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:PH_indicator_paper_with_multiple_colours.jpg"
+  },
+  {
+   "f": "ph-roll",
+   "en": "Universal pH paper roll with colour chart",
+   "ms": "Gulungan kertas pH universal dengan carta warna",
+   "author": "Kiyok",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:PH_indicator_paper_roll.jpg"
+  }
+ ],
+ "prod_spill": [
+  {
+   "f": "spill-boom",
+   "en": "Oil containment boom holding back an oil spill on water",
+   "ms": "Boom pembendung minyak menahan tumpahan minyak di air",
+   "author": "Steve Martarano, U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "license_url": "https://en.wikipedia.org/wiki/Public_domain",
+   "source": "https://commons.wikimedia.org/wiki/File:An_oil_boom_used_to_contain_the_oil_spill_along_the_coast.jpg"
+  },
+  {
+   "f": "spill-store",
+   "en": "Hazardous materials store with safety signs and a spill response station",
+   "ms": "Stor bahan berbahaya dengan papan tanda keselamatan dan stesen tindakan tumpahan",
+   "author": "Alexandra Scarella",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Bodega_de_Residuos_Peligrosos.jpg"
+  }
+ ]
+}

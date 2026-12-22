@@ -2,6 +2,7 @@
 {% from "_macros.html" import wave, underline with context %}
 {% set p = t.products %}
 {% set c = p.cats[page] %}
+{% set gal = pimg[page] %}
 {% set wa = "https://wa.me/" ~ company.wa_number ~ "?text=" ~ (p.wa_text ~ " " ~ c.name)|urlencode %}
 {% set quote = link('contact') ~ "?interest=7&product=" ~ c.name|urlencode %}
 {% block main %}
@@ -18,7 +19,8 @@
         <a class="btn btn--wa" href="{{ wa }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
       </div>
     </div>
-    <div class="prod-visual big {{ p.colors[page] }}" aria-hidden="true">{{ icon(p.icons[page])|safe }}</div>
+    {% if gal %}<button type="button" class="prod-visual big photo {{ p.colors[page] }}" data-lb="0" aria-label="{{ p.view_larger }}: {{ gal[0][lang] }}"><img src="{{ root }}assets/img/products/{{ gal[0].f }}.webp" alt="{{ gal[0][lang] }}" width="600" height="420"><span class="zoom-hint">{{ icon('zoom')|safe }}</span></button>
+    {% else %}<div class="prod-visual big {{ p.colors[page] }}" aria-hidden="true">{{ icon(p.icons[page])|safe }}</div>{% endif %}
   </div>
   {{ wave() }}
 </section>
@@ -27,6 +29,17 @@
   <div class="container" style="max-width:900px">
     <p class="lead prod-intro">{{ c.intro }}</p>
   </div>
+  {% if gal %}
+  <div class="container">
+    <div class="sec-head" style="margin-top:40px"><h2>{{ p.gallery_title|safe }}</h2>{{ underline() }}</div>
+    <div class="gallery">
+      {% for g in gal %}
+      <figure class="reveal"><button type="button" data-lb="{{ loop.index0 }}" aria-label="{{ p.view_larger }}: {{ g[lang] }}"><img src="{{ root }}assets/img/products/{{ g.f }}-sm.webp" alt="{{ g[lang] }}" width="640" height="480" loading="lazy"><span class="zoom-hint">{{ icon('zoom')|safe }}</span></button><figcaption>{{ g[lang] }}</figcaption></figure>
+      {% endfor %}
+    </div>
+    <p class="note center" style="margin-top:14px">{{ p.gallery_note }}</p>
+  </div>
+  {% endif %}
   <div class="container">
     <div class="sec-head" style="margin-top:40px"><h2>{{ p.products_title|safe }}</h2>{{ underline() }}</div>
     <div class="grid g-3">
@@ -73,4 +86,13 @@
     </div>
   </div>
 </section>
+{% if gal %}
+<dialog class="lightbox" id="lightbox" aria-label="{{ c.name }}" data-photo="{{ p.photo }}">
+  <button type="button" class="lb-close" aria-label="{{ p.lb_close }}">&times;</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="{{ p.lb_prev }}">&#8249;</button>
+  <figure><img alt=""><figcaption><span class="lb-cap"></span><small class="lb-credit"></small><span class="lb-count"></span></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" aria-label="{{ p.lb_next }}">&#8250;</button>
+</dialog>
+<script type="application/json" id="lb-meta">[{% for g in gal %}{"src": {{ (root ~ "assets/img/products/" ~ g.f ~ ".webp")|tojson }}, "cap": {{ g[lang]|tojson }}, "author": {{ g.author|tojson }}, "license": {{ g.license|tojson }}, "license_url": {{ g.license_url|tojson }}, "source": {{ g.source|tojson }}}{% if not loop.last %},{% endif %}{% endfor %}]</script>
+{% endif %}
 {% endblock %}

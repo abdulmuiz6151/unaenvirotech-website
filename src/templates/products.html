@@ -10,7 +10,8 @@
     <div class="prod-grid">
       {% for k in p.order %}{% set c = p.cats[k] %}
       <a class="prod-card reveal" href="{{ link(k) }}">
-        <div class="prod-visual {{ p.colors[k] }}">{{ icon(p.icons[k])|safe }}{% if c.soon %}<span class="soon">{{ p.coming_soon }}</span>{% endif %}</div>
+        {% set cover = pimg[k][0] if pimg[k] else None %}
+        <div class="prod-visual {{ p.colors[k] }}{% if cover %} photo{% endif %}">{% if cover %}<img src="{{ root }}assets/img/products/{{ cover.f }}-sm.webp" alt="{{ cover[lang] }}" width="640" height="480" loading="lazy"><span class="prod-badge">{{ icon(p.icons[k])|safe }}</span>{% else %}{{ icon(p.icons[k])|safe }}{% endif %}{% if c.soon %}<span class="soon">{{ p.coming_soon }}</span>{% endif %}</div>
         <div class="prod-body">
           <h3>{{ c.name }}</h3>
           <p>{{ c.short }}</p>
