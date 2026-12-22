@@ -55,7 +55,7 @@ PAGES = {
 # open the contact form with "Free Environmental Discovery Session" selected.
 LEADS = {
     "endpoint": "https://script.google.com/macros/s/AKfycbxm6oIx00KHhnBetVu9ykcfX9gHxjTJAY-f1DO7NO0wEdsriu2ksYeK3Uv2EtR4nsSrBA/exec",
-    "booking_url": "",
+    "booking_url": "https://calendar.app.google/vaV74rzjynRB2yEx8",
 }
 
 # Analytics. Leave an ID empty to switch that tool off. Nothing loads until the visitor
