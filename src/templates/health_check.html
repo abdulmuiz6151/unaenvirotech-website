@@ -1,6 +1,8 @@
 {% extends "base.html" %}
 {% from "_macros.html" import page_hero, underline with context %}
 {% set e = t.ehc %}
+{% block head %}<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Roboto+Condensed:wght@400;500;700;800&display=swap" rel="stylesheet">
+{% endblock %}
 {% block main %}
 <section class="page-hero has-img">
   <div class="ph-img" aria-hidden="true"><img src="{{ root }}assets/img/ph-team.webp" alt=""></div>
@@ -74,14 +76,61 @@
   </div>
 </section>
 
-<section class="section section--soft">
+{% set j = e.journey %}
+<section class="section section--soft" id="how-it-works">
   <div class="container">
     <div class="sec-head"><span class="eyebrow">{{ e.j_eyebrow }}</span><h2>{{ e.j_title|safe }}</h2>{{ underline() }}</div>
-    <div class="journey">
-      {% for j in e.journey %}<div class="step reveal"><span class="phase">{{ j[0] }}</span><div class="n">{{ loop.index }}</div><h3>{{ j[1] }}</h3><p>{{ j[2] }}</p></div>{% endfor %}
+  </div>
+  <div class="cj">
+    <div class="cj-head">
+      <img class="cj-photo" src="{{ root }}assets/img/cta.webp" alt="" width="1600" height="908" loading="lazy">
+      <img class="cj-logo" src="{{ root }}assets/img/logo-una.png" alt="UNA Envirotech – Innovating Green Solution" width="900" height="310" loading="lazy">
+      <div class="cj-title">
+        <p class="cj-kicker">{{ j.kicker }}</p>
+        <h3>{{ j.title|safe }}</h3>
+        <p class="cj-sub">{{ j.sub }}</p>
+      </div>
+      <p class="cj-script">{{ j.script|safe }}</p>
     </div>
-    <div class="timeline">
-      {% for x in e.timeline %}<div><b>{{ x[0]|safe }}</b><span>{{ x[1] }}</span></div>{% endfor %}
+    {% if j.intro %}<p class="cj-intro">{{ j.intro }}</p>{% endif %}
+
+    {% set ns = namespace(n=0) %}
+    <div class="cj-flow">
+      {% for p in j.phases %}
+      <div class="cj-phase" style="--n:{{ p.steps|length }}">
+        <ol class="cj-steps" start="{{ ns.n + 1 }}">
+          {% for s in p.steps %}{% set ns.n = ns.n + 1 %}
+          <li class="cj-step{% if ns.n is even %} is-blue{% endif %}">
+            <div class="cj-badge" aria-hidden="true"><b>{{ ns.n }}</b><i>{{ icon(s.icon)|safe }}</i><svg class="cj-arrow" viewBox="0 0 60 24" preserveAspectRatio="none"><path d="M0 0H48L60 12 48 24H0Z" fill="currentColor"/><path d="M33 5l7 7-7 7M42 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="2"/></svg></div>
+            <h4>{{ s.title }}</h4>
+            <p class="cj-tag">{{ s.sub }}</p>
+            <ul>{% for x in s.points %}{% if x is string %}<li>{{ x }}{% if loop.nextitem is defined and loop.nextitem is not string %}<ul>{% for y in loop.nextitem %}<li>{{ y }}</li>{% endfor %}</ul>{% endif %}</li>{% endif %}{% endfor %}</ul>
+            <div class="cj-out">{{ icon(s.out_icon)|safe }}<span>{{ s.out }}</span></div>
+          </li>
+          {% endfor %}
+        </ol>
+        <div class="cj-time"><b>{{ p.name }}</b><strong><span>{{ p.time }}</span></strong>{% if p.note %}<small>({{ p.note }})</small>{% endif %}</div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="cj-info">
+      <div class="cj-panel">
+        <h4>{{ j.feat_title }}</h4>
+        <ul class="cj-feat">{% for f in j.features %}<li>{{ icon(f[0])|safe }}<span><b>{{ f[1] }}</b> {{ f[2] }}</span></li>{% endfor %}</ul>
+      </div>
+      <div class="cj-panel cj-panel--green">
+        <h4>{{ j.del_title }}</h4>
+        <ul class="cj-del">{% for d in j.deliverables %}<li>{{ icon('tick')|safe }}<span>{{ d }}</span></li>{% endfor %}</ul>
+      </div>
+      <div class="cj-more" style="background-image:url('{{ root }}assets/img/journey-seedling.webp')">
+        <div><p class="cj-more-t">{{ j.more_title|safe }}</p><p>{{ j.more_text }}</p></div>
+      </div>
+    </div>
+
+    <div class="cj-foot">
+      <ul>{% for v in j['values'] %}<li>{{ icon(v[0])|safe }}<span>{{ v[1] }}</span></li>{% endfor %}</ul>
+      <p>Innovating <br>Green Solution</p>
     </div>
   </div>
 </section>

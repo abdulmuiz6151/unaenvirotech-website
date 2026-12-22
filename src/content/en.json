@@ -232,21 +232,218 @@
     ],
     "j_eyebrow": "Customer Journey",
     "j_title": "How It Works: <span class=\"script\">8 Simple Steps</span>",
-    "journey": [
-      ["Before", "Initial Engagement", "Tell us about your premises and your needs. We confirm the right package."],
-      ["Before", "Proposal & Agreement", "You receive a quotation and service order. Work is confirmed with a deposit."],
-      ["Before", "Pre-Assessment", "You complete a short pre-assessment form so our visit is focused."],
-      ["On-site", "Site Visit", "Between half a day and two days on site, depending on your level (A1 to A3), covering the 6 key areas and key inspection points."],
-      ["After", "Report", "A full report plus an executive snapshot for management."],
-      ["After", "Findings Presentation", "We walk your team through the findings and recommendations."],
-      ["After", "Sign-off", "Completion confirmation and final invoice."],
-      ["Ongoing", "Continued Support", "Optional follow-up through Package B or C."]
-    ],
-    "timeline": [
-      ["1&ndash;2 weeks", "Preparation before the site visit"],
-      ["&frac12;&ndash;2 days", "On-site assessment"],
-      ["5 working days", "Report after the site visit, then findings presentation"]
-    ],
+    "journey": {
+      "kicker": "Environmental Health Check (EHC) – Package A",
+      "title": "Customer <span>Journey</span>",
+      "sub": "From engagement to a cleaner, safer and more sustainable tomorrow",
+      "intro": "",
+      "script": "Sustainable Solutions, Real Impact",
+      "phases": [
+        {
+          "name": "Before site visit",
+          "time": "~ 1 – 2 weeks",
+          "note": "Depending on availability and readiness",
+          "steps": [
+            {
+              "icon": "chat",
+              "title": "Initial Engagement",
+              "sub": "Let's Connect",
+              "points": [
+                "You reach out to us (WhatsApp, call, email or meeting)",
+                "We understand your needs and explain Package A scope, process and fees",
+                "Discuss tentative date and next steps"
+              ],
+              "out_icon": "users",
+              "out": "Clear understanding of your needs"
+            },
+            {
+              "icon": "file-pen",
+              "title": "Proposal & Agreement",
+              "sub": "Clear Terms",
+              "points": [
+                "We issue Quotation (Q01) with Job Service Order, confirming your level (A1 to A3)",
+                "You review and confirm scope, date and terms",
+                "You sign and return the agreement",
+                "You make mobilisation deposit payment (Invoice INV01A)"
+              ],
+              "out_icon": "file",
+              "out": "Signed agreement and mobilisation payment received"
+            },
+            {
+              "icon": "clipboard",
+              "title": "Pre-Assessment",
+              "sub": "Be Prepared",
+              "points": [
+                "We send a short pre-assessment form (F01) for you to provide basic information",
+                "We confirm the site visit plan, key personnel and documentation to be prepared"
+              ],
+              "out_icon": "file",
+              "out": "Completed F01 and site visit arrangements"
+            }
+          ]
+        },
+        {
+          "name": "On-site assessment",
+          "time": "~ ½ – 2 days",
+          "note": "By level, A1 to A3",
+          "steps": [
+            {
+              "icon": "helmet",
+              "title": "Site Visit & Inspection",
+              "sub": "On-Site Assessment",
+              "points": [
+                "Our team conducts a structured site visit (half a day to 2 days, by level)",
+                "Visual inspection, field screening and interviews",
+                "Assessment based on 6 key areas (F03 – F08), with inspection points by level",
+                "We record findings, photographs and evidence"
+              ],
+              "out_icon": "factory",
+              "out": "On-site assessment completed"
+            }
+          ]
+        },
+        {
+          "name": "Reporting & discussion",
+          "time": "5 working days",
+          "note": "Report after the site visit, then findings presentation",
+          "steps": [
+            {
+              "icon": "file-chart",
+              "title": "Report Generation",
+              "sub": "Turning Findings into Insights",
+              "points": [
+                "We analyse the findings and prepare:",
+                [
+                  "Report (R01): summary for A1, full for A2 and A3",
+                  "Executive Snapshot (R02)"
+                ],
+                "Recommendations are prioritised and presented clearly",
+                "Technical review and approval before we issue the reports"
+              ],
+              "out_icon": "file",
+              "out": "R01 & R02 reviewed and approved"
+            },
+            {
+              "icon": "users",
+              "title": "Findings Presentation",
+              "sub": "Discuss & Plan Ahead",
+              "points": [
+                "We present the key findings to your team (on-site or online)",
+                "Discuss implications, answer your questions and agree on way forward",
+                "Identify opportunities for improvement and next steps (e.g. Package B or C, if needed)"
+              ],
+              "out_icon": "present",
+              "out": "Final presentation (P01)"
+            },
+            {
+              "icon": "file-check",
+              "title": "Sign-Off & Finalisation",
+              "sub": "Completion",
+              "points": [
+                "You receive the final reports (R01 & R02)",
+                "You sign the Service Completion Form (SCF01) to confirm completion and receipt",
+                "You make final payment (Invoice INV01B)"
+              ],
+              "out_icon": "check",
+              "out": "Signed SCF01 and final payment received"
+            }
+          ]
+        },
+        {
+          "name": "Project completion",
+          "time": "Ongoing support",
+          "note": "",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "Continued Support",
+              "sub": "Beyond the Report",
+              "points": [
+                "We remain available to support your improvement journey",
+                "Further assessment (Package B / C) if required",
+                "Advisory, monitoring and consultancy services"
+              ],
+              "out_icon": "leaf",
+              "out": "A safer, more compliant and more sustainable operation"
+            }
+          ]
+        }
+      ],
+      "feat_title": "Key Features of Package A",
+      "features": [
+        [
+          "clipboard",
+          "6 key areas",
+          "(F03 – F08)"
+        ],
+        [
+          "search",
+          "Up to 20 inspection points",
+          "by level, A1 to A3"
+        ],
+        [
+          "clock",
+          "~ ½ – 2 days",
+          "on-site assessment"
+        ],
+        [
+          "users",
+          "Experienced",
+          "technical team"
+        ],
+        [
+          "gear",
+          "Practical",
+          "recommendations"
+        ],
+        [
+          "leaf",
+          "Suitable for",
+          "all industries"
+        ]
+      ],
+      "del_title": "Deliverables to You",
+      "deliverables": [
+        "Job Service Order (Q01) – signed copy",
+        "Applicable assessment records (F03 – F08), where agreed",
+        "Environmental Health Check Report (R01)",
+        "Executive Environmental Health Snapshot (R02)",
+        "Final Technical Presentation (P01)",
+        "Service Completion Form (SCF01) – signed copy",
+        "Photographic records (as part of R01)",
+        "List of findings and recommendations",
+        "A clear action plan for improvement",
+        "Ongoing advisory support (if required)"
+      ],
+      "more_title": "More<br>Than Compliance",
+      "more_text": "We partner with you to build a cleaner, safer and more sustainable tomorrow.",
+      "values": [
+        [
+          "leaf",
+          "Sustainable Solutions"
+        ],
+        [
+          "gear",
+          "Engineering Excellence"
+        ],
+        [
+          "bulb",
+          "Innovation Technology"
+        ],
+        [
+          "recycle",
+          "Resource Efficiency"
+        ],
+        [
+          "shield-check",
+          "Regulatory Compliance"
+        ],
+        [
+          "users",
+          "Community & Environment"
+        ]
+      ]
+    },
     "faq_title": "Frequently Asked <span class=\"script\">Questions</span>",
     "faq": [
       ["Who is the Health Check for?", "Factories, plants and commercial premises that want a clear picture of their environmental compliance and performance, including manufacturing, chemical, palm oil, food & beverage, pharmaceutical, utilities, construction and waste management."],
