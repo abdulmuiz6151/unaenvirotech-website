@@ -1,0 +1,472 @@
+{
+ "pages": {
+  "wastewater": {
+   "slug": "services/industrial-wastewater-iets/",
+   "img": "v2-sol-water",
+   "icon": "drop",
+   "projects": [
+    "p09",
+    "p08",
+    "p03"
+   ],
+   "cta_interest": 3,
+   "en": {
+    "name": "Industrial Wastewater & IETS",
+    "title": "Industrial Wastewater & IETS Consultant | Penang, Kedah, Perak, Klang Valley | UNA Envirotech",
+    "description": "Industrial effluent treatment system (IETS) troubleshooting, optimisation and treatability studies for factories in Penang, Kedah, Perlis, Perak and the Klang Valley. Meet discharge limits with a clear, practical plan.",
+    "h1": "Industrial Wastewater & <span>IETS</span>",
+    "lead": "Keep your industrial effluent treatment system (IETS) within its discharge limits, at a lower running cost, with engineers who have tested and optimised treatment for real industrial wastewater.",
+    "problems_title": "Common problems we help solve",
+    "problems": [
+     "Effluent results above the discharge limits for COD, BOD, TSS, oil and grease or colour",
+     "Chemical dosing that costs more every month without better results",
+     "Sludge that settles poorly or a dissolved air flotation (DAF) unit that underperforms",
+     "A new product line or a bigger load that the existing system was not designed for",
+     "Monitoring records and logbooks that would not stand up to an inspection"
+    ],
+    "steps_title": "How we help",
+    "steps": [
+     [
+      "Assess",
+      "A site visit and review of your IETS, records and lab results, starting with the UNA Environmental Health Check where it fits."
+     ],
+     [
+      "Test & optimise",
+      "Jar tests and treatability studies to find the right coagulant, polymer and dose, and the process changes that matter most."
+     ],
+     [
+      "Improve & sustain",
+      "A prioritised action plan, operator training and follow-up monitoring so the results last."
+     ]
+    ],
+    "regs_title": "Regulations we work with",
+    "regs": [
+     "Environmental Quality Act 1974",
+     "Environmental Quality (Industrial Effluent) Regulations 2009",
+     "Sewage and industrial discharge requirements set by the Department of Environment (DOE)"
+    ],
+    "faq": [
+     [
+      "Can you help if our effluent already failed a DOE test?",
+      "Yes. We review the failing parameters and your treatment process, then give a prioritised plan of quick fixes and longer-term changes. We do not replace any statutory report the DOE asks for."
+     ],
+     [
+      "Do you design new treatment plants?",
+      "We focus on assessing, troubleshooting and optimising existing systems, with treatability studies to support upgrades. Where a new design needs a Professional Engineer's endorsement, we work with licensed partners."
+     ],
+     [
+      "How long does an assessment take?",
+      "A first site assessment usually takes half a day to two days, depending on the size of the site. Treatability studies are scoped in the quotation."
+     ]
+    ]
+   },
+   "ms": {
+    "name": "Air Sisa Industri & IETS",
+    "title": "Perunding Air Sisa Industri & IETS | Pulau Pinang, Kedah, Perak, Lembah Klang | UNA Envirotech",
+    "description": "Penyelesaian masalah, pengoptimuman dan kajian kebolehrawatan sistem rawatan efluen perindustrian (IETS) untuk kilang di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang. Patuhi had pelepasan dengan pelan yang jelas dan praktikal.",
+    "h1": "Air Sisa Industri & <span>IETS</span>",
+    "lead": "Pastikan sistem rawatan efluen perindustrian (IETS) anda kekal dalam had pelepasan, dengan kos operasi lebih rendah, bersama jurutera yang pernah menguji dan mengoptimumkan rawatan bagi air sisa industri sebenar.",
+    "problems_title": "Masalah biasa yang kami bantu selesaikan",
+    "problems": [
+     "Keputusan efluen melebihi had pelepasan bagi COD, BOD, TSS, minyak dan gris atau warna",
+     "Kos bahan kimia meningkat setiap bulan tanpa hasil yang lebih baik",
+     "Enapcemar sukar mendap atau unit pengapungan udara terlarut (DAF) kurang berkesan",
+     "Barisan produk baharu atau beban lebih tinggi yang tidak direka untuk sistem sedia ada",
+     "Rekod pemantauan dan buku log yang tidak cukup kemas untuk pemeriksaan"
+    ],
+    "steps_title": "Cara kami membantu",
+    "steps": [
+     [
+      "Nilai",
+      "Lawatan tapak dan semakan IETS, rekod dan keputusan makmal anda, bermula dengan Pemeriksaan Kesihatan Alam Sekitar UNA jika sesuai."
+     ],
+     [
+      "Uji & optimumkan",
+      "Ujian balang (jar test) dan kajian kebolehrawatan untuk mencari koagulan, polimer dan dos yang betul, serta perubahan proses yang paling penting."
+     ],
+     [
+      "Tambah baik & kekalkan",
+      "Pelan tindakan mengikut keutamaan, latihan operator dan pemantauan susulan supaya hasilnya kekal."
+     ]
+    ],
+    "regs_title": "Peraturan yang kami rujuk",
+    "regs": [
+     "Akta Kualiti Alam Sekeliling 1974",
+     "Peraturan-Peraturan Kualiti Alam Sekeliling (Efluen Perindustrian) 2009",
+     "Keperluan pelepasan yang ditetapkan oleh Jabatan Alam Sekitar (JAS)"
+    ],
+    "faq": [
+     [
+      "Bolehkah anda bantu jika efluen kami sudah gagal ujian JAS?",
+      "Ya. Kami semak parameter yang gagal dan proses rawatan anda, kemudian beri pelan mengikut keutamaan, dari pembetulan segera hingga perubahan jangka panjang. Kami tidak menggantikan laporan berkanun yang diminta oleh JAS."
+     ],
+     [
+      "Adakah anda mereka bentuk loji rawatan baharu?",
+      "Kami fokus pada penilaian, penyelesaian masalah dan pengoptimuman sistem sedia ada, dengan kajian kebolehrawatan untuk menyokong naik taraf. Jika reka bentuk baharu memerlukan pengesahan Jurutera Profesional, kami bekerjasama dengan rakan berlesen."
+     ],
+     [
+      "Berapa lama penilaian mengambil masa?",
+      "Penilaian tapak pertama biasanya mengambil setengah hari hingga dua hari, bergantung pada saiz tapak. Kajian kebolehrawatan ditetapkan skopnya dalam sebut harga."
+     ]
+    ]
+   }
+  },
+  "air": {
+   "slug": "services/air-pollution-control/",
+   "img": "v2-sol-air",
+   "icon": "wind",
+   "projects": [
+    "p05",
+    "p07"
+   ],
+   "cta_interest": 4,
+   "en": {
+    "name": "Air Pollution Control & Energy",
+    "title": "Air Pollution Control (APCS) & Boiler Energy Audit | Northern Malaysia & Klang Valley | UNA Envirotech",
+    "description": "Air pollution control system (APCS) assessment, scrubber, boiler and kiln performance studies and energy audits for factories in Penang, Kedah, Perlis, Perak and the Klang Valley.",
+    "h1": "Air Pollution Control <span>&amp; Energy</span>",
+    "lead": "Reduce stack emissions and wasted fuel. We assess your boilers, kilns, scrubbers and other air pollution control systems (APCS) and show you which changes cut emissions and cost.",
+    "problems_title": "Common problems we help solve",
+    "problems": [
+     "Dark smoke, dust or odour complaints from neighbours",
+     "Stack emission results close to or above the limits",
+     "A wet scrubber, cyclone or bag filter that no longer performs as designed",
+     "High fuel use in boilers, dryers or kilns",
+     "No clear baseline for energy use and emissions for ESG reporting"
+    ],
+    "steps_title": "How we help",
+    "steps": [
+     [
+      "Assess",
+      "A site visit to your emission sources and control systems, with a review of monitoring records and operating data."
+     ],
+     [
+      "Measure & study",
+      "Performance and energy studies on boilers, kilns and scrubbers, with field measurements where the scope needs them."
+     ],
+     [
+      "Improve",
+      "Practical recommendations on combustion, maintenance and control equipment, ranked by impact and cost."
+     ]
+    ],
+    "regs_title": "Regulations we work with",
+    "regs": [
+     "Environmental Quality Act 1974",
+     "Environmental Quality (Clean Air) Regulations 2014",
+     "Department of Environment (DOE) guidance on air pollution control systems"
+    ],
+    "faq": [
+     [
+      "Can you help with neighbour complaints about smoke or odour?",
+      "Yes. We look at the source, the control system and how it is operated, then recommend the changes most likely to stop the complaints."
+     ],
+     [
+      "Do you do energy audits?",
+      "Yes, focused on combustion equipment such as boilers and kilns, where fuel savings and lower emissions often go together."
+     ],
+     [
+      "Do you carry out official stack sampling?",
+      "Where official stack sampling is required, we work with accredited testing partners and help you act on the results."
+     ]
+    ]
+   },
+   "ms": {
+    "name": "Kawalan Pencemaran Udara & Tenaga",
+    "title": "Kawalan Pencemaran Udara (APCS) & Audit Tenaga Dandang | Utara Malaysia & Lembah Klang | UNA Envirotech",
+    "description": "Penilaian sistem kawalan pencemaran udara (APCS), kajian prestasi scrubber, dandang dan tanur serta audit tenaga untuk kilang di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang.",
+    "h1": "Kawalan Pencemaran Udara <span>&amp; Tenaga</span>",
+    "lead": "Kurangkan pelepasan cerobong dan pembaziran bahan api. Kami menilai dandang, tanur, scrubber dan sistem kawalan pencemaran udara (APCS) anda, dan tunjukkan perubahan yang mengurangkan pelepasan dan kos.",
+    "problems_title": "Masalah biasa yang kami bantu selesaikan",
+    "problems": [
+     "Aduan jiran tentang asap hitam, habuk atau bau",
+     "Keputusan pelepasan cerobong menghampiri atau melebihi had",
+     "Scrubber basah, siklon atau penapis beg yang tidak lagi berfungsi seperti reka bentuk",
+     "Penggunaan bahan api tinggi pada dandang, pengering atau tanur",
+     "Tiada data asas penggunaan tenaga dan pelepasan untuk laporan ESG"
+    ],
+    "steps_title": "Cara kami membantu",
+    "steps": [
+     [
+      "Nilai",
+      "Lawatan tapak ke punca pelepasan dan sistem kawalan, dengan semakan rekod pemantauan dan data operasi."
+     ],
+     [
+      "Ukur & kaji",
+      "Kajian prestasi dan tenaga bagi dandang, tanur dan scrubber, dengan pengukuran di lapangan jika skop memerlukannya."
+     ],
+     [
+      "Tambah baik",
+      "Cadangan praktikal tentang pembakaran, penyelenggaraan dan peralatan kawalan, disusun mengikut kesan dan kos."
+     ]
+    ],
+    "regs_title": "Peraturan yang kami rujuk",
+    "regs": [
+     "Akta Kualiti Alam Sekeliling 1974",
+     "Peraturan-Peraturan Kualiti Alam Sekeliling (Udara Bersih) 2014",
+     "Garis panduan Jabatan Alam Sekitar (JAS) tentang sistem kawalan pencemaran udara"
+    ],
+    "faq": [
+     [
+      "Bolehkah anda bantu jika jiran mengadu tentang asap atau bau?",
+      "Ya. Kami semak punca, sistem kawalan dan cara ia dikendalikan, kemudian cadangkan perubahan yang paling mungkin menghentikan aduan."
+     ],
+     [
+      "Adakah anda membuat audit tenaga?",
+      "Ya, khusus untuk peralatan pembakaran seperti dandang dan tanur, di mana penjimatan bahan api dan pelepasan yang lebih rendah selalunya seiring."
+     ],
+     [
+      "Adakah anda menjalankan persampelan cerobong rasmi?",
+      "Jika persampelan cerobong rasmi diperlukan, kami bekerjasama dengan rakan ujian bertauliah dan membantu anda bertindak berdasarkan keputusannya."
+     ]
+    ]
+   }
+  },
+  "waste": {
+   "slug": "services/scheduled-waste-management/",
+   "img": "v2-sol-esg",
+   "icon": "recycle",
+   "projects": [
+    "p01",
+    "p02"
+   ],
+   "cta_interest": 5,
+   "en": {
+    "name": "Scheduled Waste & Circular Economy",
+    "title": "Scheduled Waste Management Consultant | Penang, Kedah, Perak, Klang Valley | UNA Envirotech",
+    "description": "Scheduled waste management advice, storage and record checks, waste reduction and circular economy solutions for factories in Penang, Kedah, Perlis, Perak and the Klang Valley.",
+    "h1": "Scheduled Waste <span>&amp; Circular Economy</span>",
+    "lead": "Handle scheduled waste the right way, keep records ready for inspection, and find waste streams that can become a resource instead of a cost.",
+    "problems_title": "Common problems we help solve",
+    "problems": [
+     "Unsure which waste codes apply to your waste streams",
+     "A waste store that is poorly labelled, bunded or ventilated",
+     "Consignment records that are incomplete or hard to find",
+     "Waste disposal costs that keep rising",
+     "Wanting to reduce, reuse or recover waste as part of your ESG goals"
+    ],
+    "steps_title": "How we help",
+    "steps": [
+     [
+      "Assess",
+      "A review of your waste streams, storage area and records, often as part of the UNA Environmental Health Check."
+     ],
+     [
+      "Organise",
+      "Clear actions for labelling, storage, inventory and record keeping, with training for the staff who handle waste."
+     ],
+     [
+      "Reduce & recover",
+      "Options to cut waste at source and to treat, reuse or recover suitable streams, backed by our research in composting and carbon materials."
+     ]
+    ],
+    "regs_title": "Regulations we work with",
+    "regs": [
+     "Environmental Quality Act 1974",
+     "Environmental Quality (Scheduled Wastes) Regulations 2005",
+     "Department of Environment (DOE) guidance on scheduled waste storage and transport"
+    ],
+    "faq": [
+     [
+      "Are you a licensed scheduled waste contractor?",
+      "No. We advise on handling, storage, records and waste reduction, and help you work with licensed contractors and premises for transport and disposal."
+     ],
+     [
+      "Can you check our waste store before an inspection?",
+      "Yes. A site check covers labelling, containers, storage conditions and records, with a short list of fixes."
+     ],
+     [
+      "Can our waste become a product?",
+      "Sometimes. Our team has worked on composting and on activated carbon from palm shell. We assess whether a stream is suitable before you invest."
+     ]
+    ]
+   },
+   "ms": {
+    "name": "Buangan Terjadual & Ekonomi Kitaran",
+    "title": "Perunding Pengurusan Buangan Terjadual | Pulau Pinang, Kedah, Perak, Lembah Klang | UNA Envirotech",
+    "description": "Nasihat pengurusan buangan terjadual, semakan stor dan rekod, pengurangan sisa dan penyelesaian ekonomi kitaran untuk kilang di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang.",
+    "h1": "Buangan Terjadual <span>&amp; Ekonomi Kitaran</span>",
+    "lead": "Uruskan buangan terjadual dengan betul, pastikan rekod sedia untuk pemeriksaan, dan kenal pasti aliran sisa yang boleh menjadi sumber, bukan kos.",
+    "problems_title": "Masalah biasa yang kami bantu selesaikan",
+    "problems": [
+     "Tidak pasti kod buangan yang terpakai bagi aliran sisa anda",
+     "Stor sisa yang kurang label, benteng atau pengudaraan",
+     "Rekod konsainan yang tidak lengkap atau sukar dicari",
+     "Kos pelupusan sisa yang terus meningkat",
+     "Ingin mengurang, mengguna semula atau memulih sisa sebagai sebahagian matlamat ESG"
+    ],
+    "steps_title": "Cara kami membantu",
+    "steps": [
+     [
+      "Nilai",
+      "Semakan aliran sisa, kawasan simpanan dan rekod anda, selalunya sebagai sebahagian Pemeriksaan Kesihatan Alam Sekitar UNA."
+     ],
+     [
+      "Susun",
+      "Tindakan jelas untuk label, simpanan, inventori dan penyimpanan rekod, dengan latihan untuk kakitangan yang mengendalikan sisa."
+     ],
+     [
+      "Kurangkan & pulihkan",
+      "Pilihan untuk mengurangkan sisa dari punca dan merawat, mengguna semula atau memulih aliran yang sesuai, disokong penyelidikan kami dalam pengkomposan dan bahan karbon."
+     ]
+    ],
+    "regs_title": "Peraturan yang kami rujuk",
+    "regs": [
+     "Akta Kualiti Alam Sekeliling 1974",
+     "Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005",
+     "Garis panduan Jabatan Alam Sekitar (JAS) tentang penyimpanan dan pengangkutan buangan terjadual"
+    ],
+    "faq": [
+     [
+      "Adakah anda kontraktor buangan terjadual berlesen?",
+      "Tidak. Kami memberi nasihat tentang pengendalian, simpanan, rekod dan pengurangan sisa, dan membantu anda bekerjasama dengan kontraktor dan premis berlesen untuk pengangkutan dan pelupusan."
+     ],
+     [
+      "Bolehkah anda semak stor sisa kami sebelum pemeriksaan?",
+      "Ya. Semakan tapak meliputi label, bekas, keadaan simpanan dan rekod, dengan senarai pembetulan yang ringkas."
+     ],
+     [
+      "Bolehkah sisa kami menjadi produk?",
+      "Kadang-kadang. Pasukan kami pernah bekerja dalam pengkomposan dan karbon teraktif daripada tempurung sawit. Kami nilai kesesuaian sesuatu aliran sebelum anda melabur."
+     ]
+    ]
+   }
+  },
+  "compliance": {
+   "slug": "services/environmental-compliance-audit/",
+   "img": "v2-sol-monitor",
+   "icon": "shield-check",
+   "projects": [
+    "p09",
+    "p05",
+    "p01"
+   ],
+   "cta_interest": 0,
+   "en": {
+    "name": "Environmental Compliance Assessment",
+    "title": "Environmental Compliance Assessment for Factories | Penang & Northern Malaysia | UNA Envirotech",
+    "description": "Environmental compliance screening and advisory for factories in Penang, Kedah, Perlis, Perak and the Klang Valley: permits, effluent, emissions, scheduled waste and records, with a clear action plan before the DOE inspects.",
+    "h1": "Environmental Compliance <span>Assessment</span>",
+    "lead": "Find your environmental compliance gaps before an inspection does. We check permits, effluent, emissions, scheduled waste and records across six key areas, and give you a prioritised plan.",
+    "problems_title": "When factories call us",
+    "problems": [
+     "A Department of Environment (DOE) inspection, notice or compound",
+     "A customer or head office asking for environmental or ESG evidence",
+     "A new environmental manager who needs a clear starting point",
+     "Expansion plans that may change what permits and controls you need",
+     "Records spread across files and people, with no single view"
+    ],
+    "steps_title": "How we help",
+    "steps": [
+     [
+      "Screen",
+      "The UNA Environmental Health Check: a structured site assessment of 6 key areas, from half a day to two days on site."
+     ],
+     [
+      "Report",
+      "A report within 5 working days after the site visit, with findings, photos and a prioritised action plan."
+     ],
+     [
+      "Act",
+      "Support to close the gaps, through a technical study (Package B) or corrective action and training (Package C)."
+     ]
+    ],
+    "regs_title": "Areas we check",
+    "regs": [
+     "Environmental management, permits and records",
+     "Water and wastewater",
+     "Air pollution control",
+     "Waste management",
+     "Sustainability and ESG",
+     "Site conditions, drainage and chemical storage"
+    ],
+    "faq": [
+     [
+      "Is this an official DOE audit?",
+      "No. It is a preliminary screening that shows your risks and priorities. It does not certify compliance or replace any statutory report the law requires."
+     ],
+     [
+      "How much does it cost?",
+      "Package A starts from RM2,500 (A1), with an introductory price of RM1,500 for our first 10 clients. Larger sites are quoted by level."
+     ],
+     [
+      "Can we start with something free?",
+      "Yes. Take the 2-minute online self-check, or book a free Discovery Session with our team."
+     ]
+    ]
+   },
+   "ms": {
+    "name": "Penilaian Pematuhan Alam Sekitar",
+    "title": "Penilaian Pematuhan Alam Sekitar untuk Kilang | Pulau Pinang & Utara Malaysia | UNA Envirotech",
+    "description": "Saringan dan nasihat pematuhan alam sekitar untuk kilang di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang: permit, efluen, pelepasan, buangan terjadual dan rekod, dengan pelan tindakan jelas sebelum pemeriksaan JAS.",
+    "h1": "Penilaian Pematuhan <span>Alam Sekitar</span>",
+    "lead": "Kenal pasti jurang pematuhan alam sekitar anda sebelum pemeriksaan. Kami menyemak permit, efluen, pelepasan, buangan terjadual dan rekod dalam enam bidang utama, dan memberi pelan mengikut keutamaan.",
+    "problems_title": "Bila kilang menghubungi kami",
+    "problems": [
+     "Pemeriksaan, notis atau kompaun daripada Jabatan Alam Sekitar (JAS)",
+     "Pelanggan atau ibu pejabat meminta bukti alam sekitar atau ESG",
+     "Pengurus alam sekitar baharu yang memerlukan titik mula yang jelas",
+     "Rancangan pembesaran yang mungkin mengubah permit dan kawalan yang diperlukan",
+     "Rekod yang berselerak dalam pelbagai fail dan orang, tanpa satu gambaran menyeluruh"
+    ],
+    "steps_title": "Cara kami membantu",
+    "steps": [
+     [
+      "Saring",
+      "Pemeriksaan Kesihatan Alam Sekitar UNA: penilaian tapak berstruktur bagi 6 bidang utama, setengah hari hingga dua hari di tapak."
+     ],
+     [
+      "Lapor",
+      "Laporan dalam 5 hari bekerja selepas lawatan tapak, dengan penemuan, gambar dan pelan tindakan mengikut keutamaan."
+     ],
+     [
+      "Bertindak",
+      "Sokongan untuk menutup jurang, melalui kajian teknikal (Pakej B) atau tindakan pembetulan dan latihan (Pakej C)."
+     ]
+    ],
+    "regs_title": "Bidang yang kami semak",
+    "regs": [
+     "Pengurusan alam sekitar, permit dan rekod",
+     "Air dan air sisa",
+     "Kawalan pencemaran udara",
+     "Pengurusan sisa",
+     "Kelestarian dan ESG",
+     "Keadaan tapak, saliran dan simpanan bahan kimia"
+    ],
+    "faq": [
+     [
+      "Adakah ini audit rasmi JAS?",
+      "Tidak. Ia saringan awal yang menunjukkan risiko dan keutamaan anda. Ia tidak mengesahkan pematuhan atau menggantikan laporan berkanun yang dikehendaki undang-undang."
+     ],
+     [
+      "Berapakah kosnya?",
+      "Pakej A bermula RM2,500 (A1), dengan harga perkenalan RM1,500 untuk 10 pelanggan pertama kami. Tapak yang lebih besar disebut harga mengikut tahap."
+     ],
+     [
+      "Bolehkah kami mula dengan sesuatu yang percuma?",
+      "Boleh. Cuba semakan kendiri dalam talian 2 minit, atau tempah Sesi Penerokaan percuma bersama pasukan kami."
+     ]
+    ]
+   }
+  }
+ },
+ "ui": {
+  "en": {
+   "related": "Related track record",
+   "areas_title": "Where we work",
+   "faq_title": "Frequently asked questions",
+   "cta_title": "Talk to our technical team",
+   "cta_text": "Tell us about your site. We can look at it with you in a free Discovery Session, or you can start with the 2-minute self-check.",
+   "more": "Learn more",
+   "services": "Services"
+  },
+  "ms": {
+   "related": "Rekod projek berkaitan",
+   "areas_title": "Kawasan liputan",
+   "faq_title": "Soalan lazim",
+   "cta_title": "Berbincang dengan pasukan teknikal kami",
+   "cta_text": "Ceritakan tentang tapak anda. Kami boleh menelitinya bersama anda dalam Sesi Penerokaan percuma, atau anda boleh mula dengan semakan kendiri 2 minit.",
+   "more": "Ketahui lanjut",
+   "services": "Perkhidmatan"
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave, underline, proj_card, proj_modals, book_btn with context %}
+{% set c = svc[lang] %}{% set u = svc_ui[lang] %}
+{% block main %}
+<section class="page-hero has-img">
+  <div class="ph-img" aria-hidden="true"><img src="{{ root }}assets/img/{{ svc.img }}.webp" alt=""></div>
+  <div class="container">
+    <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / <a href="{{ link('solutions') }}">{{ t.nav.solutions }}</a> / {{ c.name }}</div>
+    <h1>{{ c.h1|safe }}</h1>
+    <p class="lead">{{ c.lead }}</p>
+    <div class="btn-row" style="margin-top:22px">{{ book_btn('btn--green') }}<a class="btn btn--wa" href="{{ wa_link }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a></div>
+  </div>
+  {{ wave() }}
+</section>
+
+<section class="section svc" data-cta="svc_problems">
+  <div class="container svc-grid">
+    <div class="reveal">
+      <h2 class="svc-h">{{ c.problems_title }}</h2>
+      <ul class="svc-list">{% for x in c.problems %}<li>{{ icon('tick')|safe }}<span>{{ x }}</span></li>{% endfor %}</ul>
+    </div>
+    <div class="reveal svc-regs">
+      <h2 class="svc-h">{{ c.regs_title }}</h2>
+      <ul>{% for x in c.regs %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" data-cta="svc_steps">
+  <div class="container">
+    <div class="sec-head"><h2>{{ c.steps_title }}</h2>{{ underline() }}</div>
+    <ol class="svc-steps">{% for s in c.steps %}<li class="reveal"><b>{{ loop.index }}</b><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>{% endfor %}</ol>
+  </div>
+</section>
+
+{% set items = pj['items']|selectattr('code', 'in', svc.projects)|list %}
+{% if items %}
+<section class="v2-proj v2-proj--page" data-cta="svc_projects">
+  <div class="container">
+    <div class="sec-head"><h2>{{ u.related }}</h2>{{ underline() }}</div>
+    <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
+    <div class="pj-grid" data-pj-group>{% for it in items %}{{ proj_card(it) }}{% endfor %}</div>
+  </div>
+  {{ proj_modals(items) }}
+</section>
+{% endif %}
+
+<section class="section" data-cta="svc_faq">
+  <div class="container">
+    <div class="sec-head"><h2>{{ u.faq_title }}</h2>{{ underline() }}</div>
+    <div class="faq">{% for q in c.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>{% endfor %}</div>
+    <p class="svc-areas">{{ icon('pin')|safe }}<span><b>{{ u.areas_title }}:</b> {{ t.ui.areas_served }}</span></p>
+  </div>
+</section>
+
+<section class="section section--soft section--tight" data-cta="svc_cta">
+  <div class="container center">
+    <h2>{{ u.cta_title }}</h2>
+    <p class="lead" style="max-width:720px;margin:10px auto 22px">{{ u.cta_text }}</p>
+    <div class="btn-row" style="justify-content:center">{{ book_btn('btn--green') }}<a class="btn btn--outline" href="{{ link('self_check') }}">{{ t.ui.self_check_btn }} {{ icon('arrow')|safe }}</a><a class="btn btn--outline" href="{{ link('contact') }}?interest={{ svc.cta_interest }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a></div>
+  </div>
+</section>
+{% endblock %}

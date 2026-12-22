@@ -59,6 +59,11 @@ PROJECTS = json.loads((ROOT / "src" / "content" / "projects.json").read_text(enc
 for _p in PROJECTS:
     PAGES["proj_" + _p["code"]] = ("project_detail.html", "projects/%s-%s/" % (_p["code"], _slug(_p["title"])), "projects")
 
+# Service landing pages (SEO and ads), content in src/content/services.json
+SERVICES = json.loads((ROOT / "src" / "content" / "services.json").read_text(encoding="utf-8"))
+for _k, _v in SERVICES["pages"].items():
+    PAGES["svc_" + _k] = ("service.html", _v["slug"], "solutions")
+
 # Lead capture. "endpoint" is the Google Apps Script web app URL (tools/leads-apps-script.gs) that saves
 # form submissions to a Google Sheet. "booking_url" is the Google Calendar booking page for the free
 # Discovery Session. Leave either empty: forms then work by WhatsApp/email only, and booking buttons
@@ -105,11 +110,19 @@ def page_jsonld(key, t, meta, canonical, L):
     home = SITE_URL + "/" + lang_prefix(L["code"])
     if key not in ("home", "404"):
         crumbs = [{"@type": "ListItem", "position": 1, "name": t["nav"]["home"], "item": home}]
-        if key.startswith("proj_") or key.startswith("prod_"):
-            parent = "projects" if key.startswith("proj_") else "products"
+        if key.startswith("proj_") or key.startswith("prod_") or key.startswith("svc_"):
+            parent = {"proj": "projects", "prod": "products", "svc": "solutions"}[key.split("_")[0]]
             crumbs.append({"@type": "ListItem", "position": 2, "name": t["nav"][parent], "item": home + PAGES[parent][1]})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": meta["title"].split(" | ")[0], "item": canonical})
         out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+    if key.startswith("svc_"):
+        c = SERVICES["pages"][key[4:]][L["code"]]
+        out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q[0], "acceptedAnswer": {"@type": "Answer", "text": q[1]}} for q in c["faq"]]})
+        out.append({"@context": "https://schema.org", "@type": "Service", "name": c["name"], "url": canonical,
+                    "description": c["description"],
+                    "provider": {"@type": "ProfessionalService", "name": "UNA Envirotech Sdn. Bhd.", "url": SITE_URL + "/"},
+                    "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}]})
     if key == "health_check":
         import re as _re
         strip = lambda x: _re.sub(r"<[^>]+>", "", x)
@@ -209,6 +222,9 @@ def build():
 
             meta = t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]
             proj = proj_prev = proj_next = None
+            svc = SERVICES["pages"].get(key[4:]) if key.startswith("svc_") else None
+            if svc:
+                meta = {"title": svc[L["code"]]["title"], "description": svc[L["code"]]["description"]}
             if key.startswith("proj_"):
                 i = next(n for n, x in enumerate(PROJECTS) if "proj_" + x["code"] == key)
                 proj, proj_prev, proj_next = PROJECTS[i], PROJECTS[i - 1], PROJECTS[(i + 1) % len(PROJECTS)]
@@ -216,7 +232,7 @@ def build():
                         "description": "%s. %s, %s. %s" % (proj["subtitle"], proj["location"], proj["period"], proj["outcome"])}
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
-                t=t, page=key, meta=meta, page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
+                t=t, page=key, meta=meta, svc=svc, svc_ui=SERVICES["ui"], page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
                 company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, pj=pj, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),

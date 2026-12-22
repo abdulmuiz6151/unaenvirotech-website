@@ -12,6 +12,8 @@
       <div class="tcard-body">
         <p>{{ sv[3] }}</p>
         <ul>{% for x in sv[4] %}<li>{{ icon('tick')|safe }}<span>{{ x|safe }}</span></li>{% endfor %}</ul>
+        {% set sk = {1: 'svc_compliance', 2: 'svc_wastewater', 3: 'svc_air', 4: 'svc_waste'}.get(loop.index) %}
+        {% if sk %}<a class="link-more" href="{{ link(sk) }}">{{ svc_ui[lang].more }} {{ icon('arrow')|safe }}</a>{% endif %}
       </div>
     </article>
     {% endfor %}
