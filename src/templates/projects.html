@@ -1,35 +1,23 @@
 {% extends "base.html" %}
-{% from "_macros.html" import page_hero with context %}
+{% from "_macros.html" import page_hero, underline, proj_card, proj_modals with context %}
 {% set p = t.projects %}
 {% block main %}
 {{ page_hero(p.h1, p.lead, t.nav.projects, 'ph-plant') }}
 
-<section class="section">
+<section class="v2-proj v2-proj--page">
   <div class="container">
-    <div class="notice">{{ icon('info')|safe }}<div>{{ p.notice }}</div></div>
-    <div class="stats" style="margin-bottom:64px">
-      {% for s in p.stats %}<div class="stat reveal"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}
+    <div class="pj-stats">
+      {% for s in p.stats %}<div class="reveal"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}
     </div>
-    {% for c in p.cats %}
-    {% set outer = loop %}
-    <div class="cat">
-      <div class="cat-head">
-        <div class="ico-circle"{% if outer.index is even %} style="background:linear-gradient(135deg,#0A43A8,#082C63)"{% endif %}>{{ icon(c[0])|safe }}</div>
-        <div><h2>{{ c[1] }}</h2><p>{{ c[2] }}</p></div>
-      </div>
-      <div class="grid {% if c[3]|length == 3 %}g-3{% else %}g-2{% endif %}">
-        {% for pr in c[3] %}
-        <article class="proj reveal{% if outer.index is even %} navy{% endif %}">
-          <div class="meta">{% for m in pr[3] %}<span>{{ m|safe }}</span>{% endfor %}</div>
-          <h3>{{ pr[1]|safe }}</h3>
-          <div class="client">{{ p.client_label }}: {{ pr[2]|safe }}</div>
-          <p>{{ pr[4]|safe }}</p>
-          <ul>{% for x in pr[5] %}<li>{{ x|safe }}</li>{% endfor %}</ul>
-        </article>
-        {% endfor %}
-      </div>
+    <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
+    <div class="pj-filter" role="toolbar" aria-label="Filter">
+      <button type="button" class="active" data-filter="all" aria-pressed="true">{{ t.v2.all }} <span>{{ pj['items']|length }}</span></button>
+      {% for k, c in pj.cats.items() %}<button type="button" data-filter="{{ k }}" aria-pressed="false">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }} <span>{{ pj['items']|selectattr('cat','equalto',k)|list|length }}</span></button>{% endfor %}
     </div>
-    {% endfor %}
+    <div class="pj-grid" data-pj-group>
+      {% for it in pj['items'] %}{{ proj_card(it) }}{% endfor %}
+    </div>
   </div>
+  {{ proj_modals(pj['items']) }}
 </section>
 {% endblock %}

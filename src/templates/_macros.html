@@ -21,19 +21,37 @@
 {%- endmacro %}
 
 {% macro values_band(title) -%}
-<section class="values">
+<section class="v2-values">
+  <svg class="v2-values__lines" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#7CE3A0" stroke-opacity=".35"><path d="M600 10 C 470 60, 420 160, 260 250"/><path d="M600 40 C 490 90, 440 180, 300 260"/><path d="M600 80 C 510 120, 470 200, 360 260"/></g><path d="M520 70c40-30 70-20 80-10-30 30-60 32-80 10Z" fill="none" stroke="#9BF0B8" stroke-opacity=".5"/></svg>
   <div class="container">
     <h2>{{ title|safe }}</h2>
-    <div class="values-grid">
+    <div class="v2-values__grid">
       {% for v in t['values'] %}
-      <div class="value reveal">
-        <div class="letter">{{ v[0] }}</div>
+      <div class="v2-value reveal">
+        <div class="v2-letter v2-letter--{{ loop.index }}"><span>{{ v[0] }}</span></div>
         <div><h3>{{ v[1] }}</h3><p>{{ v[2] }}</p></div>
       </div>
       {% endfor %}
     </div>
   </div>
 </section>
+{%- endmacro %}
+
+{% macro leaf_spray(cls) -%}
+<svg class="leaf-spray {{ cls }}" viewBox="0 0 220 260" aria-hidden="true">
+  <defs>
+    <linearGradient id="lf1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CD867"/><stop offset="1" stop-color="#1F8F3A"/></linearGradient>
+    <linearGradient id="lf2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6CC24A"/><stop offset="1" stop-color="#0B6E35"/></linearGradient>
+  </defs>
+  <path d="M10 250 C 60 190, 110 130, 200 20" stroke="#2E8B3E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M60 190c-40-6-58-30-56-58 34 4 54 26 56 58Z" fill="url(#lf1)"/>
+  <path d="M62 188c26-30 58-36 82-24-22 26-52 34-82 24Z" fill="url(#lf2)"/>
+  <path d="M112 128c-36-14-48-42-40-68 30 12 44 38 40 68Z" fill="url(#lf1)"/>
+  <path d="M114 126c30-24 62-24 82-8-26 20-56 22-82 8Z" fill="url(#lf2)"/>
+  <path d="M160 66c-24-22-26-50-12-70 22 18 26 44 12 70Z" fill="url(#lf1)"/>
+  <path d="M162 64c26-12 48-4 58 12-24 12-46 8-58-12Z" fill="url(#lf2)"/>
+  <g stroke="#fff" stroke-opacity=".45" stroke-width="1.2" fill="none"><path d="M60 190 C 40 170, 20 150, 6 134"/><path d="M62 188 C 90 176, 120 168, 142 166"/><path d="M112 128 C 96 110, 84 90, 74 62"/><path d="M114 126 C 140 116, 170 116, 194 118"/><path d="M160 66 C 152 40, 150 20, 150 0"/></g>
+</svg>
 {%- endmacro %}
 
 {% macro underline() -%}
@@ -48,4 +66,60 @@
 <div class="hp" aria-hidden="true"><label for="{{ form_id }}-website">Website</label><input id="{{ form_id }}-website" name="website" tabindex="-1" autocomplete="off"></div>
 <label class="check-row"><input type="checkbox" name="marketing" value="yes"> <span>{{ t.contact.f_marketing }}</span></label>
 <p class="note consent">{{ t.contact.f_consent }} <a href="{{ link('privacy') }}">{{ t.ui.privacy }}</a>.</p>
+{%- endmacro %}
+
+{% macro proj_img(code, n, alt='', cls='') -%}
+<picture><source srcset="{{ root }}assets/img/projects/{{ code }}-{{ n }}.webp" type="image/webp"><img{% if cls %} class="{{ cls }}"{% endif %} src="{{ root }}assets/img/projects/{{ code }}-{{ n }}.jpg" alt="{{ alt }}" loading="lazy"></picture>
+{%- endmacro %}
+
+{% macro proj_card(p) -%}
+{% set c = pj.cats[p.cat] %}
+<button type="button" class="pj-card reveal" data-cat="{{ p.cat }}" data-open="pj-{{ p.code }}" aria-haspopup="dialog">
+  <span class="pj-card__img">{{ proj_img(p.code, p.cover, p.photos[p.cover-1]) }}<span class="pj-card__cat">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }}</span></span>
+  <span class="pj-card__body">
+    <span class="pj-card__title">{{ p.title }}</span>
+    <span class="pj-card__meta">{{ icon('pin')|safe }}{{ p.location }}{% if p.period %}<i></i>{{ icon('calendar')|safe }}{{ p.period }}{% endif %}</span>
+    <span class="pj-card__more">{{ t.v2.proj_view }} {{ icon('arrow')|safe }}</span>
+  </span>
+</button>
+{%- endmacro %}
+
+{% macro proj_modals(items) -%}
+{% for p in items %}{% set c = pj.cats[p.cat] %}
+<dialog class="pj-modal" id="pj-{{ p.code }}" aria-labelledby="pj-{{ p.code }}-t">
+  <div class="pj-modal__box">
+    <button type="button" class="pj-modal__close" data-close aria-label="{{ t.v2.close }}">{{ icon('x')|safe }}</button>
+    <header class="pj-modal__head">
+      <div class="pj-modal__hero">{{ proj_img(p.code, p.cover, p.photos[p.cover-1]) }}</div>
+      <div class="pj-modal__headtxt">
+        <span class="pj-modal__cat">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }}</span>
+        <h2 id="pj-{{ p.code }}-t">{{ p.title }}</h2>
+        <p>{{ p.subtitle }}</p>
+      </div>
+    </header>
+    <div class="pj-modal__facts">
+      <div>{{ icon('users')|safe }}<span><small>{{ t.v2.client }}</small>{{ p.client }}</span></div>
+      {% if p.period %}<div>{{ icon('calendar')|safe }}<span><small>{{ t.v2.period }}</small>{{ p.period }}</span></div>{% endif %}
+      <div>{{ icon('pin')|safe }}<span><small>{{ t.v2.location }}</small>{{ p.location }}</span></div>
+      <div>{{ icon('award')|safe }}<span><small>{{ t.v2.lead }}</small>Dr. Norhusna Mohamad Nor</span></div>
+    </div>
+    <div class="pj-modal__gallery" aria-label="{{ t.v2.gallery }}">
+      {% for cap in p.photos %}<figure>{{ proj_img(p.code, loop.index, cap) }}<figcaption>{{ cap }}</figcaption></figure>{% endfor %}
+    </div>
+    {% if t.v2.detail_lang %}<p class="pj-modal__lang">{{ icon('info')|safe }}{{ t.v2.detail_lang }}</p>{% endif %}
+    <div class="pj-modal__grid">
+      <section><h3><b>1</b>{{ t.v2.need }}</h3><p>{{ p.need }}</p></section>
+      <section><h3><b>2</b>{{ t.v2.scope }}</h3><ul>{% for x in p.scope %}<li>{{ x }}</li>{% endfor %}</ul></section>
+      <section><h3><b>3</b>{{ t.v2.findings }}</h3><ul>{% for x in p.findings %}<li>{{ x }}</li>{% endfor %}</ul></section>
+      <section><h3><b>4</b>{{ t.v2.solutions }}</h3><ul>{% for x in p.solutions %}<li>{{ x }}</li>{% endfor %}</ul></section>
+    </div>
+    <div class="pj-modal__outcome">{{ icon('target')|safe }}<div><h3>{{ t.v2.outcome }}</h3><p>{{ p.outcome }}</p></div></div>
+    <footer class="pj-modal__foot">
+      <button type="button" class="btn btn--ghost btn--sm" data-step="-1">{{ icon('arrow')|safe }} {{ t.v2.prev }}</button>
+      <button type="button" class="btn btn--deep btn--sm" data-close>{{ t.v2.close }}</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-step="1">{{ t.v2.next }} {{ icon('arrow')|safe }}</button>
+    </footer>
+  </div>
+</dialog>
+{% endfor %}
 {%- endmacro %}

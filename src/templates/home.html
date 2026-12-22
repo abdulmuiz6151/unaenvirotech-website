@@ -1,109 +1,184 @@
 {% extends "base.html" %}
-{% from "_macros.html" import wave, values_band, underline, book_btn with context %}
+{% from "_macros.html" import wave, values_band, underline, leaf_spray, book_btn, proj_card, proj_modals with context %}
 {% set h = t.home %}
 {% block main %}
-<section class="hero">
-  <div class="hero-bg"><picture><source srcset="{{ root }}assets/img/hero.webp" type="image/webp"><img src="{{ root }}assets/img/hero.jpg" alt="UNA Envirotech engineers at a wastewater treatment plant" width="1800" height="1240" fetchpriority="high"></picture></div>
-  <div class="container">
-    <div class="hero-copy">
-      <h1>{{ h.hero_h1_a }} <span class="hl-green">{{ h.hero_h1_b }}</span></h1>
+<section class="v2-hero">
+  <div class="v2-hero__media" aria-hidden="true">
+    <picture><source srcset="{{ root }}assets/img/hero.webp" type="image/webp"><img src="{{ root }}assets/img/hero.jpg" alt="" width="1800" height="1240" fetchpriority="high"></picture>
+  </div>
+  <div class="container v2-hero__inner">
+    <div class="v2-hero__copy">
+      <h1><span class="l1">{{ h.hero_h1_a }}</span> <span class="l2">{{ h.hero_h1_b }}</span></h1>
       <p class="sub">{{ h.hero_sub|safe }}</p>
       <p class="desc">{{ h.hero_desc }}</p>
       <div class="btn-row">
-        <a class="btn btn--green" href="{{ link('solutions') }}">{{ h.hero_btn1 }} {{ icon('arrow')|safe }}</a>
-        <a class="btn btn--outline" href="{{ link('contact') }}">{{ h.hero_btn2 }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--deep" href="{{ link('solutions') }}">{{ h.hero_btn1 }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--ghost" href="{{ link('contact') }}">{{ h.hero_btn2 }} {{ icon('arrow')|safe }}</a>
       </div>
     </div>
   </div>
-  {{ wave() }}
+  <svg class="v2-hero__swoosh" viewBox="0 0 1440 230" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="swG" x1="0" x2="1"><stop offset="0" stop-color="#0B2F73"/><stop offset=".3" stop-color="#0A43A8"/><stop offset=".7" stop-color="#0B2F73"/><stop offset="1" stop-color="#0A43A8"/></linearGradient>
+      <linearGradient id="swL" x1="0" x2="1"><stop offset="0" stop-color="#0B8A43"/><stop offset=".35" stop-color="#39A935"/><stop offset="1" stop-color="#078C45"/></linearGradient>
+    </defs>
+    <path d="M0 170 C 320 232, 620 118, 900 136 C 1150 152, 1290 36, 1440 8 L1440 230 L0 230Z" fill="url(#swG)"/>
+    <path d="M0 192 C 340 240, 650 150, 930 164 C 1170 176, 1310 84, 1440 54 L1440 230 L0 230Z" fill="url(#swL)"/>
+    <path d="M0 210 C 360 244, 690 186, 960 192 C 1190 198, 1330 128, 1440 104 L1440 230 L0 230Z" fill="#fff"/>
+  </svg>
+  {{ leaf_spray('v2-hero__leaf') }}
 </section>
 
-<section class="strip">
+<section class="v2-strip">
   <div class="container">
-    <div class="strip-card">
+    <ul class="v2-strip__card">
       {% for s in h.strip %}
-      <div class="strip-item"><div class="ico">{{ icon(s[0])|safe }}</div><h3>{{ s[1] }}</h3></div>
+      <li class="v2-strip__item"><span class="v2-ico v2-ico--{{ loop.index }}">{{ icon(s[0])|safe }}</span><h3>{{ s[1] }}</h3></li>
       {% endfor %}
-    </div>
+    </ul>
   </div>
 </section>
 
-<section class="section">
-  <div class="container split">
-    <div class="reveal">
-      <span class="eyebrow">{{ h.who_eyebrow }}</span>
+<section class="v2-who">
+  <div class="v2-who__bgleaf" aria-hidden="true"></div>
+  <div class="container v2-who__grid">
+    <div class="v2-who__copy reveal">
+      <span class="v2-eyebrow">{{ h.who_eyebrow }}</span>
       <h2>{{ h.who_title|safe }}</h2>
       <p>{{ h.who_text }}</p>
-      <ul class="checks">
+      <ul class="v2-checks">
         {% for c in h.who_checks %}<li>{{ icon('check')|safe }}{{ c }}</li>{% endfor %}
       </ul>
       <a class="btn btn--navy" href="{{ link('about') }}">{{ h.who_btn }} {{ icon('arrow')|safe }}</a>
     </div>
-    <div class="reveal">
-      <div class="blend-wrap"><img class="blend-img" src="{{ root }}assets/img/who-we-are-blend.webp" alt="{{ h.who_img_alt }}" width="700" height="600" loading="lazy"></div>
+    <div class="v2-who__media reveal">
+      <picture><source srcset="{{ root }}assets/img/v2-who-cluster.webp" type="image/webp"><img src="{{ root }}assets/img/v2-who-cluster.jpg" alt="{{ h.who_img_alt }}" width="976" height="870" loading="lazy"></picture>
     </div>
   </div>
 </section>
 
-<section class="section section--soft">
+<section class="v2-sol">
   <div class="container">
-    <div class="sec-head">
-      <span class="eyebrow">{{ h.sol_eyebrow }}</span>
+    <div class="v2-head">
+      <span class="v2-eyebrow v2-eyebrow--rule">{{ h.sol_eyebrow }}</span>
       <h2>{{ h.sol_title|safe }}</h2>
       {{ underline() }}
     </div>
-    <div class="grid g-6">
+    {% set imgs = ['water','air','monitor','esg','eng','research'] %}
+    <div class="v2-sol__grid">
       {% for s in h.solutions %}
-      <a class="card center reveal" href="{{ link('solutions') }}" style="text-decoration:none">
-        <div class="ico-circle {{ s[1] }}">{{ icon(s[0])|safe }}</div>
-        <h3>{{ s[2] }}</h3>
-        <p>{{ s[3] }}</p>
-        <span class="bar"></span>
+      <a class="v2-card v2-card--{{ s[1] or 'blue' }} reveal" href="{{ link('solutions') }}">
+        <div class="v2-card__img">
+          {% if imgs[loop.index0] == 'research' %}
+          <svg class="v2-net" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><radialGradient id="netG" cx=".6" cy=".45" r=".7"><stop offset="0" stop-color="#0E6FA8"/><stop offset=".55" stop-color="#0B2F73"/><stop offset="1" stop-color="#061A45"/></radialGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <rect width="320" height="180" fill="url(#netG)"/>
+            <g stroke="#4FD1E8" stroke-opacity=".55" stroke-width="1" fill="none">
+              <path d="M30 40 L90 70 L150 35 L210 80 L280 45 M90 70 L120 130 L190 120 L210 80 L260 130 L300 110 M150 35 L190 120 M30 140 L120 130 M60 100 L90 70 M60 100 L30 140 M240 20 L280 45 L300 110"/>
+            </g>
+            <g fill="#7FF0FF" filter="url(#glow)">
+              <circle cx="30" cy="40" r="2.5"/><circle cx="90" cy="70" r="3.5"/><circle cx="150" cy="35" r="2.5"/><circle cx="210" cy="80" r="4.5"/><circle cx="280" cy="45" r="2.5"/><circle cx="120" cy="130" r="3"/><circle cx="190" cy="120" r="3"/><circle cx="260" cy="130" r="2.5"/><circle cx="300" cy="110" r="3"/><circle cx="60" cy="100" r="2"/><circle cx="30" cy="140" r="2.5"/><circle cx="240" cy="20" r="2"/>
+            </g>
+            <path d="M206 58c18-4 30 4 34 22-18 4-31-4-34-22Z" fill="#39A935" opacity=".85" filter="url(#glow)"/>
+          </svg>
+          {% else %}
+          <picture><source srcset="{{ root }}assets/img/v2-sol-{{ imgs[loop.index0] }}.webp" type="image/webp"><img src="{{ root }}assets/img/v2-sol-{{ imgs[loop.index0] }}.jpg" alt="" width="640" height="360" loading="lazy"></picture>
+          {% endif %}
+        </div>
+        <span class="v2-card__badge">{{ icon(s[0])|safe }}</span>
+        <div class="v2-card__body">
+          <h3>{{ s[2] }}</h3>
+          <p>{{ s[3] }}</p>
+          <span class="v2-card__bar"></span>
+        </div>
       </a>
       {% endfor %}
     </div>
   </div>
 </section>
 
+{% set pr = t.products %}
+<section class="v2-prod">
+  <div class="container">
+    <div class="v2-head">
+      <span class="v2-eyebrow v2-eyebrow--rule">{{ t.v2.prod_eyebrow }}</span>
+      <h2>{{ t.v2.prod_title|safe }}</h2>
+      {{ underline() }}
+      <p class="v2-head__text">{{ t.v2.prod_text }}</p>
+    </div>
+    <div class="v2-prod__grid">
+      {% for k in pr.order %}{% set c = pr.cats[k] %}{% set cover = pimg[k][0] if pimg[k] else None %}
+      <a class="v2-pcard reveal" href="{{ link(k) }}">
+        <span class="v2-pcard__img">{% if cover %}<img src="{{ root }}assets/img/products/{{ cover.f }}-sm.webp" alt="{{ cover[lang] }}" width="640" height="480" loading="lazy">{% endif %}</span>
+        <span class="v2-pcard__badge">{{ icon(pr.icons[k])|safe }}</span>
+        <span class="v2-pcard__body"><b>{{ c.name }}</b><small>{{ c.short }}</small><span class="v2-pcard__more">{{ pr.view }} {{ icon('arrow')|safe }}</span></span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="v2-center"><a class="btn btn--navy" href="{{ link('products') }}">{{ t.v2.prod_all }} {{ icon('arrow')|safe }}</a></div>
+  </div>
+</section>
+
 {{ values_band(h.values_title) }}
 
-<section class="section">
-  <div class="container split split--rev">
-    <div class="reveal">
-      <div class="card" style="padding:36px">
-        <span class="eyebrow">UNA Environmental Health Check&trade;</span>
-        <a class="offer-badge" href="{{ link('health_check') }}#pricing-terms"><div><small>{{ t.ehc.offer_from }}</small><div class="price">{{ t.ehc.offer_price }}</div></div><small>{{ t.ehc.offer_note|safe }}</small></a>
-        <ul class="checks checks--one">
-          {% for p in h.ehc_points %}<li>{{ icon('check')|safe }}{{ p }}</li>{% endfor %}
-        </ul>
-        <a class="btn btn--green" href="{{ link('health_check') }}">{{ h.ehc_btn }} {{ icon('arrow')|safe }}</a>
-      </div>
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">{{ h.ehc_eyebrow }}</span>
+<section class="v2-ehc">
+  <div class="container v2-ehc__grid">
+    <div class="v2-ehc__copy reveal">
+      <span class="v2-eyebrow">{{ h.ehc_eyebrow }}</span>
       <h2>{{ h.ehc_title|safe }}</h2>
       <p class="lead">{{ h.ehc_text|safe }}</p>
       <div class="btn-row">
-        <a class="btn btn--green" href="{{ link('self_check') }}" data-track="self_check_click">{{ icon('clipboard')|safe }} {{ t.ui.self_check_btn }}</a>
-        {{ book_btn() }}
+        <a class="btn btn--deep" href="{{ link('self_check') }}" data-track="self_check_click">{{ icon('clipboard')|safe }} {{ t.ui.self_check_btn }}</a>
+        {{ book_btn('btn--ghost') }}
       </div>
+    </div>
+    <div class="v2-ehc__card reveal">
+      <a class="v2-ehc__top" href="{{ link('health_check') }}#pricing-terms">
+        <span class="v2-ehc__name">UNA Environmental Health Check&trade;</span>
+        <div class="v2-price"><small>{{ t.ehc.offer_from }}</small><b>{{ t.ehc.offer_price }}</b></div>
+        <small class="v2-ehc__note">{{ t.ehc.offer_note|safe }}</small>
+      </a>
+      <ul class="v2-checks v2-checks--one">
+        {% for p in h.ehc_points %}<li>{{ icon('check')|safe }}{{ p }}</li>{% endfor %}
+      </ul>
+      <a class="btn btn--deep" href="{{ link('health_check') }}">{{ h.ehc_btn }} {{ icon('arrow')|safe }}</a>
     </div>
   </div>
 </section>
 
-<section class="section section--tight section--soft">
+<section class="v2-proj">
   <div class="container">
-    <div class="industries">
-      <div class="intro">
+    <div class="v2-head">
+      <span class="v2-eyebrow v2-eyebrow--rule">{{ t.v2.proj_eyebrow }}</span>
+      <h2>{{ t.v2.proj_title|safe }}</h2>
+      {{ underline() }}
+      <p class="v2-head__text">{{ t.v2.proj_text }}</p>
+    </div>
+    {% set featured = [] %}{% for p in pj['items'] if p.code in ['p01','p08','p05','p04'] %}{% set _ = featured.append(p) %}{% endfor %}
+    <div class="pj-grid pj-grid--4" data-pj-group>
+      {% for p in featured %}{{ proj_card(p) }}{% endfor %}
+    </div>
+    <div class="v2-center"><a class="btn btn--navy" href="{{ link('projects') }}">{{ t.v2.proj_all }} {{ icon('arrow')|safe }}</a></div>
+  </div>
+  {{ proj_modals(featured) }}
+</section>
+
+<section class="v2-ind">
+  <div class="container">
+    <div class="v2-ind__row">
+      <div class="v2-ind__intro">
         <h2>{{ h.ind_title }}</h2>
         <p>{{ h.ind_text }}</p>
-        <a class="btn btn--outline" href="{{ link('solutions') }}" style="padding:9px 18px;font-size:.85rem">{{ h.ind_btn }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--ghost btn--sm" href="{{ link('solutions') }}">{{ h.ind_btn }} {{ icon('arrow')|safe }}</a>
       </div>
-      {% for i in h.industries %}<div class="ind">{{ icon(i[0])|safe }}<span>{{ i[1] }}</span></div>{% endfor %}
+      <ul class="v2-ind__list">
+        {% for i in h.industries %}<li>{{ icon(i[0])|safe }}<span>{{ i[1] }}</span></li>{% endfor %}
+      </ul>
     </div>
-    <div class="why">
-      {% for w in h.why %}<div>{{ icon(w[0])|safe }}<span>{{ w[1] }}</span></div>{% endfor %}
-    </div>
+    <ul class="v2-why">
+      {% for w in h.why %}<li><span class="v2-why__ico">{{ icon(w[0])|safe }}</span><span>{{ w[1] }}</span></li>{% endfor %}
+    </ul>
   </div>
 </section>
 {% endblock %}
