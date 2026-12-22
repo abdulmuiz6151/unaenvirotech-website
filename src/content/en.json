@@ -728,5 +728,32 @@
     "h1": "Page <span>Not Found</span>",
     "lead": "Sorry, the page you are looking for does not exist.",
     "btn": "Back to Home"
+  },
+  "v2": {
+    "prod_eyebrow": "What We Supply",
+    "prod_title": "Products & <span class=\"script\">Supplies</span>",
+    "prod_text": "Treatment chemicals, activated carbon, resins, test kits and spill kits, recommended by the same team that assesses your site.",
+    "prod_all": "View all products",
+    "proj_eyebrow": "Our Track Record",
+    "proj_title": "Selected <span class=\"script\">Projects</span>",
+    "proj_text": "Technical projects led by our team across wastewater, waste, energy and environmental research. Click a project to see the details.",
+    "proj_all": "View all projects",
+    "proj_view": "View project",
+    "proj_note": "UNA Envirotech was incorporated in 2026. These projects were carried out by our technical team, led by our Technical Director, before the company was formed, mainly through university-industry collaboration with UiTM.",
+    "all": "All",
+    "client": "Client / Partner",
+    "period": "Period",
+    "location": "Location",
+    "lead": "Technical Lead",
+    "need": "Project Need",
+    "scope": "Scope of Work",
+    "findings": "Key Findings",
+    "solutions": "Recommendations",
+    "outcome": "Key Project Outcome",
+    "close": "Close",
+    "prev": "Previous project",
+    "next": "Next project",
+    "gallery": "Project photos",
+    "detail_lang": ""
   }
 }

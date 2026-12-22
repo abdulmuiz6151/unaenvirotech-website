@@ -728,5 +728,32 @@
     "h1": "Halaman <span>Tidak Ditemui</span>",
     "lead": "Maaf, halaman yang anda cari tidak wujud.",
     "btn": "Kembali ke Utama"
+  },
+  "v2": {
+    "prod_eyebrow": "Apa Yang Kami Bekalkan",
+    "prod_title": "Produk & <span class=\"script\">Bekalan</span>",
+    "prod_text": "Bahan kimia rawatan, karbon teraktif, resin, kit ujian dan kit tumpahan, disyorkan oleh pasukan yang sama yang menilai premis anda.",
+    "prod_all": "Lihat semua produk",
+    "proj_eyebrow": "Rekod Prestasi Kami",
+    "proj_title": "Projek <span class=\"script\">Pilihan</span>",
+    "proj_text": "Projek teknikal yang diketuai pasukan kami dalam air sisa, pengurusan sisa, tenaga dan penyelidikan alam sekitar. Klik projek untuk melihat butirannya.",
+    "proj_all": "Lihat semua projek",
+    "proj_view": "Lihat projek",
+    "proj_note": "UNA Envirotech diperbadankan pada 2026. Projek-projek ini dilaksanakan oleh pasukan teknikal kami, diketuai Pengarah Teknikal kami, sebelum syarikat ditubuhkan, kebanyakannya melalui kerjasama universiti-industri dengan UiTM.",
+    "all": "Semua",
+    "client": "Klien / Rakan Kerjasama",
+    "period": "Tempoh",
+    "location": "Lokasi",
+    "lead": "Ketua Teknikal",
+    "need": "Keperluan Projek",
+    "scope": "Skop Kerja",
+    "findings": "Penemuan Utama",
+    "solutions": "Cadangan",
+    "outcome": "Hasil Utama Projek",
+    "close": "Tutup",
+    "prev": "Projek sebelumnya",
+    "next": "Projek seterusnya",
+    "gallery": "Gambar projek",
+    "detail_lang": "Butiran teknikal projek dipaparkan dalam Bahasa Inggeris."
   }
 }

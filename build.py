@@ -129,6 +129,7 @@ def build():
     year = datetime.date.today().year
     sitemap = []
     pimg = json.loads((ROOT / "src" / "content" / "product_images.json").read_text(encoding="utf-8"))
+    pj = json.loads((ROOT / "src" / "content" / "projects.json").read_text(encoding="utf-8"))
 
     for L in LANGUAGES:
         t = json.loads((ROOT / "src" / "content" / f"{L['code']}.json").read_text(encoding="utf-8"))
@@ -162,7 +163,7 @@ def build():
             html = env.get_template(tpl).render(
                 t=t, page=key, meta=(t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]), root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
-                company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
+                company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, pj=pj, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),
                 wa_link_ehc=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text + " (Environmental Health Check)"),
             )
