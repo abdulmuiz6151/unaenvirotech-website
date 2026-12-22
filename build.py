@@ -54,7 +54,7 @@ PAGES = {
 # Discovery Session. Leave either empty: forms then work by WhatsApp/email only, and booking buttons
 # open the contact form with "Free Environmental Discovery Session" selected.
 LEADS = {
-    "endpoint": "",
+    "endpoint": "https://script.google.com/macros/s/AKfycbxm6oIx00KHhnBetVu9ykcfX9gHxjTJAY-f1DO7NO0wEdsriu2ksYeK3Uv2EtR4nsSrBA/exec",
     "booking_url": "",
 }
 
