@@ -55,6 +55,11 @@
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.unaenvirotech.com/ms/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unaenvirotech.com/projects/"/>
   </url>
+  <url><loc>https://www.unaenvirotech.com/self-check/</loc><lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unaenvirotech.com/self-check/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.unaenvirotech.com/ms/self-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unaenvirotech.com/self-check/"/>
+  </url>
   <url><loc>https://www.unaenvirotech.com/contact/</loc><lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.unaenvirotech.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.unaenvirotech.com/ms/contact/"/>
@@ -129,6 +134,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.unaenvirotech.com/projects/"/>
     <xhtml:link rel="alternate" hreflang="ms" href="https://www.unaenvirotech.com/ms/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unaenvirotech.com/projects/"/>
+  </url>
+  <url><loc>https://www.unaenvirotech.com/ms/self-check/</loc><lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.unaenvirotech.com/self-check/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.unaenvirotech.com/ms/self-check/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.unaenvirotech.com/self-check/"/>
   </url>
   <url><loc>https://www.unaenvirotech.com/ms/contact/</loc><lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.unaenvirotech.com/contact/"/>

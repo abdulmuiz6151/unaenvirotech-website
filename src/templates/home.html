@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import wave, values_band, underline with context %}
+{% from "_macros.html" import wave, values_band, underline, book_btn with context %}
 {% set h = t.home %}
 {% block main %}
 <section class="hero">
@@ -83,6 +83,10 @@
       <span class="eyebrow">{{ h.ehc_eyebrow }}</span>
       <h2>{{ h.ehc_title|safe }}</h2>
       <p class="lead">{{ h.ehc_text|safe }}</p>
+      <div class="btn-row">
+        <a class="btn btn--green" href="{{ link('self_check') }}" data-track="self_check_click">{{ icon('clipboard')|safe }} {{ t.ui.self_check_btn }}</a>
+        {{ book_btn() }}
+      </div>
     </div>
   </div>
 </section>

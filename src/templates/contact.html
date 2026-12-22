@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import page_hero with context %}
+{% from "_macros.html" import page_hero, book_btn, lead_extras with context %}
 {% set c = t.contact %}
 {% block main %}
 {{ page_hero(c.h1, c.lead, t.nav.contact) }}
@@ -15,17 +15,18 @@
         <li><div class="ic">{{ icon('mail')|safe }}</div><div><b>{{ c.email_l }}</b><a href="mailto:{{ company.email }}">{{ company.email }}</a></div></li>
         <li><div class="ic">{{ icon('linkedin')|safe }}</div><div><b>LinkedIn</b><a href="{{ company.linkedin }}" target="_blank" rel="noopener">UNA Envirotech Sdn Bhd</a></div></li>
       </ul>
+      <div class="btn-row" style="margin-top:18px">{{ book_btn('btn--green') }}</div>
     </div>
     <div class="card reveal" id="enquiry-panel" hidden>
       <h2 style="font-size:2rem">{{ c.form_title }}</h2>
-      <p class="note" style="margin-bottom:20px">{{ c.form_text }}</p>
-      <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}" data-quote="{{ t.products.wa_text }}">
+      <p class="note" style="margin-bottom:20px">{{ c.form_text_saved if leads.endpoint else c.form_text }}</p>
+      <form id="enquiry" data-wa="{{ company.wa_number }}" data-email="{{ company.email }}" data-intro="{{ c.f_intro }}" data-quote="{{ t.products.wa_text }}" data-endpoint="{{ leads.endpoint }}" data-lang="{{ lang }}">
         <div class="row">
           <div><label for="f-name">{{ c.f_name }}</label><input id="f-name" name="{{ c.f_name }}" required autocomplete="name"></div>
           <div><label for="f-company">{{ c.f_company }}</label><input id="f-company" name="{{ c.f_company }}" autocomplete="organization"></div>
         </div>
         <div class="row">
-          <div><label for="f-phone">{{ c.f_phone }}</label><input id="f-phone" name="{{ c.f_phone }}" type="tel" autocomplete="tel"></div>
+          <div><label for="f-phone">{{ c.f_phone_req }}</label><input id="f-phone" name="{{ c.f_phone }}" type="tel" required autocomplete="tel"></div>
           <div><label for="f-email">{{ c.f_email }}</label><input id="f-email" name="{{ c.f_email }}" type="email" autocomplete="email"></div>
         </div>
         <label for="f-interest">{{ c.f_interest }}</label>
@@ -34,6 +35,7 @@
         </select>
         <label for="f-message">{{ c.f_message }}</label>
         <textarea id="f-message" name="{{ c.f_message }}"></textarea>
+        {{ lead_extras('enquiry') }}
         <div class="btn-row">
           <button class="btn btn--wa" type="submit" data-via="wa">{{ icon('whatsapp')|safe }} {{ c.f_send_wa }}</button>
           <button class="btn btn--navy" type="submit" data-via="email">{{ icon('mail')|safe }} {{ c.f_send_email }}</button>

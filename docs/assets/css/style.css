@@ -665,3 +665,31 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .cookie-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .cookie-actions .btn { padding: 10px 20px; }
 @media (max-width: 560px) { .cookie-banner { bottom: 86px; } .cookie-actions { width: 100%; } .cookie-actions .btn { flex: 1; justify-content: center; } }
+
+/* ---------- Lead capture: consent, honeypot, self-check ---------- */
+.hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.check-row { display: flex; align-items: flex-start; gap: 10px; font-weight: 500; font-size: .86rem; margin: 2px 0 10px; cursor: pointer; }
+.check-row input, .sc-opts input { width: auto; margin: 3px 0 0; box-shadow: none; accent-color: var(--green); }
+.consent { margin: 0 0 16px; }
+.consent a { text-decoration: underline; }
+.hero-sublink { margin-top: 16px; font-size: .9rem; font-weight: 600; }
+.hero-sublink a { display: inline-flex; align-items: center; gap: 6px; }
+.hero-sublink svg { width: 16px; height: 16px; }
+.btn svg { flex-shrink: 0; }
+.sc-form { padding: 32px; }
+.sc-list { margin: 0 0 20px; padding-left: 22px; }
+.sc-q { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.sc-q:last-child { border-bottom: 0; }
+.sc-q fieldset { border: 0; margin: 0; padding: 0; }
+.sc-q legend { font-weight: 600; color: var(--navy-ink); margin-bottom: 10px; padding: 0; }
+.sc-area { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--green-dark); margin-bottom: 4px; }
+.sc-opts { display: flex; flex-wrap: wrap; gap: 10px; }
+.sc-opts label { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 8px 16px; border: 1.5px solid var(--line); border-radius: 999px; font-weight: 600; font-size: .88rem; cursor: pointer; }
+.sc-opts label:has(input:checked) { border-color: var(--green); background: #EAF5EE; }
+.sc-q.missing legend { color: #B42318; }
+.sc-error { color: #B42318; font-weight: 600; }
+.sc-result { display: grid; gap: 24px; }
+.sc-score { padding: 32px; }
+.sc-num { font-family: var(--display, inherit); font-size: 1.2rem; color: var(--muted); }
+.sc-num b { font-size: 3.4rem; color: var(--navy-deep); }
+.sc-thanks { font-weight: 700; color: var(--green-dark); }

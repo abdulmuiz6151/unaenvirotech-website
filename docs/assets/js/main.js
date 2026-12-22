@@ -41,9 +41,18 @@
       ev.preventDefault();
       var lines = [form.getAttribute('data-intro'), ''];
       form.querySelectorAll('input, select, textarea').forEach(function (f) {
+        if (f.name === 'website' || f.type === 'checkbox') return;
         if (f.value.trim()) lines.push(f.name + ': ' + f.value.trim());
       });
       var text = lines.join('\n');
+      if (window.unaSaveLead) {
+        window.unaSaveLead(form, {
+          type: 'contact', via: via,
+          name: form.querySelector('#f-name').value, company: form.querySelector('#f-company').value,
+          phone: form.querySelector('#f-phone').value, email: form.querySelector('#f-email').value,
+          interest: sel ? sel.value : '', message: msg ? msg.value : ''
+        });
+      }
       if (via === 'email') {
         location.href = 'mailto:' + form.getAttribute('data-email') +
           '?subject=' + encodeURIComponent('Enquiry: ' + (sel ? sel.value : '')) +
@@ -166,6 +175,7 @@
     if (!a) return;
     var h = a.getAttribute('href') || '';
     var where = location.pathname;
+    if (a.hasAttribute('data-track')) { window.unaTrack(a.getAttribute('data-track'), { page_path: where }); return; }
     if (h.indexOf('https://wa.me/') === 0) window.unaTrack('whatsapp_click', { page_path: where });
     else if (h.indexOf('tel:') === 0) window.unaTrack('phone_click', { page_path: where });
     else if (h.indexOf('mailto:') === 0) window.unaTrack('email_click', { page_path: where });
@@ -182,4 +192,77 @@
       window.unaTrack('form_submit', { method: form.getAttribute('data-last-via') || 'wa', interest: sel ? sel.value : '' });
     });
   }
+})();
+
+// Lead capture: saves form submissions to the Google Sheet behind the Apps Script endpoint (set in build.py LEADS).
+(function () {
+  var t0 = Date.now();
+  window.unaSaveLead = function (form, data) {
+    var url = form.getAttribute('data-endpoint');
+    if (!url) return false;
+    var hp = form.querySelector('[name=website]'), mk = form.querySelector('[name=marketing]');
+    data.website = hp ? hp.value : '';
+    data.marketing = !!(mk && mk.checked);
+    data.page = location.pathname; data.lang = form.getAttribute('data-lang') || '';
+    data.t = Date.now() - t0;
+    try {
+      fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+    } catch (e) { return false; }
+    if (window.unaTrack) window.unaTrack('lead_saved', { form: data.type });
+    return true;
+  };
+
+  // Environmental Readiness Self-Check
+  var sc = document.getElementById('selfcheck');
+  var metaEl = document.getElementById('sc-meta');
+  if (!sc || !metaEl) return;
+  var meta = JSON.parse(metaEl.textContent);
+  var result = document.getElementById('sc-result');
+  var state = { score: 0, band: '', answers: '' };
+  sc.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var qs = sc.querySelectorAll('.sc-q'), total = 0, missing = 0, gaps = [], ans = [];
+    qs.forEach(function (q, i) {
+      var c = q.querySelector('input:checked');
+      q.classList.toggle('missing', !c);
+      if (!c) { missing++; return; }
+      var v = +c.value; total += v; ans.push((i + 1) + ':' + v);
+      if (v < 2) gaps.push(meta.questions[i]);
+    });
+    var err = document.getElementById('sc-error');
+    if (missing) { err.hidden = false; var first = sc.querySelector('.sc-q.missing'); if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+    err.hidden = true;
+    var b = total >= 16 ? 2 : total >= 10 ? 1 : 0;
+    state = { score: total, band: meta.bands[b][0], answers: ans.join(' ') };
+    document.getElementById('sc-num').textContent = total;
+    document.getElementById('sc-band').textContent = meta.bands[b][0];
+    document.getElementById('sc-band-text').textContent = meta.bands[b][1];
+    var ul = document.getElementById('sc-gaps'); ul.innerHTML = '';
+    var tick = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/><circle cx="12" cy="12" r="9"/></svg>';
+    gaps.forEach(function (g) {
+      var li = document.createElement('li'); li.innerHTML = tick;
+      var sp = document.createElement('span'); sp.innerHTML = '<b></b> '; sp.querySelector('b').textContent = g[0] + ':';
+      sp.appendChild(document.createTextNode(g[1])); li.appendChild(sp); ul.appendChild(li);
+    });
+    if (!gaps.length) { var li1 = document.createElement('li'); li1.textContent = result.getAttribute('data-no-gaps'); ul.appendChild(li1); }
+    result.hidden = false; result.focus(); result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (window.unaTrack) window.unaTrack('self_check_complete', { score: total, band: state.band });
+  });
+  var lf = document.getElementById('sc-lead');
+  if (lf) lf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!lf.reportValidity()) return;
+    var el = lf.elements;
+    var d = { type: 'self-check', name: el['name'].value, company: el['company'].value, phone: el['phone'].value, email: el['email'].value,
+      interest: lf.getAttribute('data-interest'), score: state.score, band: state.band, answers: state.answers, via: 'form' };
+    if (window.unaSaveLead(lf, d)) {
+      lf.hidden = true; document.getElementById('sc-thanks').hidden = false;
+    } else {
+      var text = [lf.getAttribute('data-intro'), '', lf.getAttribute('data-score-word') + ': ' + state.score + '/20 (' + state.band + ')',
+        d.name, d.company, d.phone, d.email].filter(Boolean).join('\n');
+      if (window.unaTrack) window.unaTrack('form_submit', { method: 'wa', interest: 'self-check' });
+      window.open('https://wa.me/' + lf.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    }
+  });
 })();

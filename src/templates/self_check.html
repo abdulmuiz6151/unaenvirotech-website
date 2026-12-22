@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero, book_btn, lead_extras with context %}
+{% set s = t.self_check %}
+{% block main %}
+{{ page_hero(s.h1, s.lead, s.crumb) }}
+
+<section class="section">
+  <div class="container" style="max-width:880px">
+    <form id="selfcheck" class="card sc-form" novalidate>
+      <ol class="sc-list">
+        {% for q in s.questions %}{% set qi = loop.index0 %}
+        <li class="sc-q">
+          <fieldset>
+            <legend><span class="sc-area">{{ q[0] }}</span>{{ q[1] }}</legend>
+            <div class="sc-opts">
+              {% for o in s.opts %}<label><input type="radio" name="q{{ qi }}" value="{{ [2,1,0][loop.index0] }}"> <span>{{ o }}</span></label>{% endfor %}
+            </div>
+          </fieldset>
+        </li>
+        {% endfor %}
+      </ol>
+      <p class="sc-error" id="sc-error" role="alert" hidden>{{ s.incomplete }}</p>
+      <button class="btn btn--green" type="submit">{{ s.btn }} {{ icon('arrow')|safe }}</button>
+    </form>
+
+    <div id="sc-result" class="sc-result" hidden tabindex="-1" data-no-gaps="{{ s.no_gaps }}">
+      <div class="card sc-score">
+        <small>{{ s.result_label }}</small>
+        <div class="sc-num"><b id="sc-num">0</b>/20</div>
+        <h2 id="sc-band"></h2>
+        <p id="sc-band-text"></p>
+        <h3>{{ s.gaps_title }}</h3>
+        <ul id="sc-gaps" class="checks checks--one"></ul>
+        <div class="btn-row">{{ book_btn('btn--green') }}<a class="btn btn--outline" href="{{ link('health_check') }}">{{ s.cta_hc }} {{ icon('arrow')|safe }}</a></div>
+      </div>
+
+      <div class="card" id="sc-lead-panel">
+        <h2 style="font-size:1.8rem">{{ s.lead_title }}</h2>
+        <p class="note" style="margin-bottom:18px">{{ s.lead_text }}</p>
+        <form id="sc-lead" data-endpoint="{{ leads.endpoint }}" data-wa="{{ company.wa_number }}" data-lang="{{ lang }}"
+              data-intro="{{ s.wa_intro }}" data-score-word="{{ s.score_word }}" data-interest="{{ t.contact.f_interests[8] }}">
+          <div class="row">
+            <div><label for="sc-name">{{ t.contact.f_name }}</label><input id="sc-name" name="name" required autocomplete="name"></div>
+            <div><label for="sc-company">{{ t.contact.f_company }}</label><input id="sc-company" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="row">
+            <div><label for="sc-phone">{{ t.contact.f_phone_req }}</label><input id="sc-phone" name="phone" type="tel" required autocomplete="tel"></div>
+            <div><label for="sc-email">{{ t.contact.f_email }}</label><input id="sc-email" name="email" type="email" autocomplete="email"></div>
+          </div>
+          {{ lead_extras('sc-lead') }}
+          <button class="btn {{ 'btn--green' if leads.endpoint else 'btn--wa' }}" type="submit">{% if leads.endpoint %}{{ s.send }} {{ icon('arrow')|safe }}{% else %}{{ icon('whatsapp')|safe }} {{ s.send_wa }}{% endif %}</button>
+        </form>
+        <p class="sc-thanks" id="sc-thanks" role="status" hidden>{{ s.thanks }}</p>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top:22px">{{ s.disclaimer }} <a href="{{ link('disclaimer') }}">{{ t.ui.disclaimer }}</a>.</p>
+  </div>
+</section>
+<script type="application/json" id="sc-meta">{{ {"bands": s.bands, "questions": s.questions}|tojson }}</script>
+{% endblock %}

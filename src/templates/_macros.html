@@ -39,3 +39,13 @@
 {% macro underline() -%}
 <svg class="underline" viewBox="0 0 120 10" aria-hidden="true"><path d="M2 7 C 30 2, 70 2, 118 5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
 {%- endmacro %}
+
+{% macro book_btn(cls='btn--outline') -%}
+<a class="btn {{ cls }}" href="{{ book_link() }}"{% if leads.booking_url %} target="_blank" rel="noopener"{% endif %} data-track="booking_click">{{ icon('calendar')|safe }} {{ t.ui.book_discovery }}</a>
+{%- endmacro %}
+
+{% macro lead_extras(form_id) -%}
+<div class="hp" aria-hidden="true"><label for="{{ form_id }}-website">Website</label><input id="{{ form_id }}-website" name="website" tabindex="-1" autocomplete="off"></div>
+<label class="check-row"><input type="checkbox" name="marketing" value="yes"> <span>{{ t.contact.f_marketing }}</span></label>
+<p class="note consent">{{ t.contact.f_consent }} <a href="{{ link('privacy') }}">{{ t.ui.privacy }}</a>.</p>
+{%- endmacro %}

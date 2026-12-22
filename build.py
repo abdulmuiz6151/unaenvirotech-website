@@ -42,10 +42,20 @@ PAGES = {
     "prod_spill": ("product_category.html", "products/spill-kits/", "prod_spill"),
     "health_check": ("health_check.html", "health-check/", "ehc"),
     "projects": ("projects.html", "projects/", "projects"),
+    "self_check": ("self_check.html", "self-check/", "self_check"),
     "contact": ("contact.html", "contact/", "contact"),
     "privacy": ("legal.html", "privacy/", "privacy"),
     "terms": ("legal.html", "terms/", "terms"),
     "disclaimer": ("legal.html", "disclaimer/", "disclaimer"),
+}
+
+# Lead capture. "endpoint" is the Google Apps Script web app URL (tools/leads-apps-script.gs) that saves
+# form submissions to a Google Sheet. "booking_url" is the Google Calendar booking page for the free
+# Discovery Session. Leave either empty: forms then work by WhatsApp/email only, and booking buttons
+# open the contact form with "Free Environmental Discovery Session" selected.
+LEADS = {
+    "endpoint": "",
+    "booking_url": "",
 }
 
 # Analytics. Leave an ID empty to switch that tool off. Nothing loads until the visitor
@@ -133,6 +143,9 @@ def build():
             def link(k, _L=L, _root=root):
                 return _root + lang_prefix(_L["code"]) + PAGES[k][1]
 
+            def book_link(_link=link):
+                return LEADS["booking_url"] or (_link("contact") + "?interest=8")
+
             def lang_link(code, _key=key, _root=root):
                 p = PAGES.get(_key, ("", "", ""))[1]
                 return _root + lang_prefix(code) + p
@@ -149,7 +162,7 @@ def build():
             html = env.get_template(tpl).render(
                 t=t, page=key, meta=(t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]), root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
-                company=COMPANY, analytics=ANALYTICS, icon=icon, pimg=pimg, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
+                company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),
                 wa_link_ehc=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text + " (Environmental Health Check)"),
             )

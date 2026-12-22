@@ -13,6 +13,7 @@
       <a class="btn btn--green" href="{{ link('contact') }}?interest=0">{{ e.btn_book }} {{ icon('arrow')|safe }}</a>
       <a class="btn btn--wa" href="{{ wa_link_ehc }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
     </div>
+    <p class="hero-sublink"><a href="{{ link('self_check') }}" data-track="self_check_click">{{ icon('clipboard')|safe }} {{ t.ui.self_check_btn }}</a> &middot; <a href="{{ book_link() }}"{% if leads.booking_url %} target="_blank" rel="noopener"{% endif %} data-track="booking_click">{{ t.ui.book_discovery }}</a></p>
   </div>
   {% from "_macros.html" import wave %}{{ wave() }}
 </section>
