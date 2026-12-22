@@ -679,7 +679,7 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .sc-form { padding: 32px; }
 .sc-list { margin: 0 0 20px; padding: 0; list-style: none; counter-reset: scq; }
 .sc-q { counter-increment: scq; }
-.sc-q legend::before { content: counter(scq) ". "; color: var(--green-dark); }
+.sc-area::before { content: counter(scq) " \00B7  "; }
 .sc-q { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .sc-q:last-child { border-bottom: 0; }
 .sc-q fieldset { border: 0; margin: 0; padding: 0; }
