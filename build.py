@@ -52,7 +52,7 @@ PAGES = {
 # accepts the cookie banner (PDPA notice & choice), and the banner only shows when an ID is set.
 ANALYTICS = {
     "ga4": "G-B886ZVJPKK", # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
-    "clarity": "",        # Microsoft Clarity project ID, e.g. "abcd1234ef"
+    "clarity": "zx0jfrbg8u", # Microsoft Clarity project ID, e.g. "abcd1234ef"
     "gsc_verify": "XAFznvb2sfrw3RnNLbKeq3vezl-ZtK__FZK47_BOpCs", # Google Search Console HTML-tag verification code (content="...")
 }
 
