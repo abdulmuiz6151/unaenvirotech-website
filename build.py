@@ -53,7 +53,7 @@ PAGES = {
 ANALYTICS = {
     "ga4": "G-B886ZVJPKK", # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
     "clarity": "",        # Microsoft Clarity project ID, e.g. "abcd1234ef"
-    "gsc_verify": "",     # Google Search Console HTML-tag verification code (content="...")
+    "gsc_verify": "XAFznvb2sfrw3RnNLbKeq3vezl-ZtK__FZK47_BOpCs", # Google Search Console HTML-tag verification code (content="...")
 }
 
 COMPANY = {
