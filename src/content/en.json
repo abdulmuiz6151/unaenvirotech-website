@@ -32,6 +32,7 @@
     "contact": "Contact",
     "pillars": ["Protecting Nature", "Empowering Industry", "Improving Tomorrow"],
     "footer_about": "An environmental technology and engineering company helping industries improve compliance, reduce operational costs and achieve their sustainability goals.",
+    "areas_served": "Serving Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya), and clients across Malaysia.",
     "reg": "Company No.",
     "cta_title_1": "Let's Build a Greener",
     "cta_title_2": "Future",
@@ -47,8 +48,8 @@
     "contact": "Contact"
   },
   "home": {
-    "title": "UNA Envirotech | Environmental Consultancy & Engineering Solutions, Penang",
-    "description": "UNA Envirotech Sdn Bhd is an environmental technology and engineering company in Kepala Batas, Penang: wastewater, air pollution control, compliance, ESG and the UNA Environmental Health Check for industries in Malaysia.",
+    "title": "Environmental Consultant in Penang & Northern Malaysia | UNA Envirotech",
+    "description": "UNA Envirotech Sdn Bhd is an environmental consultancy and engineering company in Kepala Batas, Penang, serving factories in Penang, Kedah, Perlis, Perak and the Klang Valley: wastewater and IETS, air pollution control, scheduled waste, DOE compliance, ESG and the UNA Environmental Health Check.",
     "hero_h1_a": "Innovating Green",
     "hero_h1_b": "Solution",
     "hero_sub": "Environmental Solutions for a <b class=\"hl-blue\">Cleaner</b>, <b class=\"hl-green\">Greener</b> Future",
@@ -158,7 +159,7 @@
   },
   "solutions": {
     "title": "Our Solutions | Environmental, Wastewater, ESG & Engineering | UNA Envirotech",
-    "description": "Environmental advisory and compliance, water and wastewater engineering, air pollution control, sustainability and ESG, R&D and training for industries in Malaysia.",
+    "description": "Environmental advisory and DOE compliance, industrial wastewater and IETS engineering, air pollution control, sustainability and ESG, R&D and training for factories in Penang, Kedah, Perlis, Perak, the Klang Valley and across Malaysia.",
     "h1": "Our <span>Solutions</span>",
     "lead": "Integrated environmental services for industry, from compliance and diagnostics to engineering, sustainability and technology development.",
     "services": [
@@ -451,7 +452,7 @@
       ["Who is the Health Check for?", "Factories, plants and commercial premises that want a clear picture of their environmental compliance and performance, including manufacturing, chemical, palm oil, food & beverage, pharmaceutical, utilities, construction and waste management."],
       ["How is the Package A price decided?", "By your level. A1 covers up to 5 inspection points, A2 covers 6 to 10 and A3 covers 11 to 20 or high-risk sites. Tell us about your site and we will confirm the level and price in a written quotation."],
       ["Is the Health Check an official audit?", "No. It is a preliminary screening to help you identify risks and priorities early. Where needed, we will recommend further technical work or the relevant regulatory processes."],
-      ["Do you cover sites outside Penang?", "Yes. We serve clients across Malaysia. Additional travel charges apply for sites outside Penang."],
+      ["Do you cover sites outside Penang?", "Yes. We serve clients in Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya), and across Malaysia. Additional travel charges apply for sites outside Penang."],
       ["Can I go straight to Package B or C?", "Yes. Each package is independent. If you already know which system needs attention, we can scope Package B or C directly."]
     ]
   },
@@ -851,7 +852,7 @@
   },
   "contact": {
     "title": "Contact Us | UNA Envirotech Sdn Bhd, Kepala Batas, Penang",
-    "description": "Contact UNA Envirotech Sdn Bhd in Kepala Batas, Penang. Call 04-518 4947, WhatsApp 011-1211 8547 or email info@unaenvirotech.com.",
+    "description": "Contact UNA Envirotech Sdn Bhd in Kepala Batas, Penang. We serve Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya). Call 04-518 4947, WhatsApp 011-1211 8547 or email info@unaenvirotech.com.",
     "h1": "Contact <span>Us</span>",
     "lead": "Tell us about your site and your challenges. We will get back to you as soon as possible.",
     "info_title": "Get in Touch",

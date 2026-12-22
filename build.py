@@ -95,6 +95,36 @@ def lang_prefix(code):
     return "" if code == LANGUAGES[0]["code"] else code + "/"
 
 
+# Service area for search engines (schema.org areaServed) and the footer line in the content files.
+AREAS = ["Pulau Pinang", "Kedah", "Perlis", "Perak", "Selangor", "Kuala Lumpur", "Putrajaya"]
+
+
+def page_jsonld(key, t, meta, canonical, L):
+    """Extra structured data per page: breadcrumbs everywhere, FAQ and service offer on the Health Check page."""
+    out = []
+    home = SITE_URL + "/" + lang_prefix(L["code"])
+    if key not in ("home", "404"):
+        crumbs = [{"@type": "ListItem", "position": 1, "name": t["nav"]["home"], "item": home}]
+        if key.startswith("proj_") or key.startswith("prod_"):
+            parent = "projects" if key.startswith("proj_") else "products"
+            crumbs.append({"@type": "ListItem", "position": 2, "name": t["nav"][parent], "item": home + PAGES[parent][1]})
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": meta["title"].split(" | ")[0], "item": canonical})
+        out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+    if key == "health_check":
+        import re as _re
+        strip = lambda x: _re.sub(r"<[^>]+>", "", x)
+        out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": strip(q[0]), "acceptedAnswer": {"@type": "Answer", "text": strip(q[1])}}
+            for q in t["ehc"]["faq"]]})
+        out.append({"@context": "https://schema.org", "@type": "Service", "name": "UNA Environmental Health Check",
+                    "serviceType": "Environmental compliance screening", "url": canonical,
+                    "provider": {"@type": "ProfessionalService", "name": "UNA Envirotech Sdn. Bhd.", "url": SITE_URL + "/"},
+                    "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}],
+                    "offers": {"@type": "Offer", "priceCurrency": "MYR", "price": "2500",
+                               "description": "Package A1 from RM2,500. A2 from RM4,500. A3 by quotation."}})
+    return out
+
+
 def org_jsonld():
     data = {
         "@context": "https://schema.org",
@@ -117,7 +147,15 @@ def org_jsonld():
             "addressRegion": "Pulau Pinang",
             "addressCountry": "MY",
         },
-        "areaServed": "MY",
+        "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}],
+        "contactPoint": [{"@type": "ContactPoint", "telephone": COMPANY["mobile_e164"], "contactType": "sales",
+                          "areaServed": "MY", "availableLanguage": ["en", "ms"]}],
+        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Environmental services", "itemListElement": [
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in [
+                "UNA Environmental Health Check", "Environmental compliance advisory (DOE)",
+                "Industrial wastewater and IETS treatment", "Air pollution control systems",
+                "Scheduled waste management", "Sustainability and ESG reporting", "Environmental monitoring",
+                "Environmental training"]]},
         "sameAs": [COMPANY["linkedin"]],
         "knowsAbout": ["Environmental consultancy", "Wastewater treatment", "Air pollution control",
                         "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring"],
@@ -178,7 +216,7 @@ def build():
                         "description": "%s. %s, %s. %s" % (proj["subtitle"], proj["location"], proj["period"], proj["outcome"])}
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
-                t=t, page=key, meta=meta, proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
+                t=t, page=key, meta=meta, page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
                 company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, pj=pj, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),

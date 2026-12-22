@@ -588,3 +588,4 @@ html.pj-lock { overflow: hidden; }
 .cj-scope p { margin: 0; font-size: .95rem; line-height: 1.55; color: #3A3324; }
 .cj-scope b { color: var(--n1, #0B2F73); }
 @media (max-width: 600px) { .cj-scope { margin: 18px 12px 4px; } }
+.v2-footer__areas { margin-top: 8px; font-size: .85rem; opacity: .85; }

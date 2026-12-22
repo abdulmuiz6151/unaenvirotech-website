@@ -32,6 +32,7 @@
     "contact": "Hubungi",
     "pillars": ["Melindungi Alam", "Memperkasa Industri", "Memperbaiki Hari Esok"],
     "footer_about": "Syarikat teknologi dan kejuruteraan alam sekitar yang membantu industri meningkatkan pematuhan, mengurangkan kos operasi dan mencapai matlamat kelestarian.",
+    "areas_served": "Berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya), serta pelanggan di seluruh Malaysia.",
     "reg": "No. Syarikat",
     "cta_title_1": "Mari Bina Masa Depan",
     "cta_title_2": "Lebih Hijau",
@@ -47,8 +48,8 @@
     "contact": "Hubungi"
   },
   "home": {
-    "title": "UNA Envirotech | Perunding Alam Sekitar & Penyelesaian Kejuruteraan, Pulau Pinang",
-    "description": "UNA Envirotech Sdn Bhd ialah syarikat teknologi dan kejuruteraan alam sekitar di Kepala Batas, Pulau Pinang: air sisa, kawalan pencemaran udara, pematuhan, ESG dan Pemeriksaan Kesihatan Alam Sekitar UNA untuk industri di Malaysia.",
+    "title": "Perunding Alam Sekitar Pulau Pinang & Utara Malaysia | UNA Envirotech",
+    "description": "UNA Envirotech Sdn Bhd ialah syarikat perunding dan kejuruteraan alam sekitar di Kepala Batas, Pulau Pinang, untuk kilang di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang: air sisa dan IETS, kawalan pencemaran udara, buangan terjadual, pematuhan JAS, ESG dan Pemeriksaan Kesihatan Alam Sekitar UNA.",
     "hero_h1_a": "Innovating Green",
     "hero_h1_b": "Solution",
     "hero_sub": "Penyelesaian Alam Sekitar untuk Masa Depan yang <b class=\"hl-blue\">Lebih Bersih</b> dan <b class=\"hl-green\">Lebih Hijau</b>",
@@ -158,7 +159,7 @@
   },
   "solutions": {
     "title": "Penyelesaian Kami | Alam Sekitar, Air Sisa, ESG & Kejuruteraan | UNA Envirotech",
-    "description": "Nasihat dan pematuhan alam sekitar, kejuruteraan air dan air sisa, kawalan pencemaran udara, kelestarian dan ESG, R&D serta latihan untuk industri di Malaysia.",
+    "description": "Nasihat alam sekitar dan pematuhan JAS, kejuruteraan air sisa industri dan IETS, kawalan pencemaran udara, kelestarian dan ESG, R&D serta latihan untuk kilang di Pulau Pinang, Kedah, Perlis, Perak, Lembah Klang dan seluruh Malaysia.",
     "h1": "Penyelesaian <span>Kami</span>",
     "lead": "Perkhidmatan alam sekitar bersepadu untuk industri, dari pematuhan dan diagnostik hingga kejuruteraan, kelestarian dan pembangunan teknologi.",
     "services": [
@@ -451,7 +452,7 @@
       ["Untuk siapa Pemeriksaan Kesihatan ini?", "Kilang, loji dan premis komersial yang mahukan gambaran jelas tentang pematuhan dan prestasi alam sekitar mereka, termasuk pembuatan, kimia, sawit, makanan & minuman, farmaseutikal, utiliti, pembinaan dan pengurusan sisa."],
       ["Bagaimana harga Pakej A ditentukan?", "Mengikut tahap anda. A1 untuk hingga 5 titik pemeriksaan, A2 untuk 6 hingga 10 dan A3 untuk 11 hingga 20 atau tapak berisiko tinggi. Ceritakan tentang tapak anda dan kami akan sahkan tahap serta harga dalam sebut harga bertulis."],
       ["Adakah ini audit rasmi?", "Tidak. Ia saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan lebih awal. Jika perlu, kami akan mencadangkan kerja teknikal lanjut atau proses peraturan yang berkaitan."],
-      ["Adakah anda melayani tapak di luar Pulau Pinang?", "Ya. Kami melayani pelanggan di seluruh Malaysia. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang."],
+      ["Adakah anda melayani tapak di luar Pulau Pinang?", "Ya. Kami berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya), serta di seluruh Malaysia. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang."],
       ["Bolehkah saya terus ke Pakej B atau C?", "Boleh. Setiap pakej adalah berasingan. Jika anda sudah tahu sistem mana yang perlu diberi perhatian, kami boleh terus menskop Pakej B atau C."]
     ]
   },
@@ -851,7 +852,7 @@
   },
   "contact": {
     "title": "Hubungi Kami | UNA Envirotech Sdn Bhd, Kepala Batas, Pulau Pinang",
-    "description": "Hubungi UNA Envirotech Sdn Bhd di Kepala Batas, Pulau Pinang. Telefon 04-518 4947, WhatsApp 011-1211 8547 atau e-mel info@unaenvirotech.com.",
+    "description": "Hubungi UNA Envirotech Sdn Bhd di Kepala Batas, Pulau Pinang. Kami berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya). Telefon 04-518 4947, WhatsApp 011-1211 8547 atau e-mel info@unaenvirotech.com.",
     "h1": "Hubungi <span>Kami</span>",
     "lead": "Ceritakan tentang tapak dan cabaran anda. Kami akan menghubungi anda secepat mungkin.",
     "info_title": "Maklumat Perhubungan",

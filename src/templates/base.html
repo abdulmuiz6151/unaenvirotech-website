@@ -24,6 +24,8 @@
 {% block head %}{% endblock %}<link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
 <link rel="stylesheet" href="{{ root }}assets/css/v2.css?v={{ version }}">
 <script type="application/ld+json">{{ org_jsonld|tojson }}</script>
+{% if page_jsonld %}{% for j in page_jsonld %}<script type="application/ld+json">{{ j|tojson }}</script>
+{% endfor %}{% endif %}
 {% if analytics.gsc_verify %}<meta name="google-site-verification" content="{{ analytics.gsc_verify }}">{% endif %}
 </head>
 <body class="v2 page-{{ page }}">
@@ -80,6 +82,7 @@
   </div>
   <div class="container v2-footer__mid">
     <p>{{ t.ui.footer_about }}</p>
+    <p class="v2-footer__areas">{{ t.ui.areas_served }}</p>
     <nav class="v2-footer__links" aria-label="{{ t.ui.quick_links }}">
       {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}<a href="{{ link(key) }}">{{ t.nav[key] }}</a>{% endfor %}
     </nav>
