@@ -39,6 +39,7 @@
       <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
     </nav>
     <div class="header-actions">
+      <a class="staff-link" href="{{ company.staff_portal }}" rel="nofollow noopener" title="{{ t.ui.staff_portal }}">{{ icon('lock')|safe }}<span>{{ t.ui.staff_portal }}</span></a>
       <div class="lang" role="navigation" aria-label="Language">
         {% for l in languages %}<a href="{{ lang_link(l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == t.lang %} class="active" aria-current="true"{% endif %}>{{ l.label }}</a>{% endfor %}
       </div>
