@@ -169,27 +169,82 @@
     });
   }
 
-  // Key events: WhatsApp, phone, email, quote and Health Check buttons
+  // Event tracking (see tools/analytics-tracking.md). Only fixed labels are sent: never names, phone numbers,
+  // emails, message text or self-check answers.
+  var pageType = (document.body.className.match(/page-([a-z_0-9]+)/) || [])[1] || 'other';
+  var lang = document.documentElement.lang || '';
+  function where(el) {
+    var x = el.closest('[data-cta]');
+    if (x) return x.getAttribute('data-cta');
+    if (el.closest('.pj-modal')) return 'project_popup';
+    if (el.closest('.pj-page')) return 'project_page';
+    if (el.closest('.wa-float, .float-wa, [class*="wa-fab"]')) return 'floating_whatsapp';
+    if (el.closest('header, .site-header')) return 'header';
+    if (el.closest('footer, .site-footer')) return 'footer';
+    if (el.closest('#cookie-banner')) return 'cookie_banner';
+    var sec = el.closest('section');
+    var name = sec && (sec.id || (sec.className || '').split(' ')[0]);
+    if (name === 'section') name = '';
+    for (var n = el.parentElement; !name && n && n !== document.body; n = n.parentElement) {
+      var c = (typeof n.className === 'string' ? n.className : '').split(' ')[0];
+      if (n.id || (c && !/^(btn|reveal|container|grid)/.test(c))) name = n.id || c;
+    }
+    return (name || 'page').slice(0, 40);
+  }
+  function base(el, extra) {
+    var p = { page_type: pageType, page_lang: lang, cta_location: el ? where(el) : 'page' };
+    for (var k in extra) if (extra[k] !== undefined && extra[k] !== '') p[k] = extra[k];
+    return p;
+  }
+  window.unaEvent = function (name, el, extra) { window.unaTrack(name, base(el, extra || {})); };
+
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a') : null;
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    var where = location.pathname;
-    if (a.hasAttribute('data-track')) { window.unaTrack(a.getAttribute('data-track'), { page_path: where }); return; }
-    if (h.indexOf('https://wa.me/') === 0) window.unaTrack('whatsapp_click', { page_path: where });
-    else if (h.indexOf('tel:') === 0) window.unaTrack('phone_click', { page_path: where });
-    else if (h.indexOf('mailto:') === 0) window.unaTrack('email_click', { page_path: where });
-    else if (/[?&]interest=7/.test(h)) window.unaTrack('quote_click', { page_path: where });
-    else if (/[?&]interest=0/.test(h)) window.unaTrack('health_check_click', { page_path: where });
+    var tr = a.getAttribute('data-track');
+    if (tr === 'project_book') return window.unaEvent('booking_click', a, { project_code: projectOf(a) });
+    if (tr) return window.unaEvent(tr, a);
+    if (h.indexOf('https://wa.me/') === 0) return window.unaEvent('whatsapp_click', a);
+    if (h.indexOf('tel:') === 0) return window.unaEvent('phone_click', a);
+    if (h.indexOf('mailto:') === 0) return window.unaEvent('email_click', a);
+    if (h.indexOf('calendar.app.google') > -1) return window.unaEvent('booking_click', a);
+    var m = h.match(/[?&]interest=(\d+)/);
+    if (m) {
+      var pr = h.match(/[?&]product=([^&#]+)/);
+      if (m[1] === '7') return window.unaEvent('quote_click', a, { product_category: pr ? decodeURIComponent(pr[1]).slice(0, 60) : '' });
+      if (m[1] === '0') return window.unaEvent('health_check_click', a);
+      if (m[1] === '8') return window.unaEvent('booking_click', a);
+      return window.unaEvent('enquiry_click', a, { interest_id: m[1] });
+    }
+    if (a.hasAttribute('hreflang') && a.closest('.lang')) return window.unaEvent('language_switch', a, { to_lang: a.getAttribute('hreflang') });
+    if (/self-check\/?$/.test(h)) return window.unaEvent('self_check_click', a);
+    if (/health-check\/?$/.test(h)) return window.unaEvent('health_check_view_click', a);
+    if (/workers\.dev|portal\./.test(h)) return window.unaEvent('staff_portal_click', a);
   }, true);
+  function projectOf(el) {
+    var d = el.closest('.pj-modal'); if (d && d.id) return d.id.replace('pj-', '');
+    var pg = document.querySelector('[data-project]'); return pg ? pg.getAttribute('data-project') : '';
+  }
+  // Project pop-up opened / project page viewed
+  document.addEventListener('click', function (e) {
+    var c = e.target.closest ? e.target.closest('.pj-card[data-open]') : null;
+    if (c) window.unaEvent('project_view', c, { project_code: c.getAttribute('data-open').replace('pj-', ''), project_category: c.getAttribute('data-cat') || '', view_type: 'popup' });
+  }, true);
+  var pgp = document.querySelector('[data-project]');
+  if (pgp) setTimeout(function () { window.unaEvent('project_view', pgp, { project_code: pgp.getAttribute('data-project'), project_category: pgp.getAttribute('data-cat') || '', view_type: 'page' }); }, 1500);
+
+  // Enquiry form: sent by WhatsApp or email (the lead itself is counted as generate_lead when it is saved)
   var form = document.getElementById('enquiry');
   if (form) {
+    var started = false;
+    form.addEventListener('input', function () { if (!started) { started = true; window.unaEvent('form_start', form, { form_type: 'contact' }); } });
     form.querySelectorAll('button[type=submit]').forEach(function (b) {
       b.addEventListener('click', function () { form.setAttribute('data-last-via', b.getAttribute('data-via')); });
     });
     form.addEventListener('submit', function () {
       var sel = form.querySelector('select');
-      window.unaTrack('form_submit', { method: form.getAttribute('data-last-via') || 'wa', interest: sel ? sel.value : '' });
+      window.unaEvent('form_submit', form, { form_type: 'contact', method: form.getAttribute('data-last-via') || 'wa', interest_id: sel ? String(sel.selectedIndex) : '' });
     });
   }
 })();
@@ -209,7 +264,7 @@
       fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true,
         headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
     } catch (e) { return false; }
-    if (window.unaTrack) window.unaTrack('lead_saved', { form: data.type });
+    if (window.unaEvent) window.unaEvent('generate_lead', form, { form_type: data.type === 'self-check' ? 'self_check' : 'contact', lead_band: data.bandCode || '', method: 'form' });
     return true;
   };
 
@@ -220,6 +275,8 @@
   var meta = JSON.parse(metaEl.textContent);
   var result = document.getElementById('sc-result');
   var state = { score: 0, band: '', answers: '' };
+  var scStarted = false;
+  sc.addEventListener('change', function () { if (!scStarted) { scStarted = true; if (window.unaEvent) window.unaEvent('self_check_start', sc); } });
   sc.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var qs = sc.querySelectorAll('.sc-q'), total = 0, missing = 0, gaps = [], ans = [];
@@ -234,7 +291,7 @@
     if (missing) { err.hidden = false; var first = sc.querySelector('.sc-q.missing'); if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     err.hidden = true;
     var b = total >= 16 ? 2 : total >= 10 ? 1 : 0;
-    state = { score: total, band: meta.bands[b][0], answers: ans.join(' ') };
+    state = { score: total, band: meta.bands[b][0], bandCode: ['higher_risk', 'some_gaps', 'good'][b], answers: ans.join(' ') };
     document.getElementById('sc-num').textContent = total;
     document.getElementById('sc-band').textContent = meta.bands[b][0];
     document.getElementById('sc-band-text').textContent = meta.bands[b][1];
@@ -247,7 +304,7 @@
     });
     if (!gaps.length) { var li1 = document.createElement('li'); li1.textContent = result.getAttribute('data-no-gaps'); ul.appendChild(li1); }
     result.hidden = false; result.focus(); result.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    if (window.unaTrack) window.unaTrack('self_check_complete', { score: total, band: state.band });
+    if (window.unaEvent) window.unaEvent('self_check_complete', sc, { score: total, band: ['higher_risk', 'some_gaps', 'good'][b], gaps: gaps.length });
   });
   var lf = document.getElementById('sc-lead');
   if (lf) lf.addEventListener('submit', function (ev) {
@@ -255,13 +312,13 @@
     if (!lf.reportValidity()) return;
     var el = lf.elements;
     var d = { type: 'self-check', name: el['name'].value, company: el['company'].value, phone: el['phone'].value, email: el['email'].value,
-      interest: lf.getAttribute('data-interest'), score: state.score, band: state.band, answers: state.answers, via: 'form' };
+      interest: lf.getAttribute('data-interest'), score: state.score, band: state.band, bandCode: state.bandCode, answers: state.answers, via: 'form' };
     if (window.unaSaveLead(lf, d)) {
       lf.hidden = true; document.getElementById('sc-thanks').hidden = false;
     } else {
       var text = [lf.getAttribute('data-intro'), '', lf.getAttribute('data-score-word') + ': ' + state.score + '/20 (' + state.band + ')',
         d.name, d.company, d.phone, d.email].filter(Boolean).join('\n');
-      if (window.unaTrack) window.unaTrack('form_submit', { method: 'wa', interest: 'self-check' });
+      if (window.unaEvent) window.unaEvent('form_submit', lf, { form_type: 'self_check', method: 'wa' });
       window.open('https://wa.me/' + lf.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
     }
   });

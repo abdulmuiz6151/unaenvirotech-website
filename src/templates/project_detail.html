@@ -15,7 +15,7 @@
 <section class="pj-page">
   <div class="container">
     <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
-    <div class="pj-page__box">
+    <div class="pj-page__box" data-project="{{ p.code }}" data-cat="{{ p.cat }}">
       {{ proj_detail(p) }}
       <div class="pj-modal__cta">
         <p><b>{{ t.v2.cta_title }}</b> {{ t.v2.cta_text }}</p>
