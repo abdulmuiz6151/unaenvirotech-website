@@ -644,3 +644,24 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 /* Zoom hint inside the big product photo must not take the big-icon styling */
 .prod-visual .zoom-hint svg, .gallery .zoom-hint svg { width: 20px; height: 20px; padding: 0; margin: 0; background: none; box-shadow: none; border-radius: 0; }
 .prod-visual.photo { height: 190px; }
+
+/* ---------- Footer legal links, staff portal, cookie banner ---------- */
+.footer-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.footer-legal a, .footer-legal .link-btn { color: rgba(255,255,255,.75); }
+.footer-legal a:hover, .footer-legal .link-btn:hover { color: #fff; }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: none; }
+.link-btn:hover { text-decoration: underline; }
+.footer-staff { display: inline-flex; align-items: center; gap: 6px; }
+.footer-staff svg { width: 13px; height: 13px; }
+.footer-note { flex-basis: 100%; margin: 4px 0 0; font-size: .74rem; color: rgba(255,255,255,.5); }
+.footer-note a { color: rgba(255,255,255,.7); text-decoration: underline; }
+.legal-updated { font-size: .85rem; color: #6b7682; }
+.cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 70; max-width: 760px; margin: 0 auto;
+  background: #fff; border-radius: 16px; box-shadow: 0 14px 40px rgba(8,44,99,.25); padding: 18px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; font-size: .88rem; color: #3a4450; }
+.cookie-banner[hidden] { display: none; }
+.cookie-banner p { margin: 0; flex: 1 1 320px; }
+.cookie-banner b { color: var(--navy-deep); }
+.cookie-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.cookie-actions .btn { padding: 10px 20px; }
+@media (max-width: 560px) { .cookie-banner { bottom: 86px; } .cookie-actions { width: 100%; } .cookie-actions .btn { flex: 1; justify-content: center; } }

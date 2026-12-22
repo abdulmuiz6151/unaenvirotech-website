@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% set doc = t[page] %}
+{% block main %}
+{{ page_hero(doc.h1, '', t.ui[page]) }}
+<section class="section"><div class="container legal" style="max-width:860px">
+  <p class="legal-updated">{{ t.ui.legal_updated }}: {{ doc.updated }}</p>
+  {{ doc.body|safe }}
+</div></section>
+{% endblock %}

@@ -43,7 +43,17 @@ PAGES = {
     "health_check": ("health_check.html", "health-check/", "ehc"),
     "projects": ("projects.html", "projects/", "projects"),
     "contact": ("contact.html", "contact/", "contact"),
-    "privacy": ("privacy.html", "privacy/", "privacy"),
+    "privacy": ("legal.html", "privacy/", "privacy"),
+    "terms": ("legal.html", "terms/", "terms"),
+    "disclaimer": ("legal.html", "disclaimer/", "disclaimer"),
+}
+
+# Analytics. Leave an ID empty to switch that tool off. Nothing loads until the visitor
+# accepts the cookie banner (PDPA notice & choice), and the banner only shows when an ID is set.
+ANALYTICS = {
+    "ga4": "",            # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
+    "clarity": "",        # Microsoft Clarity project ID, e.g. "abcd1234ef"
+    "gsc_verify": "",     # Google Search Console HTML-tag verification code (content="...")
 }
 
 COMPANY = {
@@ -139,7 +149,7 @@ def build():
             html = env.get_template(tpl).render(
                 t=t, page=key, meta=(t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]), root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
-                company=COMPANY, icon=icon, pimg=pimg, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
+                company=COMPANY, analytics=ANALYTICS, icon=icon, pimg=pimg, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),
                 wa_link_ehc=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text + " (Environmental Health Check)"),
             )

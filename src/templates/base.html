@@ -23,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
 <script type="application/ld+json">{{ org_jsonld|tojson }}</script>
+{% if analytics.gsc_verify %}<meta name="google-site-verification" content="{{ analytics.gsc_verify }}">{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">{{ t.ui.skip }}</a>
@@ -38,7 +39,6 @@
       <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
     </nav>
     <div class="header-actions">
-      <a class="staff-link" href="{{ company.staff_portal }}" rel="nofollow noopener" title="{{ t.ui.staff_portal }}">{{ icon('lock')|safe }}<span>{{ t.ui.staff_portal }}</span></a>
       <div class="lang" role="navigation" aria-label="Language">
         {% for l in languages %}<a href="{{ lang_link(l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == t.lang %} class="active" aria-current="true"{% endif %}>{{ l.label }}</a>{% endfor %}
       </div>
@@ -100,11 +100,28 @@
   <div class="footer-pillars container">{{ t.ui.pillars|join('<span>&bull;</span>')|safe }}</div>
   <div class="container footer-bottom">
     <div>&copy; {{ year }} <b>UNA ENVIROTECH SDN. BHD.</b> ({{ t.ui.reg }} {{ company.reg }}). {{ t.ui.all_rights }}</div>
-    <div><a href="{{ link('privacy') }}">{{ t.ui.privacy }}</a></div>
+    <nav class="footer-legal" aria-label="{{ t.ui.legal }}">
+      <a href="{{ link('privacy') }}">{{ t.ui.privacy }}</a>
+      <a href="{{ link('terms') }}">{{ t.ui.terms }}</a>
+      <a href="{{ link('disclaimer') }}">{{ t.ui.disclaimer }}</a>
+      {% if analytics.ga4 or analytics.clarity %}<button type="button" class="link-btn" data-cookie-settings>{{ t.ui.cookie_settings }}</button>{% endif %}
+      <a class="footer-staff" href="{{ company.staff_portal }}" rel="nofollow noopener">{{ icon('lock')|safe }}{{ t.ui.staff_portal }}</a>
+    </nav>
+    <p class="footer-note">{{ t.ui.footer_disclaimer }} <a href="{{ link('disclaimer') }}">{{ t.ui.disclaimer }}</a>.</p>
   </div>
 </footer>
 
 <a class="wa-float" href="{{ wa_link }}" target="_blank" rel="noopener" aria-label="{{ t.ui.whatsapp_us }}">{{ icon('whatsapp')|safe }}</a>
+{% if analytics.ga4 or analytics.clarity %}
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="{{ t.ui.cookie_title }}" hidden
+     data-ga4="{{ analytics.ga4 }}" data-clarity="{{ analytics.clarity }}">
+  <p><b>{{ t.ui.cookie_title }}</b> {{ t.ui.cookie_text }} <a href="{{ link('privacy') }}#cookies">{{ t.ui.cookie_more }}</a></p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn--outline" data-consent="denied">{{ t.ui.cookie_reject }}</button>
+    <button type="button" class="btn btn--green" data-consent="granted">{{ t.ui.cookie_accept }}</button>
+  </div>
+</div>
+{% endif %}
 <script src="{{ root }}assets/js/main.js?v={{ version }}" defer></script>
 </body>
 </html>

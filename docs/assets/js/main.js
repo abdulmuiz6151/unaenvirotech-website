@@ -108,3 +108,78 @@
     });
   }
 })();
+
+// Analytics: loads Google Analytics 4 and Microsoft Clarity only after the visitor accepts cookies.
+// IDs are set in build.py (ANALYTICS). Click events are sent only when analytics has loaded.
+(function () {
+  var KEY = 'una_cookie_consent';
+  var banner = document.getElementById('cookie-banner');
+  var loaded = false;
+  window.unaTrack = function (name, params) {
+    if (window.gtag) window.gtag('event', name, params || {});
+    if (window.clarity) window.clarity('event', name);
+  };
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function load() {
+    if (loaded || !banner) return;
+    loaded = true;
+    var ga = banner.getAttribute('data-ga4'), cl = banner.getAttribute('data-clarity');
+    if (ga) {
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ga);
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', ga);
+    }
+    if (cl) {
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', cl);
+      window.clarity('consent');
+    }
+  }
+  if (banner) {
+    var c = get();
+    if (c === 'granted') load(); else if (c !== 'denied') banner.hidden = false;
+    banner.querySelectorAll('[data-consent]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-consent');
+        var was = get();
+        set(v); banner.hidden = true;
+        if (v === 'granted') load();
+        else if (was === 'granted' && loaded) location.reload(); // stop tools already running
+      });
+    });
+    document.querySelectorAll('[data-cookie-settings]').forEach(function (b) {
+      b.addEventListener('click', function () { banner.hidden = false; });
+    });
+  }
+
+  // Key events: WhatsApp, phone, email, quote and Health Check buttons
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    var where = location.pathname;
+    if (h.indexOf('https://wa.me/') === 0) window.unaTrack('whatsapp_click', { page_path: where });
+    else if (h.indexOf('tel:') === 0) window.unaTrack('phone_click', { page_path: where });
+    else if (h.indexOf('mailto:') === 0) window.unaTrack('email_click', { page_path: where });
+    else if (/[?&]interest=7/.test(h)) window.unaTrack('quote_click', { page_path: where });
+    else if (/[?&]interest=0/.test(h)) window.unaTrack('health_check_click', { page_path: where });
+  }, true);
+  var form = document.getElementById('enquiry');
+  if (form) {
+    form.querySelectorAll('button[type=submit]').forEach(function (b) {
+      b.addEventListener('click', function () { form.setAttribute('data-last-via', b.getAttribute('data-via')); });
+    });
+    form.addEventListener('submit', function () {
+      var sel = form.querySelector('select');
+      window.unaTrack('form_submit', { method: form.getAttribute('data-last-via') || 'wa', interest: sel ? sel.value : '' });
+    });
+  }
+})();
