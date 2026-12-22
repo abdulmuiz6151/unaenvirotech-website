@@ -631,3 +631,16 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .terms[open] summary::after { content: "\2212"; }
 .terms ol { margin: 0; padding: 0 24px 20px 42px; display: grid; gap: 8px; font-size: .92rem; line-height: 1.55; }
 #pricing-terms { scroll-margin-top: 90px; }
+
+/* Header: keep labels on one line on laptop widths (BM labels are longer) */
+.nav a, .lang a, .header-actions .btn, .staff-link { white-space: nowrap; }
+@media (min-width: 1081px) and (max-width: 1440px) {
+  .nav { gap: 18px; } .nav a { font-size: .86rem; }
+  .header-inner { gap: 16px; } .header-actions { gap: 10px; }
+  .staff-link span { display: none; } .staff-link { padding: 8px; }
+  .header-actions .btn { padding-left: 18px; padding-right: 18px; }
+}
+@media (min-width: 1081px) and (max-width: 1240px) { .nav { gap: 12px; } .nav a { font-size: .82rem; } .header-actions .btn { display: none; } }
+/* Zoom hint inside the big product photo must not take the big-icon styling */
+.prod-visual .zoom-hint svg, .gallery .zoom-hint svg { width: 20px; height: 20px; padding: 0; margin: 0; background: none; box-shadow: none; border-radius: 0; }
+.prod-visual.photo { height: 190px; }
