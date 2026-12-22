@@ -57,6 +57,7 @@ COMPANY = {
     "wa_number": "601112118547",
     "email": "info@unaenvirotech.com",
     "linkedin": "https://www.linkedin.com/company/143883030/",
+    "staff_portal": "https://una-uems.abdulmuiz6151.workers.dev/",
 }
 
 

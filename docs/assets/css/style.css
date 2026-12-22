@@ -536,3 +536,23 @@ textarea { min-height: 130px; resize: vertical; }
 @media (max-width: 520px) {
   .blend-wrap { max-width: 340px; }
 }
+
+/* Staff portal link in header */
+.staff-link { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1.5px solid var(--navy); border-radius: 999px;
+  color: var(--navy); font-weight: 700; font-size: .8rem; white-space: nowrap; }
+.staff-link svg { width: 16px; height: 16px; }
+.staff-link:hover { background: var(--navy); color: #fff; text-decoration: none; }
+@media (max-width: 1240px) and (min-width: 1081px) { .staff-link span { display: none; } .staff-link { padding: 8px; } }
+@media (max-width: 640px) { .staff-link span { display: none; } .staff-link { padding: 8px; } .header-actions { gap: 10px; } }
+
+/* Director cards with waist-up portraits */
+.leader.has-photo { grid-template-columns: minmax(0, 38%) minmax(0, 1fr); gap: 0; padding: 0; overflow: hidden; align-items: stretch; }
+.leader.has-photo > div { padding: 30px 30px 30px 28px; }
+.leader-photo { margin: 0; position: relative; min-height: 340px; background: linear-gradient(160deg, #EAF5EE, #EAF0FA); }
+.leader-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.leader-photo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--green), var(--blue)); }
+@media (max-width: 1100px) and (min-width: 621px) { .leader.has-photo { grid-template-columns: minmax(0, 42%) minmax(0, 1fr); } }
+@media (max-width: 520px) {
+  .leader.has-photo { grid-template-columns: 1fr; }
+  .leader-photo { min-height: 0; aspect-ratio: 4 / 4.2; }
+}

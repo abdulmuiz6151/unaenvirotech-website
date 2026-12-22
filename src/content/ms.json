@@ -4,6 +4,7 @@
   "label": "BM",
   "ui": {
     "skip": "Langkau ke kandungan",
+    "staff_portal": "Portal Staf",
     "menu": "Menu",
     "get_in_touch": "Hubungi Kami",
     "learn_more": "Ketahui lanjut",
@@ -136,7 +137,7 @@
     ],
     "lead_eyebrow": "Kepimpinan",
     "lead_title": "Kenali <span class=\"script\">Pengarah</span> Kami",
-    "leader_photos": ["leader-muiz.webp", "leader-norhusna.webp"],
+    "leader_photos": ["leader-muiz-full.webp", "leader-norhusna-full.webp"],
     "leaders": [
       ["AM", "Abdul Mu'iz Abu Bakar, MBA (USM)", "Pengarah Urusan & Ketua Pegawai Eksekutif", "Menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian.", ["MBA (USM), Ijazah Sarjana Muda Kewangan (UNITEN); calon PhD (USM)", "13+ tahun mengurus program dan portfolio geran kerajaan", "Menerajui pemasaran, jualan dan hubungan pelanggan"]],
       ["NM", "Dr. Norhusna Mohamad Nor, PhD", "Pengarah Teknikal & Ketua Pegawai Teknologi", "Menerajui kejuruteraan, pelaksanaan teknikal dan inovasi.", ["PhD Kejuruteraan Kimia (USM), MSc & BEng Kejuruteraan Kimia (UTP)", "Pensyarah Kanan, UiTM Pulau Pinang; Jurutera Siswazah BEM", "Penyelidikan kawalan pencemaran udara, penyingkiran H&#8322;S, biogas dan karbon teraktif"]]

@@ -54,8 +54,8 @@
     <div class="sec-head"><span class="eyebrow">{{ a.lead_eyebrow }}</span><h2>{{ a.lead_title|safe }}</h2>{{ underline() }}</div>
     <div class="grid g-2">
       {% for l in a.leaders %}
-      <div class="card leader reveal">
-        {% if a.leader_photos and a.leader_photos[loop.index0] %}<img class="avatar photo" src="{{ root }}assets/img/{{ a.leader_photos[loop.index0] }}" alt="{{ l[1] }}" width="480" height="480" loading="lazy">{% else %}<div class="avatar">{{ l[0] }}</div>{% endif %}
+      <div class="card leader{% if a.leader_photos %} has-photo{% endif %} reveal">
+        {% if a.leader_photos and a.leader_photos[loop.index0] %}<figure class="leader-photo"><img src="{{ root }}assets/img/{{ a.leader_photos[loop.index0] }}" alt="{{ l[1] }}" width="600" height="800" loading="lazy"></figure>{% else %}<div class="avatar">{{ l[0] }}</div>{% endif %}
         <div><h3>{{ l[1] }}</h3><div class="role">{{ l[2] }}</div><p>{{ l[3] }}</p><ul>{% for x in l[4] %}<li>{{ x|safe }}</li>{% endfor %}</ul></div>
       </div>
       {% endfor %}

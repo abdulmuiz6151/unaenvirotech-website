@@ -4,6 +4,7 @@
   "label": "EN",
   "ui": {
     "skip": "Skip to content",
+    "staff_portal": "Staff Portal",
     "menu": "Menu",
     "get_in_touch": "Get in Touch",
     "learn_more": "Learn more",
@@ -136,7 +137,7 @@
     ],
     "lead_eyebrow": "Leadership",
     "lead_title": "Meet Our <span class=\"script\">Directors</span>",
-    "leader_photos": ["leader-muiz.webp", "leader-norhusna.webp"],
+    "leader_photos": ["leader-muiz-full.webp", "leader-norhusna-full.webp"],
     "leaders": [
       ["AM", "Abdul Mu'iz Abu Bakar, MBA (USM)", "Managing Director & Chief Executive Officer", "Leads strategy, business development, finance and partnerships.", ["MBA (USM), Bachelor of Finance (UNITEN); PhD candidate (USM)", "13+ years managing government grant programmes and portfolios", "Leads marketing, sales and client relationships"]],
       ["NM", "Dr. Norhusna Mohamad Nor, PhD", "Technical Director & Chief Technology Officer", "Leads engineering, technical delivery and innovation.", ["PhD in Chemical Engineering (USM), MSc & BEng Chemical Engineering (UTP)", "Senior Lecturer, UiTM Pulau Pinang; BEM Graduate Engineer", "Research in air pollution control, H&#8322;S removal, biogas and activated carbon"]]
