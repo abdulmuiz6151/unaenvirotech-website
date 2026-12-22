@@ -690,3 +690,11 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .sc-num { font-family: var(--display, inherit); font-size: 1.2rem; color: var(--muted); }
 .sc-num b { font-size: 3.4rem; color: var(--navy-deep); }
 .sc-thanks { font-weight: 700; color: var(--green-dark); }
+
+/* Package cards: headers the same height in a row, price lined up at the bottom of each header */
+.pkg-head { display: flex; flex-direction: column; }
+.pkg-head .price { margin-top: auto; padding-top: 4px; }
+@supports (grid-template-rows: subgrid) {
+  .pkgs { grid-template-rows: auto 1fr; }
+  .pkgs .pkg { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+}

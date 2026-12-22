@@ -32,7 +32,7 @@
 <section class="section section--soft" id="packages">
   <div class="container">
     <div class="sec-head"><span class="eyebrow">{{ e.pk_eyebrow }}</span><h2>{{ e.pk_title|safe }}</h2>{{ underline() }}<p class="lead" style="margin-top:14px">{{ e.pk_text }}</p></div>
-    <div class="grid g-3">
+    <div class="grid g-3 pkgs">
       {% for p in e.packages %}
       <div class="pkg reveal{% if loop.first %} featured{% endif %}">
         <div class="pkg-head">{% if p[3] %}<span class="ribbon">{{ p[3] }}</span>{% endif %}<div class="tag">{{ p[0] }}</div><h3>{{ p[1]|safe }}</h3><div class="price">{{ p[2] }}</div></div>
