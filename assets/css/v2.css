@@ -581,3 +581,10 @@ html.pj-lock { overflow: hidden; }
   .pj-page__box .pj-modal__gallery { grid-template-columns: repeat(2, 1fr); }
   .pj-page__box .pj-modal__grid { grid-template-columns: 1fr; }
 }
+
+/* Health Check journey: note that other projects follow the same steps with different durations */
+.cj-scope { display: flex; gap: 12px; align-items: flex-start; margin: 22px 26px 4px; padding: 16px 20px; border-radius: 14px; background: #FFF8E6; border: 1px solid #F2D58A; }
+.cj-scope svg { width: 22px; height: 22px; flex: none; fill: none; stroke: #A8740B; stroke-width: 2; margin-top: 2px; }
+.cj-scope p { margin: 0; font-size: .95rem; line-height: 1.55; color: #3A3324; }
+.cj-scope b { color: var(--n1, #0B2F73); }
+@media (max-width: 600px) { .cj-scope { margin: 18px 12px 4px; } }

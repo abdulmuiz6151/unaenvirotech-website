@@ -113,6 +113,7 @@
       </div>
       {% endfor %}
     </div>
+    {% if j.scope_text %}<div class="cj-scope">{{ icon('info')|safe }}<p><b>{{ j.scope_title }}.</b> {{ j.scope_text }}</p></div>{% endif %}
 
     <div class="cj-info">
       <div class="cj-panel">
