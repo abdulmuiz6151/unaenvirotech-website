@@ -56,10 +56,30 @@
       {% for l in a.leaders %}
       <div class="card leader{% if a.leader_photos %} has-photo{% endif %} reveal">
         {% if a.leader_photos and a.leader_photos[loop.index0] %}<figure class="leader-photo"><img src="{{ root }}assets/img/{{ a.leader_photos[loop.index0] }}" alt="{{ l[1] }}" width="600" height="800" loading="lazy"></figure>{% else %}<div class="avatar">{{ l[0] }}</div>{% endif %}
-        <div><h3>{{ l[1] }}</h3><div class="role">{{ l[2] }}</div><p>{{ l[3] }}</p><ul>{% for x in l[4] %}<li>{{ x|safe }}</li>{% endfor %}</ul></div>
+        <div><h3>{{ l[1] }}</h3><div class="role">{{ l[2] }}</div><p>{{ l[3] }}</p><ul>{% for x in l[4] %}<li>{{ x|safe }}</li>{% endfor %}</ul>
+        {% if a.bio %}<button type="button" class="bio-open" data-bio="bio-{{ l[0]|lower }}" data-track="leader_bio_view">{{ a.bio.open }} {{ icon('arrow')|safe }}</button>{% endif %}</div>
       </div>
       {% endfor %}
     </div>
+    {% if a.bio %}{% for l in a.leaders %}{% set b = a.bio.bios[loop.index0] %}
+    <dialog class="bio-modal" id="bio-{{ l[0]|lower }}" aria-labelledby="bio-{{ l[0]|lower }}-t">
+      <div class="bio-modal__box">
+        <button type="button" class="bio-modal__close" data-close aria-label="{{ a.bio.close }}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="bio-modal__head">
+          <figure class="bio-modal__photo">{% if a.leader_photos and a.leader_photos[loop.index0] %}<img src="{{ root }}assets/img/{{ a.leader_photos[loop.index0] }}" alt="{{ l[1] }}" width="600" height="800" loading="lazy">{% endif %}</figure>
+          <div class="bio-modal__id">
+            <span class="bio-modal__role">{{ l[2] }}</span>
+            <h2 id="bio-{{ l[0]|lower }}-t">{{ l[1] }}</h2>
+            <div class="bio-modal__chips">{% for c in b.chips %}<span>{{ c|safe }}</span>{% endfor %}</div>
+            <div class="bio-modal__stats">{% for st in b.stats %}<div><b>{{ st[0]|safe }}</b><small>{{ st[1]|safe }}</small></div>{% endfor %}</div>
+          </div>
+        </div>
+        <div class="bio-modal__body">{% for p in b.paras %}<p>{{ p|safe }}</p>{% endfor %}
+          <button type="button" class="btn btn-primary" data-close>{{ a.bio.close }}</button>
+        </div>
+      </div>
+    </dialog>
+    {% endfor %}{% endif %}
   </div>
 </section>
 {% endblock %}

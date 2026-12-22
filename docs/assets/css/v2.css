@@ -608,3 +608,37 @@ html.pj-lock { overflow: hidden; }
 .link-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-weight: 700; color: var(--green, #0B6E35); }
 .link-more svg { width: 16px; height: 16px; }
 @media (max-width: 900px) { .svc-grid, .svc-steps { grid-template-columns: 1fr; } }
+
+/* Director bio pop-ups */
+.bio-open { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--g1, #0B6E35); background: transparent; color: var(--g1, #0B6E35); font-weight: 700; font-size: .9rem; cursor: pointer; transition: background .2s, color .2s; }
+.bio-open:hover { background: var(--g1, #0B6E35); color: #fff; }
+.bio-open svg { width: 16px; height: 16px; }
+.leader.has-photo .leader-photo { cursor: pointer; }
+.bio-modal { padding: 0; border: 0; background: transparent; width: min(920px, calc(100% - 24px)); max-height: calc(100% - 32px); overflow: visible; }
+.bio-modal::backdrop { background: rgba(6, 30, 69, .72); backdrop-filter: blur(4px); }
+.bio-modal[open] { animation: pjIn .25s ease; }
+.bio-modal__box { position: relative; background: #fff; border-radius: 22px; max-height: calc(100vh - 32px); overflow-y: auto; box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+.bio-modal__close { position: sticky; top: 14px; float: right; margin: 14px 14px -58px 0; z-index: 5; width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; background: #fff; color: var(--nink, #061E45); box-shadow: 0 6px 18px rgba(0,0,0,.2); transition: transform .2s; }
+.bio-modal__close:hover { transform: rotate(90deg); }
+.bio-modal__close svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; }
+.bio-modal__head { display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: end; padding: 32px 36px 28px; color: #fff; border-radius: 22px 22px 0 0; background: radial-gradient(circle at 85% 15%, rgba(255,255,255,.14) 0 90px, transparent 91px), radial-gradient(circle at 95% 95%, rgba(255,255,255,.08) 0 140px, transparent 141px), linear-gradient(125deg, var(--n2, #0A2A5E), var(--b1, #1565C0) 55%, var(--g1, #0B6E35)); }
+.bio-modal__photo { margin: 0; aspect-ratio: 3/4; border-radius: 18px; overflow: hidden; background: #fff; border: 4px solid rgba(255,255,255,.9); box-shadow: 0 18px 40px rgba(0,0,0,.3); transform: rotate(-2deg); }
+.bio-modal__photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.bio-modal__role { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; background: rgba(255,255,255,.18); padding: 5px 12px; border-radius: 999px; }
+.bio-modal h2 { color: #fff; font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.2; margin: 12px 0 14px; }
+.bio-modal__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.bio-modal__chips span { font-size: .78rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.95); color: var(--nink, #061E45); }
+.bio-modal__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+.bio-modal__stats div { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 14px; padding: 12px 14px; }
+.bio-modal__stats b { display: block; font-size: 1.35rem; line-height: 1.1; }
+.bio-modal__stats small { display: block; font-size: .75rem; color: rgba(255,255,255,.85); margin-top: 4px; }
+.bio-modal__body { padding: 30px 40px 34px; }
+.bio-modal__body p { font-size: 1.02rem; line-height: 1.75; color: #2E3A47; margin: 0 0 16px; }
+.bio-modal__body p:first-child { font-size: 1.12rem; color: var(--nink, #061E45); font-weight: 500; }
+.bio-modal__body .btn { margin-top: 8px; }
+@media (max-width: 760px) {
+  .bio-modal__head { grid-template-columns: 1fr; padding: 26px 22px 22px; gap: 18px; }
+  .bio-modal__photo { width: 160px; }
+  .bio-modal__stats b { font-size: 1.1rem; }
+  .bio-modal__body { padding: 24px 22px 28px; }
+}

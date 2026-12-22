@@ -372,3 +372,30 @@
     document.querySelectorAll('.pj-grid .pj-card').forEach(function (c) { c.hidden = !(f === 'all' || c.getAttribute('data-cat') === f); });
   });
 })();
+
+// v2: director bio pop-ups (About Us)
+(function () {
+  function open(id, src) {
+    var d = document.getElementById(id); if (!d) return;
+    if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+    document.documentElement.classList.add('pj-lock');
+    var box = d.querySelector('.bio-modal__box'); if (box) box.scrollTop = 0;
+    d._src = src;
+    if (window.unaEvent) window.unaEvent('leader_bio_view', src, { leader: id.replace('bio-', '') });
+  }
+  document.querySelectorAll('.leader').forEach(function (card) {
+    var btn = card.querySelector('[data-bio]'); if (!btn) return;
+    var ph = card.querySelector('.leader-photo');
+    btn.addEventListener('click', function () { open(btn.getAttribute('data-bio'), btn); });
+    if (ph) ph.addEventListener('click', function () { btn.click(); });
+  });
+  document.querySelectorAll('.bio-modal').forEach(function (d) {
+    d.addEventListener('click', function (e) {
+      if (e.target === d || e.target.closest('[data-close]')) { if (d.close) d.close(); else d.removeAttribute('open'); }
+    });
+    d.addEventListener('close', function () {
+      document.documentElement.classList.remove('pj-lock');
+      if (d._src) d._src.focus({ preventScroll: true });
+    });
+  });
+})();
