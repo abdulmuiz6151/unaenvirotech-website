@@ -677,7 +677,9 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .hero-sublink svg { width: 16px; height: 16px; }
 .btn svg { flex-shrink: 0; }
 .sc-form { padding: 32px; }
-.sc-list { margin: 0 0 20px; padding-left: 22px; }
+.sc-list { margin: 0 0 20px; padding: 0; list-style: none; counter-reset: scq; }
+.sc-q { counter-increment: scq; }
+.sc-q legend::before { content: counter(scq) ". "; color: var(--green-dark); }
 .sc-q { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .sc-q:last-child { border-bottom: 0; }
 .sc-q fieldset { border: 0; margin: 0; padding: 0; }
@@ -689,6 +691,7 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
 .sc-q.missing legend { color: #B42318; }
 .sc-error { color: #B42318; font-weight: 600; }
 .sc-result { display: grid; gap: 24px; }
+.sc-result[hidden], .sc-thanks[hidden], .sc-error[hidden], #sc-lead[hidden] { display: none; }
 .sc-score { padding: 32px; }
 .sc-num { font-family: var(--display, inherit); font-size: 1.2rem; color: var(--muted); }
 .sc-num b { font-size: 3.4rem; color: var(--navy-deep); }
