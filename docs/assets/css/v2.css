@@ -642,3 +642,4 @@ html.pj-lock { overflow: hidden; }
   .bio-modal__stats b { font-size: 1.1rem; }
   .bio-modal__body { padding: 24px 22px 28px; }
 }
+.svc-regs .svc-h, .svc-regs h2 { font-size: clamp(1.15rem, 1.8vw, 1.35rem); }
