@@ -421,3 +421,14 @@ html.pj-lock { overflow: hidden; }
   .v2-eyebrow--rule::before, .v2-eyebrow--rule::after { width: 40px; }
   .v2-cta { padding: 56px 0 0; }
 }
+
+/* logo: never squeeze it; tighten the nav on mid-size screens instead */
+.v2 .brand { flex: none; }
+.v2 .brand img { max-width: none; object-fit: contain; }
+@media (min-width: 1081px) and (max-width: 1360px) {
+  .v2 .nav { gap: 18px; }
+  .v2 .nav a { font-size: .85rem; }
+  .v2 .header-actions { gap: 10px; }
+  .v2 .staff-link span { display: none; }
+  .v2 .brand img { height: 52px; }
+}
