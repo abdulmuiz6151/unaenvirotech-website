@@ -232,21 +232,218 @@
     ],
     "j_eyebrow": "Perjalanan Pelanggan",
     "j_title": "Cara Ia Berfungsi: <span class=\"script\">8 Langkah Mudah</span>",
-    "journey": [
-      ["Sebelum", "Penglibatan Awal", "Ceritakan tentang premis dan keperluan anda. Kami sahkan pakej yang sesuai."],
-      ["Sebelum", "Cadangan & Perjanjian", "Anda menerima sebut harga dan pesanan kerja. Kerja disahkan dengan deposit."],
-      ["Sebelum", "Pra-Penilaian", "Anda melengkapkan borang pra-penilaian ringkas supaya lawatan kami lebih fokus."],
-      ["Di Tapak", "Lawatan Tapak", "Antara setengah hari hingga dua hari di tapak, mengikut tahap anda (A1 hingga A3), merangkumi 6 bidang utama dan titik pemeriksaan penting."],
-      ["Selepas", "Laporan", "Laporan penuh berserta ringkasan eksekutif untuk pihak pengurusan."],
-      ["Selepas", "Pembentangan Penemuan", "Kami terangkan penemuan dan cadangan kepada pasukan anda."],
-      ["Selepas", "Pengesahan Selesai", "Pengesahan penyiapan dan invois akhir."],
-      ["Berterusan", "Sokongan Berterusan", "Susulan pilihan melalui Pakej B atau C."]
-    ],
-    "timeline": [
-      ["1&ndash;2 minggu", "Persediaan sebelum lawatan tapak"],
-      ["&frac12;&ndash;2 hari", "Penilaian di tapak"],
-      ["5 hari bekerja", "Laporan selepas lawatan tapak, diikuti pembentangan penemuan"]
-    ],
+    "journey": {
+      "kicker": "Pemeriksaan Kesihatan Alam Sekitar (EHC) – Pakej A",
+      "title": "Proses Kerjasama <span>Dengan Pelanggan</span>",
+      "sub": "Satu perjalanan yang jelas. Maklumat yang bermakna. Penyelesaian yang praktikal.",
+      "intro": "Dari perbincangan awal hingga laporan akhir, kami bekerja rapat dengan anda untuk memahami operasi, menilai amalan pengurusan alam sekitar, dan memberikan cadangan yang jelas serta boleh dilaksanakan bagi operasi yang lebih selamat, patuh peraturan dan lebih lestari.",
+      "script": "Bersama ke arah Persekitaran Lebih Bersih, Lebih Hijau",
+      "phases": [
+        {
+          "name": "Sebelum lawatan tapak",
+          "time": "~ 1 – 2 minggu",
+          "note": "Bergantung kepada ketersediaan dan kesediaan dokumen",
+          "steps": [
+            {
+              "icon": "chat",
+              "title": "Perhubungan Awal",
+              "sub": "Mari Berbincang",
+              "points": [
+                "Anda hubungi kami (WhatsApp, panggilan, emel atau mesyuarat)",
+                "Kami memahami keperluan anda dan menerangkan skop, proses dan yuran Pakej A",
+                "Menetapkan tarikh cadangan dan langkah seterusnya"
+              ],
+              "out_icon": "users",
+              "out": "Kongsi maklumat asas syarikat anda"
+            },
+            {
+              "icon": "file-pen",
+              "title": "Sebut Harga & Perjanjian",
+              "sub": "Terma yang Jelas",
+              "points": [
+                "Kami keluarkan sebut harga (Q01) bersama Job Service Order, dengan pengesahan tahap anda (A1 hingga A3)",
+                "Anda menyemak dan mengesahkan skop, tarikh dan terma",
+                "Anda menandatangani perjanjian",
+                "Anda membuat bayaran deposit / mobilisasi (Invois INV01A)"
+              ],
+              "out_icon": "file",
+              "out": "Perjanjian ditandatangani dan bayaran deposit diterima"
+            },
+            {
+              "icon": "clipboard",
+              "title": "Pra-Penilaian",
+              "sub": "Bersedia Bersama",
+              "points": [
+                "Kami hantar borang pra-penilaian ringkas (F01) untuk maklumat asas",
+                "Anda mengesahkan pelan lawatan tapak, pegawai terlibat dan dokumen yang perlu disediakan"
+              ],
+              "out_icon": "file",
+              "out": "F01 lengkap dan persediaan lawatan tapak disahkan"
+            }
+          ]
+        },
+        {
+          "name": "Lawatan tapak",
+          "time": "~ ½ – 2 hari",
+          "note": "Ikut tahap, A1 hingga A3",
+          "steps": [
+            {
+              "icon": "helmet",
+              "title": "Lawatan Tapak & Pemeriksaan",
+              "sub": "Penilaian di Lokasi",
+              "points": [
+                "Pasukan kami menjalankan lawatan tapak secara berstruktur (setengah hari hingga 2 hari, ikut tahap)",
+                "Pemeriksaan visual, pengukuran lapangan dan temubual",
+                "Penilaian berdasarkan 6 bidang utama (F03 – F08), dengan titik pemeriksaan fizikal ikut tahap",
+                "Rakaman dapatan, gambar dan bukti"
+              ],
+              "out_icon": "factory",
+              "out": "Pemeriksaan tapak selesai"
+            }
+          ]
+        },
+        {
+          "name": "Penyediaan laporan & perbincangan",
+          "time": "5 hari bekerja",
+          "note": "Laporan selepas lawatan tapak, diikuti pembentangan dapatan",
+          "steps": [
+            {
+              "icon": "file-chart",
+              "title": "Penyediaan Laporan",
+              "sub": "Menukar Dapatan kepada Maklumat",
+              "points": [
+                "Kami menganalisis semua dapatan dan menyediakan:",
+                [
+                  "Laporan (R01): ringkas untuk A1, penuh untuk A2 dan A3",
+                  "Ringkasan Eksekutif (R02)"
+                ],
+                "Cadangan keutamaan disusun dengan jelas berdasarkan risiko, keperluan pematuhan dan amalan terbaik",
+                "Semakan dan kelulusan teknikal sebelum laporan dikeluarkan"
+              ],
+              "out_icon": "file",
+              "out": "R01 & R02 disemak dan diluluskan"
+            },
+            {
+              "icon": "users",
+              "title": "Pembentangan Dapatan",
+              "sub": "Bincang & Rancang Tindakan",
+              "points": [
+                "Kami membentangkan dapatan utama kepada pasukan anda (di tapak atau atas talian)",
+                "Perbincangan tentang implikasi, menjawab soalan dan bersetuju dengan hala tuju seterusnya",
+                "Mengenal pasti peluang penambahbaikan dan keperluan tambahan (cth. Pakej B atau C, jika perlu)"
+              ],
+              "out_icon": "present",
+              "out": "Pembentangan teknikal akhir (P01)"
+            },
+            {
+              "icon": "file-check",
+              "title": "Penyerahan Akhir & Pengesahan",
+              "sub": "Melengkapkan Proses",
+              "points": [
+                "Anda menerima laporan akhir (R01 & R02)",
+                "Anda menandatangani Borang Penyiapan Perkhidmatan (SCF01) sebagai pengesahan siap dan terima",
+                "Anda membuat bayaran akhir (Invois INV01B)"
+              ],
+              "out_icon": "check",
+              "out": "SCF01 ditandatangani dan bayaran akhir diterima"
+            }
+          ]
+        },
+        {
+          "name": "Selepas penyiapan",
+          "time": "Sokongan berterusan",
+          "note": "",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "Sokongan Berterusan",
+              "sub": "Selepas Laporan",
+              "points": [
+                "Kami sentiasa bersedia menyokong perjalanan penambahbaikan anda",
+                "Penilaian lanjut (Pakej B / C) jika diperlukan",
+                "Perkhidmatan rundingan, pemantauan dan sokongan pematuhan"
+              ],
+              "out_icon": "leaf",
+              "out": "Perkongsian jangka panjang untuk operasi lebih lestari"
+            }
+          ]
+        }
+      ],
+      "feat_title": "Ciri Utama Pakej A",
+      "features": [
+        [
+          "clipboard",
+          "6 bidang utama",
+          "(F03 – F08)"
+        ],
+        [
+          "search",
+          "Hingga 20 titik pemeriksaan",
+          "ikut tahap, A1 hingga A3"
+        ],
+        [
+          "clock",
+          "~ ½ – 2 hari",
+          "di tapak"
+        ],
+        [
+          "users",
+          "Pasukan teknikal",
+          "berpengalaman"
+        ],
+        [
+          "gear",
+          "Cadangan",
+          "yang praktikal"
+        ],
+        [
+          "leaf",
+          "Sesuai untuk",
+          "semua industri"
+        ]
+      ],
+      "del_title": "Dokumen / Output Yang Diterima",
+      "deliverables": [
+        "Job Service Order (Q01) – salinan ditandatangani",
+        "Rekod penilaian berkaitan (F03 – F08), jika dipersetujui",
+        "Laporan Environmental Health Check (R01)",
+        "Ringkasan Eksekutif Environmental Health Snapshot (R02)",
+        "Pembentangan Teknikal Akhir (P01)",
+        "Borang Penyiapan Perkhidmatan (SCF01) – salinan ditandatangani",
+        "Rekod gambar dan bukti pemeriksaan (dalam laporan)",
+        "Senarai dapatan dan cadangan penambahbaikan",
+        "Pelan tindakan yang jelas untuk rujukan anda",
+        "Sokongan nasihat selepas penyerahan laporan (jika diperlukan)"
+      ],
+      "more_title": "Lebih Daripada<br>Pematuhan",
+      "more_text": "Kami bersama anda membina persekitaran yang lebih bersih, lebih selamat dan lebih lestari.",
+      "values": [
+        [
+          "leaf",
+          "Penyelesaian Lestari"
+        ],
+        [
+          "gear",
+          "Kecemerlangan Kejuruteraan"
+        ],
+        [
+          "bulb",
+          "Teknologi Inovatif"
+        ],
+        [
+          "recycle",
+          "Kecekapan Sumber"
+        ],
+        [
+          "shield-check",
+          "Pematuhan Peraturan"
+        ],
+        [
+          "users",
+          "Komuniti & Alam Sekitar"
+        ]
+      ]
+    },
     "faq_title": "Soalan <span class=\"script\">Lazim</span>",
     "faq": [
       ["Untuk siapa Pemeriksaan Kesihatan ini?", "Kilang, loji dan premis komersial yang mahukan gambaran jelas tentang pematuhan dan prestasi alam sekitar mereka, termasuk pembuatan, kimia, sawit, makanan & minuman, farmaseutikal, utiliti, pembinaan dan pengurusan sisa."],

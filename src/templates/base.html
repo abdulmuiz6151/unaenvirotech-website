@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
+{% block head %}{% endblock %}<link rel="stylesheet" href="{{ root }}assets/css/style.css?v={{ version }}">
 <link rel="stylesheet" href="{{ root }}assets/css/v2.css?v={{ version }}">
 <script type="application/ld+json">{{ org_jsonld|tojson }}</script>
 {% if analytics.gsc_verify %}<meta name="google-site-verification" content="{{ analytics.gsc_verify }}">{% endif %}
