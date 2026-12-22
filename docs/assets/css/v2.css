@@ -351,7 +351,7 @@ html.pj-lock { overflow: hidden; }
   .v2-prod__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .v2-pcard__body small { display: none; }
   .pj-grid, .pj-grid--4 { grid-template-columns: 1fr; }
-  .pj-modal { width: 100%; max-height: 100%; margin: 0; }
+  .pj-modal { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; }
   .pj-modal__box { border-radius: 0; max-height: 100vh; height: 100vh; }
   .pj-modal__head { border-radius: 0; }
   .pj-modal__facts { grid-template-columns: 1fr; }
