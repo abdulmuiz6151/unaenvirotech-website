@@ -51,7 +51,7 @@ PAGES = {
 # Analytics. Leave an ID empty to switch that tool off. Nothing loads until the visitor
 # accepts the cookie banner (PDPA notice & choice), and the banner only shows when an ID is set.
 ANALYTICS = {
-    "ga4": "",            # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
+    "ga4": "G-B886ZVJPKK", # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
     "clarity": "",        # Microsoft Clarity project ID, e.g. "abcd1234ef"
     "gsc_verify": "",     # Google Search Console HTML-tag verification code (content="...")
 }
