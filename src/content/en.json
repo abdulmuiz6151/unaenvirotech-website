@@ -201,7 +201,7 @@
     "tiers_title": "Three Levels, One Clear <span class=\"script\">Price</span>",
     "tiers_text": "The level depends on how many inspection points and systems your site has, not on the number of staff. Water, air and waste points are counted together, and we confirm your level in the quotation.",
     "tiers": [
-      ["A1", "Basic", "RM2,500", "RM1,500 for our first 10 clients", ["Up to 5 inspection points", "One process building, no effluent treatment system or one small system, up to 2 stacks", "About 3.5 to 4 hours on site", "Summary report and action plan"]],
+      ["A1", "Essential", "RM2,500", "RM1,500 for our first 10 clients", ["Up to 5 inspection points", "One process building, no effluent treatment system or one small system, up to 2 stacks", "About 3.5 to 4 hours on site", "Summary report and action plan"]],
       ["A2", "Standard", "From RM4,500", "", ["6 to 10 inspection points", "One site with one effluent treatment system and 3 to 5 stacks", "About 5 to 6 hours on site, team of 2", "Full report and action plan"]],
       ["A3", "Comprehensive", "From RM8,000", "", ["11 to 20 inspection points", "Or more than one treatment system, more than 5 stacks, more than one building, or a high-risk industry", "About 1.5 to 2 days on site, team of 2 to 3", "Full report by area and action plan"]]
     ],
