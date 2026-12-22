@@ -951,6 +951,11 @@
     "prev": "Previous project",
     "next": "Next project",
     "gallery": "Project photos",
+    "cta_title": "Facing a similar challenge?",
+    "cta_text": "Tell us about your site, and our technical team can look at it with you in a free Discovery Session.",
+    "page_link": "Open project page",
+    "back": "All projects",
+    "meta_suffix": "UNA Envirotech Projects",
     "detail_lang": ""
   }
 }

@@ -564,3 +564,20 @@ html.pj-lock { overflow: hidden; }
   .cj-feat b { display: inline; }
   .cj-foot ul { grid-template-columns: 1fr 1fr; padding: 16px 12px; }
 }
+
+/* Project case-study pages and the call to action inside project pop-ups */
+.pj-modal__cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin: 16px 26px 0; padding: 16px 20px; border-radius: 16px; background: #F3F8F5; border: 1px solid #DCE8E0; }
+.pj-modal__cta p { margin: 0; flex: 1 1 320px; font-size: .92rem; color: #2E3A47; }
+.pj-modal__cta p b { color: var(--n1); }
+.pj-modal__cta > div { display: flex; flex-wrap: wrap; gap: 10px; }
+.pj-page { padding: 40px 0 70px; }
+.pj-page .pj-note { max-width: 980px; margin: 0 auto 18px; }
+.pj-page__box { max-width: 980px; margin: 0 auto; background: #fff; border-radius: 22px; box-shadow: var(--sh-2, 0 18px 50px rgba(6,30,69,.12)); overflow: hidden; }
+.pj-page__box .pj-modal__facts { margin: 0; }
+.pj-page__nav { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 20px 26px 24px; }
+.pj-page__nav a:first-child svg { transform: rotate(180deg); }
+@media (max-width: 760px) {
+  .pj-page__box .pj-modal__facts { grid-template-columns: 1fr 1fr; }
+  .pj-page__box .pj-modal__gallery { grid-template-columns: repeat(2, 1fr); }
+  .pj-page__box .pj-modal__grid { grid-template-columns: 1fr; }
+}

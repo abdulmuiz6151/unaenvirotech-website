@@ -84,19 +84,7 @@
 </button>
 {%- endmacro %}
 
-{% macro proj_modals(items) -%}
-{% for p in items %}{% set c = pj.cats[p.cat] %}
-<dialog class="pj-modal" id="pj-{{ p.code }}" aria-labelledby="pj-{{ p.code }}-t">
-  <div class="pj-modal__box">
-    <button type="button" class="pj-modal__close" data-close aria-label="{{ t.v2.close }}">{{ icon('x')|safe }}</button>
-    <header class="pj-modal__head">
-      <div class="pj-modal__hero">{{ proj_img(p.code, p.cover, p.photos[p.cover-1]) }}</div>
-      <div class="pj-modal__headtxt">
-        <span class="pj-modal__cat">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }}</span>
-        <h2 id="pj-{{ p.code }}-t">{{ p.title }}</h2>
-        <p>{{ p.subtitle }}</p>
-      </div>
-    </header>
+{% macro proj_detail(p) -%}
     <div class="pj-modal__facts">
       <div>{{ icon('users')|safe }}<span><small>{{ t.v2.client }}</small>{{ p.client }}</span></div>
       {% if p.period %}<div>{{ icon('calendar')|safe }}<span><small>{{ t.v2.period }}</small>{{ p.period }}</span></div>{% endif %}
@@ -114,6 +102,27 @@
       <section><h3><b>4</b>{{ t.v2.solutions }}</h3><ul>{% for x in p.solutions %}<li>{{ x }}</li>{% endfor %}</ul></section>
     </div>
     <div class="pj-modal__outcome">{{ icon('target')|safe }}<div><h3>{{ t.v2.outcome }}</h3><p>{{ p.outcome }}</p></div></div>
+{%- endmacro %}
+
+{% macro proj_modals(items) -%}
+{% for p in items %}{% set c = pj.cats[p.cat] %}
+<dialog class="pj-modal" id="pj-{{ p.code }}" aria-labelledby="pj-{{ p.code }}-t">
+  <div class="pj-modal__box">
+    <button type="button" class="pj-modal__close" data-close aria-label="{{ t.v2.close }}">{{ icon('x')|safe }}</button>
+    <header class="pj-modal__head">
+      <div class="pj-modal__hero">{{ proj_img(p.code, p.cover, p.photos[p.cover-1]) }}</div>
+      <div class="pj-modal__headtxt">
+        <span class="pj-modal__cat">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }}</span>
+        <h2 id="pj-{{ p.code }}-t">{{ p.title }}</h2>
+        <p>{{ p.subtitle }}</p>
+      </div>
+    </header>
+    {{ proj_detail(p) }}
+    <div class="pj-modal__cta">
+      <p><b>{{ t.v2.cta_title }}</b> {{ t.v2.cta_text }}</p>
+      <div><a class="btn btn--deep btn--sm" href="{{ book_link() }}" target="_blank" rel="noopener" data-track="project_book">{{ icon('calendar')|safe }} {{ t.ui.book_discovery }}</a>
+      <a class="btn btn--ghost btn--sm" href="{{ link('proj_' ~ p.code) }}">{{ t.v2.page_link }} {{ icon('arrow')|safe }}</a></div>
+    </div>
     <footer class="pj-modal__foot">
       <button type="button" class="btn btn--ghost btn--sm" data-step="-1">{{ icon('arrow')|safe }} {{ t.v2.prev }}</button>
       <button type="button" class="btn btn--deep btn--sm" data-close>{{ t.v2.close }}</button>

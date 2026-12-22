@@ -8,6 +8,7 @@ To add a language (e.g. Chinese or Tamil): copy src/content/en.json to zh.json /
 translate the text, and add it to LANGUAGES below.
 """
 import json
+import re
 import shutil
 import datetime
 from pathlib import Path
@@ -48,6 +49,15 @@ PAGES = {
     "terms": ("legal.html", "terms/", "terms"),
     "disclaimer": ("legal.html", "disclaimer/", "disclaimer"),
 }
+
+# One case-study page per project in src/content/projects.json, e.g. projects/p09-food-industry-wastewater-treatment-optimisation/
+def _slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower().replace("&", " and ")).strip("-")
+
+
+PROJECTS = json.loads((ROOT / "src" / "content" / "projects.json").read_text(encoding="utf-8"))["items"]
+for _p in PROJECTS:
+    PAGES["proj_" + _p["code"]] = ("project_detail.html", "projects/%s-%s/" % (_p["code"], _slug(_p["title"])), "projects")
 
 # Lead capture. "endpoint" is the Google Apps Script web app URL (tools/leads-apps-script.gs) that saves
 # form submissions to a Google Sheet. "booking_url" is the Google Calendar booking page for the free
@@ -159,9 +169,16 @@ def build():
                 alternates.append({"hreflang": "x-default", "href": SITE_URL + "/" + path})
                 sitemap.append((canonical, alternates))
 
+            meta = t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]
+            proj = proj_prev = proj_next = None
+            if key.startswith("proj_"):
+                i = next(n for n, x in enumerate(PROJECTS) if "proj_" + x["code"] == key)
+                proj, proj_prev, proj_next = PROJECTS[i], PROJECTS[i - 1], PROJECTS[(i + 1) % len(PROJECTS)]
+                meta = {"title": "%s | %s" % (proj["title"], t["v2"]["meta_suffix"]),
+                        "description": "%s. %s, %s. %s" % (proj["subtitle"], proj["location"], proj["period"], proj["outcome"])}
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
-                t=t, page=key, meta=(t[meta_key] if meta_key in t else t["products"]["cats"][meta_key]), root=root, link=link, lang_link=lang_link,
+                t=t, page=key, meta=meta, proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
                 company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, pj=pj, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),

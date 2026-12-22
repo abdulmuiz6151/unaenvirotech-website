@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave, proj_detail, proj_img with context %}
+{% set p = proj %}{% set c = pj.cats[p.cat] %}
+{% block main %}
+<section class="page-hero has-img">
+  <div class="ph-img" aria-hidden="true"><img src="{{ root }}assets/img/projects/{{ p.code }}-{{ p.cover }}.webp" alt=""></div>
+  <div class="container">
+    <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / <a href="{{ link('projects') }}">{{ t.nav.projects }}</a> / {{ c[1] if lang == 'en' else c[2] }}</div>
+    <h1>{{ p.title }}</h1>
+    <p class="lead">{{ p.subtitle }}</p>
+  </div>
+  {{ wave() }}
+</section>
+
+<section class="pj-page">
+  <div class="container">
+    <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
+    <div class="pj-page__box">
+      {{ proj_detail(p) }}
+      <div class="pj-modal__cta">
+        <p><b>{{ t.v2.cta_title }}</b> {{ t.v2.cta_text }}</p>
+        <div><a class="btn btn--deep btn--sm" href="{{ book_link() }}" target="_blank" rel="noopener" data-track="project_book">{{ icon('calendar')|safe }} {{ t.ui.book_discovery }}</a>
+        <a class="btn btn--ghost btn--sm" href="{{ link('self_check') }}" data-track="project_selfcheck">{{ t.ui.self_check_btn }} {{ icon('arrow')|safe }}</a></div>
+      </div>
+      <nav class="pj-page__nav" aria-label="{{ t.nav.projects }}">
+        <a class="btn btn--ghost btn--sm" href="{{ link('proj_' ~ proj_prev.code) }}">{{ icon('arrow')|safe }} {{ t.v2.prev }}</a>
+        <a class="btn btn--deep btn--sm" href="{{ link('projects') }}">{{ t.v2.back }}</a>
+        <a class="btn btn--ghost btn--sm" href="{{ link('proj_' ~ proj_next.code) }}">{{ t.v2.next }} {{ icon('arrow')|safe }}</a>
+      </nav>
+    </div>
+  </div>
+</section>
+{% endblock %}
