@@ -21,4 +21,4 @@ git add -A && git commit -m "Update content" && git push
 Copy `src/content/en.json` to `zh.json` or `ta.json`, translate, then uncomment the language in `LANGUAGES` in `build.py` and rebuild.
 
 ## Never publish
-Internal pricing (beyond the RM1,500 Package A introductory offer), financials, risk analysis, bank details, IC numbers, personal phone numbers/emails, share capital.
+Prices (Package A levels are quoted on request), client names per project, internal pricing, financials, risk analysis, bank details, IC numbers, personal phone numbers/emails, share capital.

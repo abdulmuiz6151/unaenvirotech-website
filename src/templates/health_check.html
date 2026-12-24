@@ -10,7 +10,6 @@
     <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / {{ t.nav.health_check }}</div>
     <h1>{{ e.h1|safe }}</h1>
     <p class="lead">{{ e.lead }}</p>
-    <a class="offer-badge" href="#pricing-terms" data-open-terms><div><small>{{ e.offer_from }}</small><div class="price">{{ e.offer_price }}</div></div><small>{{ e.offer_note|safe }}</small></a>
     <div class="btn-row">
       <a class="btn btn--green" href="{{ link('contact') }}?interest=0">{{ e.btn_book }} {{ icon('arrow')|safe }}</a>
       <a class="btn btn--wa" href="{{ wa_link_ehc }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ t.ui.whatsapp_us }}</a>
@@ -35,7 +34,7 @@
     <div class="grid g-3 pkgs">
       {% for p in e.packages %}
       <div class="pkg reveal{% if loop.first %} featured{% endif %}">
-        <div class="pkg-head">{% if p[3] %}<span class="ribbon">{{ p[3] }}</span>{% endif %}<div class="tag">{{ p[0] }}</div><h3>{{ p[1]|safe }}</h3><div class="price">{{ p[2] }}</div></div>
+        <div class="pkg-head">{% if p[3] %}<span class="ribbon">{{ p[3] }}</span>{% endif %}<div class="tag">{{ p[0] }}</div><h3>{{ p[1]|safe }}</h3>{% if p[2] %}<div class="price">{{ p[2] }}</div>{% endif %}</div>
         <div class="pkg-body">
           <p>{{ p[4] }}</p>
           <ul>{% for x in p[5] %}<li>{{ icon('tick')|safe }}<span>{{ x }}</span></li>{% endfor %}</ul>
@@ -52,7 +51,7 @@
         {% for x in e.tiers %}
         <div class="tier reveal{% if x[3] %} has-promo{% endif %}">
           <div class="tier-head"><span class="tier-code">{{ x[0] }}</span><span class="tier-name">{{ x[1] }}</span></div>
-          <div class="tier-price">{{ x[2] }}</div>
+          {% if x[2] %}<div class="tier-price">{{ x[2] }}</div>{% endif %}
           {% if x[3] %}<div class="tier-promo">{{ icon('target')|safe }}<span>{{ x[3] }}</span></div>{% endif %}
           <ul>{% for y in x[4] %}<li>{{ icon('tick')|safe }}<span>{{ y }}</span></li>{% endfor %}</ul>
         </div>
@@ -63,15 +62,6 @@
         <summary>{{ icon('info')|safe }}<span>{{ e.terms_title|safe }}</span></summary>
         <ol>{% for x in e.terms %}<li>{{ x }}</li>{% endfor %}</ol>
       </details>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="sec-head"><span class="eyebrow">{{ e.deliv_eyebrow }}</span><h2>{{ e.deliv_title|safe }}</h2>{{ underline() }}</div>
-    <div class="deliv">
-      {% for d in e.deliverables %}<div class="reveal">{{ icon(d[0])|safe }}{{ d[1] }}</div>{% endfor %}
     </div>
   </div>
 </section>
@@ -104,8 +94,6 @@
             <div class="cj-badge" aria-hidden="true"><b>{{ ns.n }}</b><i>{{ icon(s.icon)|safe }}</i><svg class="cj-arrow" viewBox="0 0 60 24" preserveAspectRatio="none"><path d="M0 0H48L60 12 48 24H0Z" fill="currentColor"/><path d="M33 5l7 7-7 7M42 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="2"/></svg></div>
             <h4>{{ s.title }}</h4>
             <p class="cj-tag">{{ s.sub }}</p>
-            <ul>{% for x in s.points %}{% if x is string %}<li>{{ x }}{% if loop.nextitem is defined and loop.nextitem is not string %}<ul>{% for y in loop.nextitem %}<li>{{ y }}</li>{% endfor %}</ul>{% endif %}</li>{% endif %}{% endfor %}</ul>
-            <div class="cj-out">{{ icon(s.out_icon)|safe }}<span>{{ s.out }}</span></div>
           </li>
           {% endfor %}
         </ol>
@@ -119,10 +107,6 @@
       <div class="cj-panel">
         <h4>{{ j.feat_title }}</h4>
         <ul class="cj-feat">{% for f in j.features %}<li>{{ icon(f[0])|safe }}<span><b>{{ f[1] }}</b> {{ f[2] }}</span></li>{% endfor %}</ul>
-      </div>
-      <div class="cj-panel cj-panel--green">
-        <h4>{{ j.del_title }}</h4>
-        <ul class="cj-del">{% for d in j.deliverables %}<li>{{ icon('tick')|safe }}<span>{{ d }}</span></li>{% endfor %}</ul>
       </div>
       <div class="cj-more" style="background-image:url('{{ root }}assets/img/journey-seedling.webp')">
         <div><p class="cj-more-t">{{ j.more_title|safe }}</p><p>{{ j.more_text }}</p></div>

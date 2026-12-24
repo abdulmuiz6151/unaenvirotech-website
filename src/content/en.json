@@ -38,9 +38,12 @@
     "quick_links": "Quick Links",
     "our_solutions": "Our Solutions",
     "contact": "Contact",
-    "pillars": ["Protecting Nature", "Empowering Industry", "Improving Tomorrow"],
+    "pillars": [
+      "Protecting Nature",
+      "Empowering Industry",
+      "Improving Tomorrow"
+    ],
     "footer_about": "An environmental technology and engineering company helping industries improve compliance, reduce operational costs and achieve their sustainability goals.",
-    "areas_served": "Serving Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya), and clients across Malaysia.",
     "reg": "Company No.",
     "cta_title_1": "Let's Build a Greener",
     "cta_title_2": "Future",
@@ -50,7 +53,8 @@
   "nav": {
     "home": "Home",
     "about": "About Us",
-    "solutions": "Solutions", "products": "Products",
+    "solutions": "Solutions",
+    "products": "Products",
     "health_check": "Health Check",
     "projects": "Projects",
     "contact": "Contact"
@@ -65,58 +69,162 @@
     "hero_btn1": "Our Solutions",
     "hero_btn2": "Contact Us",
     "strip": [
-      ["shield-leaf", "Sustainable Solutions"],
-      ["gear", "Engineering Excellence"],
-      ["flask", "Innovation & Technology"],
-      ["drop", "Resource Efficiency"],
-      ["shield-check", "Regulatory Compliance"],
-      ["users", "Community & Environment"]
+      [
+        "shield-leaf",
+        "Sustainable Solutions"
+      ],
+      [
+        "gear",
+        "Engineering Excellence"
+      ],
+      [
+        "flask",
+        "Innovation & Technology"
+      ],
+      [
+        "drop",
+        "Resource Efficiency"
+      ],
+      [
+        "shield-check",
+        "Regulatory Compliance"
+      ],
+      [
+        "users",
+        "Community & Environment"
+      ]
     ],
     "who_eyebrow": "Who We Are",
     "who_title": "Environmental Technology & Engineering <span class=\"script\">Solutions</span> Provider",
     "who_text": "UNA Envirotech delivers innovative and practical environmental solutions that help industries achieve environmental excellence, operational efficiency and sustainable growth. We are not just a consultant, and not just a supplier: we are your Environmental Technology Partner.",
-    "who_checks": ["Cleaner Processes", "Sustainable Operations", "Environmental Compliance", "Long-term Value Creation", "Cost & Resource Efficiency", "Better Future for All"],
+    "who_checks": [
+      "Cleaner Processes",
+      "Sustainable Operations",
+      "Environmental Compliance",
+      "Long-term Value Creation",
+      "Cost & Resource Efficiency",
+      "Better Future for All"
+    ],
     "who_btn": "Learn More About Us",
     "who_img_alt": "UNA Envirotech environmental laboratory and wastewater treatment work",
     "sol_eyebrow": "Our Core Solutions",
     "sol_title": "Turning Challenges into <span class=\"script\">Sustainable Solutions</span>",
     "solutions": [
-      ["drop", "", "Water & Wastewater Solutions", "Treatment, troubleshooting, optimisation and resource recovery solutions."],
-      ["wind", "green", "Air Pollution Control", "Emission control systems, energy audits and process optimisation."],
-      ["monitor", "navy", "Environmental Monitoring", "Sampling, laboratory analysis coordination and environmental monitoring."],
-      ["recycle", "green", "Sustainability & ESG Solutions", "ESG support, waste management and circular economy solutions."],
-      ["gear", "navy", "Engineering Consultancy", "Compliance advisory, technical studies and project management."],
-      ["bulb", "amber", "Research & Technology", "Innovative environmental technologies and materials development."]
+      [
+        "drop",
+        "",
+        "Water & Wastewater Solutions",
+        "Treatment, troubleshooting, optimisation and resource recovery solutions."
+      ],
+      [
+        "wind",
+        "green",
+        "Air Pollution Control",
+        "Emission control systems, energy audits and process optimisation."
+      ],
+      [
+        "monitor",
+        "navy",
+        "Environmental Monitoring",
+        "Sampling, laboratory analysis coordination and environmental monitoring."
+      ],
+      [
+        "recycle",
+        "green",
+        "Sustainability & ESG Solutions",
+        "ESG support, waste management and circular economy solutions."
+      ],
+      [
+        "gear",
+        "navy",
+        "Engineering Consultancy",
+        "Compliance advisory, technical studies and project management."
+      ],
+      [
+        "bulb",
+        "amber",
+        "Research & Technology",
+        "Innovative environmental technologies and materials development."
+      ]
     ],
     "values_title": "Our Foundation &ndash; <span>U.N.A</span> Values",
     "ehc_eyebrow": "Start Here",
     "ehc_title": "Is Your Facility <span class=\"hl-green\">Environmentally Ready?</span>",
     "ehc_text": "Know your environmental risks before they become bigger problems. The UNA Environmental Health Check&trade; is a preliminary compliance and operational screening of your premises across 6 key areas, with a clear report and a prioritised action plan.",
-    "ehc_points": ["Site assessment by our technical team", "Report with findings & prioritised action plan", "Findings presentation to your team"],
+    "ehc_points": [
+      "Site assessment by our technical team",
+      "Report with findings & prioritised action plan",
+      "Findings presentation to your team"
+    ],
     "ehc_btn": "View Health Check Packages",
     "ind_title": "Industries We Serve",
     "ind_text": "Partnering with a wide range of industries to build cleaner, safer and more sustainable operations.",
     "ind_btn": "View Our Solutions",
     "industries": [
-      ["factory", "Manufacturing"],
-      ["flask", "Chemical & Petrochemical"],
-      ["palm", "Palm Oil & Agro"],
-      ["food", "Food & Beverage"],
-      ["pill", "Pharmaceutical"],
-      ["building", "Municipal & Utilities"],
-      ["dots", "More Industries"]
+      [
+        "factory",
+        "Manufacturing"
+      ],
+      [
+        "flask",
+        "Chemical & Petrochemical"
+      ],
+      [
+        "palm",
+        "Palm Oil & Agro"
+      ],
+      [
+        "food",
+        "Food & Beverage"
+      ],
+      [
+        "pill",
+        "Pharmaceutical"
+      ],
+      [
+        "building",
+        "Municipal & Utilities"
+      ],
+      [
+        "dots",
+        "More Industries"
+      ]
     ],
     "why": [
-      ["users", "Expert Team"],
-      ["handshake", "Integrated Solutions"],
-      ["flask", "Innovative Technologies"],
-      ["leaf", "Sustainable Impact"]
+      [
+        "users",
+        "Expert Team"
+      ],
+      [
+        "handshake",
+        "Integrated Solutions"
+      ],
+      [
+        "flask",
+        "Innovative Technologies"
+      ],
+      [
+        "leaf",
+        "Sustainable Impact"
+      ]
     ]
   },
   "values": [
-    ["U", "Uncompromised Quality", "Delivering reliable solutions with professionalism and technical excellence."],
-    ["N", "Nature Driven Innovation", "Developing technologies inspired by sustainability and environmental responsibility."],
-    ["A", "Advancing Sustainability", "Creating long-term value for industries and communities."]
+    [
+      "U",
+      "Uncompromised Quality",
+      "Delivering reliable solutions with professionalism and technical excellence."
+    ],
+    [
+      "N",
+      "Nature Driven Innovation",
+      "Developing technologies inspired by sustainability and environmental responsibility."
+    ],
+    [
+      "A",
+      "Advancing Sustainability",
+      "Creating long-term value for industries and communities."
+    ]
   ],
   "about": {
     "title": "About Us | UNA Envirotech Sdn Bhd",
@@ -131,9 +239,18 @@
       "We are not just a consultant and not just a supplier. We work alongside our clients from the first conversation to long-term partnership."
     ],
     "facts": [
-      ["calendar", "Incorporated 2026"],
-      ["pin", "Kepala Batas, Penang"],
-      ["award", "Co. No. 202601036775 (1698870-W)"]
+      [
+        "calendar",
+        "Incorporated 2026"
+      ],
+      [
+        "pin",
+        "Kepala Batas, Penang"
+      ],
+      [
+        "award",
+        "Co. No. 202601036775 (1698870-W)"
+      ]
     ],
     "vm_vision_t": "Our Vision",
     "vm_vision": "To become a trusted regional environmental technology company that turns environmental challenges into sustainable value for industry and communities.",
@@ -143,27 +260,114 @@
     "journey_eyebrow": "How We Work",
     "journey_title": "From First Conversation to <span class=\"script\">Partnership</span>",
     "journey": [
-      ["Awareness", "Environmental Discovery Session", "A free 30 to 60 minute session to understand your site, your challenges and your goals."],
-      ["Diagnostic", "Environmental Health Check&trade;", "A structured assessment of your premises with a clear report and prioritised action plan."],
-      ["Solution", "Engineering & Improvement", "Practical, cost-effective solutions designed and implemented with your team."],
-      ["Partnership", "Continued Support", "Monitoring, training and continuous improvement as your operations grow."]
-    ],
-    "roadmap_eyebrow": "Where We Are Going",
-    "roadmap_title": "Our Growth <span class=\"script\">Journey</span>",
-    "roadmap": [
-      ["2026", "Start-up", "Company launched in Penang"],
-      ["2028", "Trusted Consultant", "Recognised partner for industrial clients"],
-      ["2030", "Integrated Provider", "End-to-end environmental solutions"],
-      ["2033", "Technology Owner", "Own environmental technologies & products"],
-      ["2035", "Regional Player", "Regional sustainable technology company"]
+      [
+        "Awareness",
+        "Environmental Discovery Session",
+        "A free 30 to 60 minute session to understand your site, your challenges and your goals."
+      ],
+      [
+        "Diagnostic",
+        "Environmental Health Check&trade;",
+        "A structured assessment of your premises with a clear report and prioritised action plan."
+      ],
+      [
+        "Solution",
+        "Engineering & Improvement",
+        "Practical, cost-effective solutions designed and implemented with your team."
+      ],
+      [
+        "Partnership",
+        "Continued Support",
+        "Monitoring, training and continuous improvement as your operations grow."
+      ]
     ],
     "lead_eyebrow": "Leadership",
     "lead_title": "Meet Our <span class=\"script\">Directors</span>",
-    "leader_photos": ["leader-muiz-full.webp", "leader-norhusna-full.webp"],
-    "bio": {"open": "Read profile", "close": "Close", "bios": [{"chips": ["MBA (USM)", "PhD candidate (USM)", "CIMA candidate"], "stats": [["~RM200m", "grant portfolios managed"], ["RM1.5b+", "investments realised"], ["4,000+", "jobs created"]], "paras": ["Mu'iz leads UNA Envirotech's strategy, business development, finance and partnerships. He brings more than 15 years of experience in managing public funding programmes, with portfolios of nearly RM200 million across two national initiatives.", "At the Northern Corridor Implementation Authority (NCIA), he led the RM95 million Dana Usahawan NCER programme from 2019 to 2025. The programme helped realise more than RM1.5 billion in investments and over 4,000 jobs across the northern region. Earlier, at CREST, he managed a RM100 million research and development (R&amp;D) grant portfolio that supported 165 electrical and electronics projects, linking universities, industry and government.", "His work has always sat where government, industry, financial institutions and academia meet. That network now helps UNA's clients move from findings to funded, practical action.", "Mu'iz holds an MBA from Universiti Sains Malaysia (USM), completed with distinction, and a Bachelor of Finance from Universiti Tenaga Nasional (UNITEN). He is a PhD candidate in Accounting at USM and a candidate of the Chartered Institute of Management Accountants (CIMA)."]}, {"chips": ["PhD, Chemical Engineering (USM)", "BEM Graduate Engineer", "Head, Centre of Graduate Studies, UiTM"], "stats": [["37", "publications"], ["17", "research grants"], ["4", "international gold medals"]], "paras": ["Dr. Norhusna leads UNA Envirotech's engineering, technical delivery and innovation. A chemical engineer with a PhD from Universiti Sains Malaysia (USM) specialising in air pollution control and monitoring, she has spent more than 15 years turning research into working solutions for industry, from hydrogen sulphide (H&#8322;S) removal at palm oil mill biogas plants and refineries to wastewater treatment and carbon dioxide (CO&#8322;) capture.", "She is a Senior Lecturer in Chemical Engineering at Universiti Teknologi MARA (UiTM) Pulau Pinang, where she heads the Centre of Graduate Studies, and a Graduate Engineer with the Board of Engineers Malaysia (BEM). She has worked on 17 funded research projects worth more than RM1.3 million, six of them as principal investigator. She has also advised public agencies, including a review of Majlis Bandaraya Shah Alam's Low Carbon City Action Plan 2030.", "Her work has produced 37 publications with more than 1,000 citations, four international gold medals for innovation and UiTM's Best Research Award (Platinum). She has supervised 13 PhD and Master's researchers. She also holds an MSc and a BEng (Hons) in Chemical Engineering from Universiti Teknologi PETRONAS (UTP)."]}]},
+    "leader_photos": [
+      "leader-muiz-full.webp",
+      "leader-norhusna-full.webp"
+    ],
+    "bio": {
+      "open": "Read profile",
+      "close": "Close",
+      "bios": [
+        {
+          "chips": [
+            "MBA (USM)",
+            "PhD candidate (USM)",
+            "CIMA candidate"
+          ],
+          "stats": [
+            [
+              "~RM200m",
+              "grant portfolios managed"
+            ],
+            [
+              "RM1.5b+",
+              "investments realised"
+            ],
+            [
+              "4,000+",
+              "jobs created"
+            ]
+          ],
+          "paras": [
+            "Mu'iz leads UNA Envirotech's strategy, business development, finance and partnerships. He brings more than 15 years of experience in managing public funding programmes, with portfolios of nearly RM200 million across two national initiatives.",
+            "At the Northern Corridor Implementation Authority (NCIA), he led the RM95 million Dana Usahawan NCER programme from 2019 to 2025. The programme helped realise more than RM1.5 billion in investments and over 4,000 jobs across the northern region. Earlier, at CREST, he managed a RM100 million research and development (R&amp;D) grant portfolio that supported 165 electrical and electronics projects, linking universities, industry and government.",
+            "His work has always sat where government, industry, financial institutions and academia meet. That network now helps UNA's clients move from findings to funded, practical action.",
+            "Mu'iz holds an MBA from Universiti Sains Malaysia (USM), completed with distinction, and a Bachelor of Finance from Universiti Tenaga Nasional (UNITEN). He is a PhD candidate in Accounting at USM and a candidate of the Chartered Institute of Management Accountants (CIMA)."
+          ]
+        },
+        {
+          "chips": [
+            "PhD, Chemical Engineering (USM)",
+            "BEM Graduate Engineer"
+          ],
+          "stats": [
+            [
+              "37",
+              "publications"
+            ],
+            [
+              "17",
+              "research grants"
+            ],
+            [
+              "4",
+              "international gold medals"
+            ]
+          ],
+          "paras": [
+            "Dr. Norhusna leads UNA Envirotech's engineering, technical delivery and innovation. A chemical engineer with a PhD from Universiti Sains Malaysia (USM) specialising in air pollution control and monitoring, she has spent more than 15 years turning research into working solutions for industry, from hydrogen sulphide (H&#8322;S) removal at palm oil mill biogas plants and refineries to wastewater treatment and carbon dioxide (CO&#8322;) capture.",
+            "She is a Senior Lecturer in Chemical Engineering at Universiti Teknologi MARA (UiTM) Pulau Pinang, where she heads the Centre of Graduate Studies, and a Graduate Engineer with the Board of Engineers Malaysia (BEM). She has worked on 17 funded research projects worth more than RM1.3 million, six of them as principal investigator. She has also advised public agencies, including a review of Majlis Bandaraya Shah Alam's Low Carbon City Action Plan 2030.",
+            "Her work has produced 37 publications with more than 1,000 citations, four international gold medals for innovation and UiTM's Best Research Award (Platinum). She has supervised 13 PhD and Master's researchers. She also holds an MSc and a BEng (Hons) in Chemical Engineering from Universiti Teknologi PETRONAS (UTP)."
+          ]
+        }
+      ]
+    },
     "leaders": [
-      ["AM", "Abdul Mu'iz Abu Bakar, MBA (USM)", "Managing Director", "Leads strategy, business development, finance and partnerships.", ["MBA (USM), Bachelor of Finance (UNITEN); PhD candidate (USM)", "15+ years managing government grant programmes and portfolios", "Leads marketing, sales and client relationships"]],
-      ["NM", "Dr. Norhusna Mohamad Nor, PhD", "Technical Director", "Leads engineering, technical delivery and innovation.", ["PhD in Chemical Engineering (USM), MSc & BEng Chemical Engineering (UTP)", "Senior Lecturer, UiTM Pulau Pinang; BEM Graduate Engineer", "Research in air pollution control, H&#8322;S removal, biogas and activated carbon"]]
+      [
+        "AM",
+        "Abdul Mu'iz Abu Bakar, MBA (USM)",
+        "Managing Director",
+        "Leads strategy, business development, finance and partnerships.",
+        [
+          "MBA (USM), Bachelor of Finance (UNITEN); PhD candidate (USM)",
+          "15+ years managing government grant programmes and portfolios",
+          "Leads marketing, sales and client relationships"
+        ]
+      ],
+      [
+        "NM",
+        "Dr. Norhusna Mohamad Nor, PhD",
+        "Technical Director",
+        "Leads engineering, technical delivery and innovation.",
+        [
+          "PhD in Chemical Engineering (USM), MSc & BEng Chemical Engineering (UTP)",
+          "Senior Lecturer, UiTM Pulau Pinang; BEM Graduate Engineer",
+          "Research in air pollution control, H&#8322;S removal, biogas and activated carbon"
+        ]
+      ]
     ]
   },
   "solutions": {
@@ -172,73 +376,242 @@
     "h1": "Our <span>Solutions</span>",
     "lead": "Integrated environmental services for industry, from compliance and diagnostics to engineering, sustainability and technology development.",
     "services": [
-      ["shield-check", "", "Environmental Advisory & Compliance", "Understand where you stand and what to do next.", ["<b>Environmental Health Check&trade;</b>: preliminary compliance & operational screening", "<b>Environmental Improvement Roadmap</b>: a prioritised plan for your site", "Compliance documentation review and advisory"]],
-      ["drop", "navy", "Water & Wastewater Engineering", "Keep your treatment systems compliant and efficient.", ["Wastewater treatment plant (WWTP / IETS) troubleshooting", "WWTP optimisation programme", "Treatability studies and engineering solution projects"]],
-      ["wind", "", "Air Pollution Control & Energy", "Reduce emissions and wasted energy.", ["Air pollution control system (APCS) assessment", "Boiler, kiln and scrubber performance studies", "Energy audits and efficiency improvement"]],
-      ["recycle", "navy", "Sustainability & ESG", "Turn sustainability into a business advantage.", ["ESG Starter Package for SMEs", "Industrial sustainability transformation", "Waste management and circular economy solutions"]],
-      ["bulb", "", "Research, Innovation & Technology", "Bridging research and industry.", ["Industrial R&D partnerships", "Technology development: adsorbents, carbon materials, waste conversion", "Pilot studies and technology commercialisation"]],
-      ["school", "navy", "Training & Capacity Building", "Build environmental capability in your team.", ["Environmental compliance awareness", "Wastewater treatment fundamentals", "Introduction to ESG; corporate in-house programmes"]]
+      [
+        "shield-check",
+        "",
+        "Environmental Advisory & Compliance",
+        "Understand where you stand and what to do next.",
+        [
+          "<b>Environmental Health Check&trade;</b>: preliminary compliance & operational screening",
+          "<b>Environmental Improvement Roadmap</b>: a prioritised plan for your site",
+          "Compliance documentation review and advisory"
+        ]
+      ],
+      [
+        "drop",
+        "navy",
+        "Water & Wastewater Engineering",
+        "Keep your treatment systems compliant and efficient.",
+        [
+          "Wastewater treatment plant (WWTP / IETS) troubleshooting",
+          "WWTP optimisation programme",
+          "Treatability studies and engineering solution projects"
+        ]
+      ],
+      [
+        "wind",
+        "",
+        "Air Pollution Control & Energy",
+        "Reduce emissions and wasted energy.",
+        [
+          "Air pollution control system (APCS) assessment",
+          "Boiler, kiln and scrubber performance studies",
+          "Energy audits and efficiency improvement"
+        ]
+      ],
+      [
+        "recycle",
+        "navy",
+        "Sustainability & ESG",
+        "Turn sustainability into a business advantage.",
+        [
+          "ESG Starter Package for SMEs",
+          "Industrial sustainability transformation",
+          "Waste management and circular economy solutions"
+        ]
+      ],
+      [
+        "bulb",
+        "",
+        "Research, Innovation & Technology",
+        "Bridging research and industry.",
+        [
+          "Industrial R&D partnerships",
+          "Technology development: adsorbents, carbon materials, waste conversion",
+          "Pilot studies and technology commercialisation"
+        ]
+      ],
+      [
+        "school",
+        "navy",
+        "Training & Capacity Building",
+        "Build environmental capability in your team.",
+        [
+          "Environmental compliance awareness",
+          "Wastewater treatment fundamentals",
+          "Introduction to ESG; corporate in-house programmes"
+        ]
+      ]
     ],
     "products_eyebrow": "Products & Technology",
     "products_title": "Environmental <span class=\"script\">Products</span>",
     "products_text": "Alongside our services, we supply practical environmental products for industrial sites, and develop our own technologies from research.",
     "products_btn": "View All Products",
     "products": [
-      ["box", "Industrial Absorbents", "Oil and chemical absorbents for everyday housekeeping and spill response."],
-      ["shield-check", "Spill Kits", "Ready-to-use spill response kits for workshops, plants and warehouses."],
-      ["flask", "Advanced Materials", "Adsorbent and carbon materials developed from our research, for treatment applications."]
+      [
+        "box",
+        "Industrial Absorbents",
+        "Oil and chemical absorbents for everyday housekeeping and spill response."
+      ],
+      [
+        "shield-check",
+        "Spill Kits",
+        "Ready-to-use spill response kits for workshops, plants and warehouses."
+      ],
+      [
+        "flask",
+        "Advanced Materials",
+        "Adsorbent and carbon materials developed from our research, for treatment applications."
+      ]
     ],
     "sectors_eyebrow": "Target Sectors",
     "sectors_title": "Who We <span class=\"script\">Work With</span>",
-    "sectors": ["Semiconductor & E&E", "Chemical & Petrochemical", "Food & Beverage", "Palm Oil, Biomass & Agro", "Pharmaceutical & Healthcare", "Municipal & Utilities", "Construction & Infrastructure", "Waste Management", "SMEs", "Government Agencies", "Universities & Research"]
+    "sectors": [
+      "Semiconductor & E&E",
+      "Chemical & Petrochemical",
+      "Food & Beverage",
+      "Palm Oil, Biomass & Agro",
+      "Pharmaceutical & Healthcare",
+      "Municipal & Utilities",
+      "Construction & Infrastructure",
+      "Waste Management",
+      "SMEs",
+      "Government Agencies",
+      "Universities & Research"
+    ]
   },
   "ehc": {
-    "title": "UNA Environmental Health Check | Compliance Screening from RM2,500 | UNA Envirotech",
-    "description": "Know your environmental risks before they become bigger problems. UNA Environmental Health Check: site assessment of 6 key areas, report in 5 working days and an action plan. Package A from RM2,500, with an introductory price of RM1,500 for our first 10 clients.",
+    "title": "UNA Environmental Health Check | Environmental Compliance Screening | UNA Envirotech",
+    "description": "Know your environmental risks before they become bigger problems. UNA Environmental Health Check: site assessment of 6 key areas, report in 5 working days and a prioritised action plan. Package A comes in three levels, confirmed in a written quotation for your site.",
     "h1": "UNA Environmental <span>Health Check&trade;</span>",
     "lead": "Know your environmental risks before they become bigger problems. A structured, practical assessment of your premises, with a clear report and a prioritised action plan.",
-    "offer_from": "from",
-    "offer_price": "RM1,500",
-    "offer_note": "Introductory price, Package A1<br>first 10 clients only &middot; <u>see terms</u>",
     "btn_book": "Book a Health Check",
     "areas_eyebrow": "What We Assess",
     "areas_title": "6 Key <span class=\"script\">Areas</span>",
     "areas": [
-      ["Environmental Management", "Documentation, records, permits and responsibilities."],
-      ["Water & Wastewater", "Effluent, treatment systems and water use."],
-      ["Air Pollution Control", "Emission sources and control systems."],
-      ["Waste Management", "Scheduled and general waste handling and storage."],
-      ["Sustainability & ESG", "Resource use, energy and ESG readiness."],
-      ["Site Conditions", "Housekeeping, drainage, storage and spill risks."]
+      [
+        "Environmental Management",
+        "Documentation, records, permits and responsibilities."
+      ],
+      [
+        "Water & Wastewater",
+        "Effluent, treatment systems and water use."
+      ],
+      [
+        "Air Pollution Control",
+        "Emission sources and control systems."
+      ],
+      [
+        "Waste Management",
+        "Scheduled and general waste handling and storage."
+      ],
+      [
+        "Sustainability & ESG",
+        "Resource use, energy and ESG readiness."
+      ],
+      [
+        "Site Conditions",
+        "Housekeeping, drainage, storage and spill risks."
+      ]
     ],
     "pk_eyebrow": "Packages",
     "pk_title": "Choose the Right <span class=\"script\">Package</span>",
     "pk_text": "Each package can be taken on its own. Most clients start with Package A, then continue with B or C based on the findings.",
     "packages": [
-      ["Package A", "Environmental Health Check &ndash; General", "From RM2,500", "Most popular", "Preliminary compliance and operational screening of all 6 key areas, in three levels (A1 to A3) based on your site.", ["Site assessment by our technical team", "Full report with findings summary & site photos", "Prioritised action plan", "Findings presentation"]],
-      ["Package B", "Technical Health Check", "Quotation based on scope", "", "In-depth technical assessment of selected systems.", ["IETS & wastewater treatment", "Air pollution control systems (APCS)", "Scheduled waste management", "ESG & resource efficiency baseline", "Compliance documentation review"]],
-      ["Package C", "Corrective Action & Improvement", "Quotation on request", "", "We help you close the gaps and improve performance.", ["Action planning & process improvement", "Training & capacity building", "Environmental monitoring", "Technical studies", "Environmental documentation"]]
+      [
+        "Package A",
+        "Environmental Health Check &ndash; General",
+        "Quotation by level",
+        "Most popular",
+        "Preliminary compliance and operational screening of all 6 key areas, in three levels (A1 to A3) based on your site.",
+        [
+          "Site assessment by our technical team",
+          "Full report with findings summary & site photos",
+          "Prioritised action plan",
+          "Findings presentation"
+        ]
+      ],
+      [
+        "Package B",
+        "Technical Health Check",
+        "Quotation based on scope",
+        "",
+        "In-depth technical assessment of selected systems.",
+        [
+          "IETS & wastewater treatment",
+          "Air pollution control systems (APCS)",
+          "Scheduled waste management",
+          "ESG & resource efficiency baseline",
+          "Compliance documentation review"
+        ]
+      ],
+      [
+        "Package C",
+        "Corrective Action & Improvement",
+        "Quotation on request",
+        "",
+        "We help you close the gaps and improve performance.",
+        [
+          "Action planning & process improvement",
+          "Training & capacity building",
+          "Environmental monitoring",
+          "Technical studies",
+          "Environmental documentation"
+        ]
+      ]
     ],
-    "pk_note": "Package A prices depend on the level (A1 to A3). Additional travel charges apply for sites outside Penang. Packages are independent of each other.",
-    "tiers_eyebrow": "Package A pricing",
-    "tiers_title": "Three Levels, One Clear <span class=\"script\">Price</span>",
+    "pk_note": "Your Package A level (A1 to A3) is confirmed in a written quotation. Additional travel charges apply for sites outside Penang. Packages are independent of each other.",
+    "tiers_eyebrow": "Package A levels",
+    "tiers_title": "Three Levels to Fit Your <span class=\"script\">Site</span>",
     "tiers_text": "The level depends on how many inspection points and systems your site has, not on the number of staff. Water, air and waste points are counted together, and we confirm your level in the quotation.",
     "tiers": [
-      ["A1", "Essential", "RM2,500", "RM1,500 for our first 10 clients", ["Up to 5 inspection points", "One process building, no effluent treatment system or one small system, up to 2 stacks", "About 3.5 to 4 hours on site", "Summary report and action plan"]],
-      ["A2", "Standard", "From RM4,500", "", ["6 to 10 inspection points", "One site with one effluent treatment system and 3 to 5 stacks", "About 5 to 6 hours on site, team of 2", "Full report and action plan"]],
-      ["A3", "Comprehensive", "By quotation", "", ["11 to 20 inspection points", "Or more than one treatment system, more than 5 stacks, more than one building, or a high-risk industry", "About 1.5 to 2 days on site, team of 2 to 3", "Full report by area and action plan"]]
+      [
+        "A1",
+        "Essential",
+        "",
+        "",
+        [
+          "Up to 5 inspection points",
+          "One process building, no effluent treatment system or one small system, up to 2 stacks",
+          "About 3.5 to 4 hours on site",
+          "Summary report and action plan"
+        ]
+      ],
+      [
+        "A2",
+        "Standard",
+        "",
+        "",
+        [
+          "6 to 10 inspection points",
+          "One site with one effluent treatment system and 3 to 5 stacks",
+          "About 5 to 6 hours on site, team of 2",
+          "Full report and action plan"
+        ]
+      ],
+      [
+        "A3",
+        "Comprehensive",
+        "",
+        "",
+        [
+          "11 to 20 inspection points",
+          "Or more than one treatment system, more than 5 stacks, more than one building, or a high-risk industry",
+          "About 1.5 to 2 days on site, team of 2 to 3",
+          "Full report by area and action plan"
+        ]
+      ]
     ],
     "tier_example": "Example: a food factory with an Industrial Effluent Treatment System (IETS), one boiler, a waste store, a chemical store and drains has 7 points, so it is A2.",
-    "terms_title": "Price terms &amp; conditions",
-    "terms": ["The introductory price of RM1,500 applies to Package A1 only, for UNA's first 10 Health Check clients, one premise each. After that, A1 is RM2,500.", "High-risk industries such as metal plating, chemicals, pharmaceuticals and palm oil mills are assessed as A3. A3 is priced by written quotation, based on the scope of your site.", "You give the number of inspection points in our pre-assessment form, and your level and price are confirmed in a written quotation before any work starts.", "If we find more inspection points on site than your level covers, we record it as a variation and ask for your approval before any extra charge.", "Your report is delivered within 5 working days after the site visit.", "Work is confirmed with a signed service order and a deposit.", "Additional travel charges apply for sites outside Penang.", "Packages B and C are quoted separately, based on scope."],
-    "deliv_eyebrow": "What You Receive",
-    "deliv_title": "Clear Outputs You Can <span class=\"script\">Act On</span>",
-    "deliverables": [
-      ["file", "Health Check Report (PDF)"],
-      ["list", "Executive Findings Summary"],
-      ["camera", "Site Photos"],
-      ["target", "Prioritised Action Plan"],
-      ["present", "Findings Presentation"]
+    "terms_title": "Terms &amp; conditions",
+    "terms": [
+      "Your level (A1 to A3) and price are confirmed in a written quotation before any work starts, based on the number of inspection points you give in our pre-assessment form.",
+      "High-risk industries such as metal plating, chemicals, pharmaceuticals and palm oil mills are assessed as A3.",
+      "If we find more inspection points on site than your level covers, we record it as a variation and ask for your approval before any extra charge.",
+      "Your report is delivered within 5 working days after the site visit.",
+      "Work is confirmed with a signed service order and a deposit.",
+      "Additional travel charges apply for sites outside Penang.",
+      "Packages B and C are quoted separately, based on scope."
     ],
     "j_eyebrow": "Customer Journey",
     "j_title": "How It Works: <span class=\"script\">8 Simple Steps</span>",
@@ -257,38 +630,17 @@
             {
               "icon": "chat",
               "title": "Initial Engagement",
-              "sub": "Let's Connect",
-              "points": [
-                "You reach out to us (WhatsApp, call, email or meeting)",
-                "We understand your needs and explain Package A scope, process and fees",
-                "Discuss tentative date and next steps"
-              ],
-              "out_icon": "users",
-              "out": "Clear understanding of your needs"
+              "sub": "Let's Connect"
             },
             {
               "icon": "file-pen",
               "title": "Proposal & Agreement",
-              "sub": "Clear Terms",
-              "points": [
-                "We issue Quotation (Q01) with Job Service Order, confirming your level (A1 to A3)",
-                "You review and confirm scope, date and terms",
-                "You sign and return the agreement",
-                "You make mobilisation deposit payment (Invoice INV01A)"
-              ],
-              "out_icon": "file",
-              "out": "Signed agreement and mobilisation payment received"
+              "sub": "Clear Terms"
             },
             {
               "icon": "clipboard",
               "title": "Pre-Assessment",
-              "sub": "Be Prepared",
-              "points": [
-                "We send a short pre-assessment form (F01) for you to provide basic information",
-                "We confirm the site visit plan, key personnel and documentation to be prepared"
-              ],
-              "out_icon": "file",
-              "out": "Completed F01 and site visit arrangements"
+              "sub": "Be Prepared"
             }
           ]
         },
@@ -300,15 +652,7 @@
             {
               "icon": "helmet",
               "title": "Site Visit & Inspection",
-              "sub": "On-Site Assessment",
-              "points": [
-                "Our team conducts a structured site visit (half a day to 2 days, by level)",
-                "Visual inspection, field screening and interviews",
-                "Assessment based on 6 key areas (F03 – F08), with inspection points by level",
-                "We record findings, photographs and evidence"
-              ],
-              "out_icon": "factory",
-              "out": "On-site assessment completed"
+              "sub": "On-Site Assessment"
             }
           ]
         },
@@ -320,42 +664,17 @@
             {
               "icon": "file-chart",
               "title": "Report Generation",
-              "sub": "Turning Findings into Insights",
-              "points": [
-                "We analyse the findings and prepare:",
-                [
-                  "Report (R01): summary for A1, full for A2 and A3",
-                  "Executive Snapshot (R02)"
-                ],
-                "Recommendations are prioritised and presented clearly",
-                "Technical review and approval before we issue the reports"
-              ],
-              "out_icon": "file",
-              "out": "R01 & R02 reviewed and approved"
+              "sub": "Turning Findings into Insights"
             },
             {
               "icon": "users",
               "title": "Findings Presentation",
-              "sub": "Discuss & Plan Ahead",
-              "points": [
-                "We present the key findings to your team (on-site or online)",
-                "Discuss implications, answer your questions and agree on way forward",
-                "Identify opportunities for improvement and next steps (e.g. Package B or C, if needed)"
-              ],
-              "out_icon": "present",
-              "out": "Final presentation (P01)"
+              "sub": "Discuss & Plan Ahead"
             },
             {
               "icon": "file-check",
               "title": "Sign-Off & Finalisation",
-              "sub": "Completion",
-              "points": [
-                "You receive the final reports (R01 & R02)",
-                "You sign the Service Completion Form (SCF01) to confirm completion and receipt",
-                "You make final payment (Invoice INV01B)"
-              ],
-              "out_icon": "check",
-              "out": "Signed SCF01 and final payment received"
+              "sub": "Completion"
             }
           ]
         },
@@ -367,14 +686,7 @@
             {
               "icon": "leaf",
               "title": "Continued Support",
-              "sub": "Beyond the Report",
-              "points": [
-                "We remain available to support your improvement journey",
-                "Further assessment (Package B / C) if required",
-                "Advisory, monitoring and consultancy services"
-              ],
-              "out_icon": "leaf",
-              "out": "A safer, more compliant and more sustainable operation"
+              "sub": "Beyond the Report"
             }
           ]
         }
@@ -414,19 +726,6 @@
           "all industries"
         ]
       ],
-      "del_title": "Deliverables to You",
-      "deliverables": [
-        "Job Service Order (Q01) – signed copy",
-        "Applicable assessment records (F03 – F08), where agreed",
-        "Environmental Health Check Report (R01)",
-        "Executive Environmental Health Snapshot (R02)",
-        "Final Technical Presentation (P01)",
-        "Service Completion Form (SCF01) – signed copy",
-        "Photographic records (as part of R01)",
-        "List of findings and recommendations",
-        "A clear action plan for improvement",
-        "Ongoing advisory support (if required)"
-      ],
       "more_title": "More<br>Than Compliance",
       "more_text": "We partner with you to build a cleaner, safer and more sustainable tomorrow.",
       "values": [
@@ -458,11 +757,26 @@
     },
     "faq_title": "Frequently Asked <span class=\"script\">Questions</span>",
     "faq": [
-      ["Who is the Health Check for?", "Factories, plants and commercial premises that want a clear picture of their environmental compliance and performance, including manufacturing, chemical, palm oil, food & beverage, pharmaceutical, utilities, construction and waste management."],
-      ["How is the Package A price decided?", "By your level. A1 covers up to 5 inspection points, A2 covers 6 to 10 and A3 covers 11 to 20 or high-risk sites. Tell us about your site and we will confirm the level and price in a written quotation."],
-      ["Is the Health Check an official audit?", "No. It is a preliminary screening to help you identify risks and priorities early. Where needed, we will recommend further technical work or the relevant regulatory processes."],
-      ["Do you cover sites outside Penang?", "Yes. We serve clients in Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya), and across Malaysia. Additional travel charges apply for sites outside Penang."],
-      ["Can I go straight to Package B or C?", "Yes. Each package is independent. If you already know which system needs attention, we can scope Package B or C directly."]
+      [
+        "Who is the Health Check for?",
+        "Factories, plants and commercial premises that want a clear picture of their environmental compliance and performance, including manufacturing, chemical, palm oil, food & beverage, pharmaceutical, utilities, construction and waste management."
+      ],
+      [
+        "How is the Package A price decided?",
+        "By your level. A1 covers up to 5 inspection points, A2 covers 6 to 10 and A3 covers 11 to 20 or high-risk sites. Tell us about your site and we will confirm the level and price in a written quotation."
+      ],
+      [
+        "Is the Health Check an official audit?",
+        "No. It is a preliminary screening to help you identify risks and priorities early. Where needed, we will recommend further technical work or the relevant regulatory processes."
+      ],
+      [
+        "Do you cover sites outside Penang?",
+        "Yes. We serve clients in Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya), and across Malaysia. Additional travel charges apply for sites outside Penang."
+      ],
+      [
+        "Can I go straight to Package B or C?",
+        "Yes. Each package is independent. If you already know which system needs attention, we can scope Package B or C directly."
+      ]
     ]
   },
   "projects": {
@@ -470,32 +784,170 @@
     "description": "Technical track record of the UNA Envirotech team: wastewater and leachate treatment, waste and circular economy, energy efficiency and air pollution control, and environmental technology research.",
     "h1": "Projects & <span>Track Record</span>",
     "lead": "Selected work led by our technical team, covering industrial wastewater, waste and circular economy, energy efficiency, air pollution control and environmental technology research.",
-    "notice": "UNA Envirotech was incorporated in 2026. The projects below were carried out by our technical team (led by our Technical Director) before the company was formed, mainly through university-industry collaboration with UiTM. They show the expertise our team brings to every client.",
-    "stats": [
-      ["9", "Technical projects"],
-      ["4", "Areas of expertise"],
-      ["4", "States in Malaysia"],
-      ["2020", "Track record since"]
-    ],
-    "client_label": "Client",
     "cats": [
-      ["recycle", "Waste & Circular Economy", "Turning waste streams into value and planning for low-carbon cities.", [
-        ["P01", "Co-composting of Palm Oil EFB & POME", "Graphite Signature Sdn Bhd / HK Gua Musang Sdn Bhd", ["2021&ndash;2022", "Gua Musang, Kelantan"], "Compost characterisation, odour assessment and operational improvement for a palm oil empty fruit bunch and POME co-composting facility.", ["Compost quality characterisation", "Odour assessment", "Operational improvement recommendations"]],
-        ["P02", "Review of Shah Alam Low Carbon City Action Plan 2017&ndash;2030", "Majlis Bandaraya Shah Alam (MBSA)", ["2020&ndash;2021", "Shah Alam, Selangor"], "Review of Strategic Core 3: Green Waste Management of the city's low carbon action plan.", ["Proposed 4 strategic pillars", "KPI framework for green waste management", "Climate & ESG planning input"]]
-      ]],
-      ["drop", "Industrial Wastewater & Leachate", "Treatability studies and optimisation for difficult wastewater.", [
-        ["P03", "Oily Wastewater: Emulsion Separation & Treatability Study", "Industrial client (undisclosed)", ["2023", "UiTM laboratory"], "Oil-water emulsion separation and treatability testing to identify a practical treatment approach.", ["Emulsion breaking & separation trials", "Treatability assessment", "Treatment recommendations"]],
-        ["P08", "Leachate Treatment Plant: Coagulation Assessment", "Graphite Signature / Papan Landfill", ["2022", "Perak"], "Assessment of coagulation performance for landfill leachate treatment.", ["Colour, turbidity and TSS removal", "Dissolved air flotation (DAF) evaluation", "Chemical dosing optimisation"]],
-        ["P09", "Food Industry Wastewater Optimisation", "Mudim Zakaria Food Industries Sdn Bhd", ["2023", "Kedah"], "Optimisation of wastewater treatment for chilli and soy sauce processing.", ["Coagulation & flocculation optimisation", "Palm shell activated carbon polishing step", "Improved effluent quality"]]
-      ]],
-      ["zap", "Energy Efficiency & Air Pollution Control", "Measuring performance and cutting emissions and energy waste.", [
-        ["P05", "Biomass Boiler Performance, Energy Efficiency & Dust Emission", "LNL Timber Sdn Bhd", ["2022", "Kedah"], "Boiler performance and dust emission assessment for a biomass-fired boiler.", ["Boiler efficiency 82.93% (direct) / 78.66% (indirect)", "Dust emission assessment", "Efficiency improvement recommendations"]],
-        ["P07", "Energy Audit: Dragon Kiln & Wet Scrubber", "Wan Li Pottery", ["2023", "Gopeng, Perak"], "Energy audit of a traditional dragon kiln and its wet scrubber system.", ["Energy balance and losses", "Wet scrubber performance review", "Energy saving opportunities"]]
-      ]],
-      ["flask", "Environmental Research & Technology Development", "Developing new materials for cleaner air and gas treatment.", [
-        ["P04", "Microwave-Assisted N/Cu-Modified Palm Shell Activated Carbon for H&#8322;S Removal", "Confidential industry partner", ["2020&ndash;2023", "Research & development"], "Development of modified palm shell activated carbon for hydrogen sulphide removal, including valorisation of spent adsorbent.", ["H&#8322;S adsorption capacity up to 94.72 mg/g", "Microwave-assisted modification", "Spent adsorbent valorisation"]],
-        ["P06", "N & Ni-Modified Palm Shell Activated Carbon for Low-Temperature H&#8322;S Removal", "Fundamental Research Grant Scheme (FRGS)", ["Research grant", "Malaysia"], "Research on nitrogen and nickel modified activated carbon for low-temperature H&#8322;S removal.", ["Low-temperature H&#8322;S adsorption", "Material characterisation", "Basis for future adsorbent products"]]
-      ]]
+      [
+        "recycle",
+        "Waste & Circular Economy",
+        "Turning waste streams into value and planning for low-carbon cities.",
+        [
+          [
+            "P01",
+            "Co-composting of Palm Oil EFB & POME",
+            "Graphite Signature Sdn Bhd / HK Gua Musang Sdn Bhd",
+            [
+              "2021&ndash;2022",
+              "Gua Musang, Kelantan"
+            ],
+            "Compost characterisation, odour assessment and operational improvement for a palm oil empty fruit bunch and POME co-composting facility.",
+            [
+              "Compost quality characterisation",
+              "Odour assessment",
+              "Operational improvement recommendations"
+            ]
+          ],
+          [
+            "P02",
+            "Review of Shah Alam Low Carbon City Action Plan 2017&ndash;2030",
+            "Majlis Bandaraya Shah Alam (MBSA)",
+            [
+              "2020&ndash;2021",
+              "Shah Alam, Selangor"
+            ],
+            "Review of Strategic Core 3: Green Waste Management of the city's low carbon action plan.",
+            [
+              "Proposed 4 strategic pillars",
+              "KPI framework for green waste management",
+              "Climate & ESG planning input"
+            ]
+          ]
+        ]
+      ],
+      [
+        "drop",
+        "Industrial Wastewater & Leachate",
+        "Treatability studies and optimisation for difficult wastewater.",
+        [
+          [
+            "P03",
+            "Oily Wastewater: Emulsion Separation & Treatability Study",
+            "Industrial client (undisclosed)",
+            [
+              "2023",
+              "UiTM laboratory"
+            ],
+            "Oil-water emulsion separation and treatability testing to identify a practical treatment approach.",
+            [
+              "Emulsion breaking & separation trials",
+              "Treatability assessment",
+              "Treatment recommendations"
+            ]
+          ],
+          [
+            "P08",
+            "Leachate Treatment Plant: Coagulation Assessment",
+            "Graphite Signature / Papan Landfill",
+            [
+              "2022",
+              "Perak"
+            ],
+            "Assessment of coagulation performance for landfill leachate treatment.",
+            [
+              "Colour, turbidity and TSS removal",
+              "Dissolved air flotation (DAF) evaluation",
+              "Chemical dosing optimisation"
+            ]
+          ],
+          [
+            "P09",
+            "Food Industry Wastewater Optimisation",
+            "Mudim Zakaria Food Industries Sdn Bhd",
+            [
+              "2023",
+              "Kedah"
+            ],
+            "Optimisation of wastewater treatment for chilli and soy sauce processing.",
+            [
+              "Coagulation & flocculation optimisation",
+              "Palm shell activated carbon polishing step",
+              "Improved effluent quality"
+            ]
+          ]
+        ]
+      ],
+      [
+        "zap",
+        "Energy Efficiency & Air Pollution Control",
+        "Measuring performance and cutting emissions and energy waste.",
+        [
+          [
+            "P05",
+            "Biomass Boiler Performance, Energy Efficiency & Dust Emission",
+            "LNL Timber Sdn Bhd",
+            [
+              "2022",
+              "Kedah"
+            ],
+            "Boiler performance and dust emission assessment for a biomass-fired boiler.",
+            [
+              "Boiler efficiency 82.93% (direct) / 78.66% (indirect)",
+              "Dust emission assessment",
+              "Efficiency improvement recommendations"
+            ]
+          ],
+          [
+            "P07",
+            "Energy Audit: Dragon Kiln & Wet Scrubber",
+            "Wan Li Pottery",
+            [
+              "2023",
+              "Gopeng, Perak"
+            ],
+            "Energy audit of a traditional dragon kiln and its wet scrubber system.",
+            [
+              "Energy balance and losses",
+              "Wet scrubber performance review",
+              "Energy saving opportunities"
+            ]
+          ]
+        ]
+      ],
+      [
+        "flask",
+        "Environmental Research & Technology Development",
+        "Developing new materials for cleaner air and gas treatment.",
+        [
+          [
+            "P04",
+            "Microwave-Assisted N/Cu-Modified Palm Shell Activated Carbon for H&#8322;S Removal",
+            "Confidential industry partner",
+            [
+              "2020&ndash;2023",
+              "Research & development"
+            ],
+            "Development of modified palm shell activated carbon for hydrogen sulphide removal, including valorisation of spent adsorbent.",
+            [
+              "H&#8322;S adsorption capacity up to 94.72 mg/g",
+              "Microwave-assisted modification",
+              "Spent adsorbent valorisation"
+            ]
+          ],
+          [
+            "P06",
+            "N & Ni-Modified Palm Shell Activated Carbon for Low-Temperature H&#8322;S Removal",
+            "Fundamental Research Grant Scheme (FRGS)",
+            [
+              "Research grant",
+              "Malaysia"
+            ],
+            "Research on nitrogen and nickel modified activated carbon for low-temperature H&#8322;S removal.",
+            [
+              "Low-temperature H&#8322;S adsorption",
+              "Material characterisation",
+              "Basis for future adsorbent products"
+            ]
+          ]
+        ]
+      ]
     ]
   },
   "products": {
@@ -876,7 +1328,18 @@
     "f_phone": "Phone",
     "f_email": "Email",
     "f_interest": "I'm interested in",
-    "f_interests": ["Environmental Health Check (Package A)", "Technical Health Check (Package B)", "Corrective Action & Improvement (Package C)", "Water & Wastewater", "Air Pollution Control & Energy", "Sustainability & ESG", "Training", "Products & Supplies (Quotation)", "Free Environmental Discovery Session", "Other"],
+    "f_interests": [
+      "Environmental Health Check (Package A)",
+      "Technical Health Check (Package B)",
+      "Corrective Action & Improvement (Package C)",
+      "Water & Wastewater",
+      "Air Pollution Control & Energy",
+      "Sustainability & ESG",
+      "Training",
+      "Products & Supplies (Quotation)",
+      "Free Environmental Discovery Session",
+      "Other"
+    ],
     "f_message": "Message",
     "form_text_saved": "Fill in the form and send it to us by WhatsApp or email. We also keep a copy so we can follow up if your message does not reach us.",
     "f_consent": "By sending this form, you agree that UNA may use your details to respond to your enquiry, as explained in our",
@@ -893,11 +1356,28 @@
     "description": "Free 2-minute self-check for Malaysian factories and plants: 10 questions on permits, effluent, emissions, scheduled waste, chemicals and ESG, with an instant readiness score.",
     "h1": "Environmental Readiness <span>Self-Check</span>",
     "lead": "10 quick questions, about 2 minutes. Get an instant score and see where your premises may need attention.",
-    "opts": ["Yes", "Not sure", "No"],
+    "opts": [
+      "Yes",
+      "Not sure",
+      "No"
+    ],
     "btn": "See my result",
     "incomplete": "Please answer all 10 questions.",
     "result_label": "Your readiness score",
-    "bands": [["Higher risk", "Several basics may be missing. A Health Check can show you what to fix first before it becomes a problem."], ["Some gaps", "You have a base to build on, with a few areas that need attention."], ["Good foundation", "Your basics look in place. A Health Check can confirm it and find savings."]],
+    "bands": [
+      [
+        "Higher risk",
+        "Several basics may be missing. A Health Check can show you what to fix first before it becomes a problem."
+      ],
+      [
+        "Some gaps",
+        "You have a base to build on, with a few areas that need attention."
+      ],
+      [
+        "Good foundation",
+        "Your basics look in place. A Health Check can confirm it and find savings."
+      ]
+    ],
     "gaps_title": "Areas to look at",
     "no_gaps": "No gaps from your answers.",
     "lead_title": "Get your result and a free Discovery Session",
@@ -909,7 +1389,48 @@
     "score_word": "Score",
     "disclaimer": "This self-check is indicative only, based on your own answers. It is not an audit and does not confirm compliance. See our",
     "cta_hc": "View Health Check Packages",
-    "questions": [["Environmental Management", "Do you have an up-to-date list of the environmental permits, licences and approvals that apply to your premises?"], ["Environmental Management", "Is a named person responsible for environmental matters, with trained or certified staff where the law requires them?"], ["Water & Wastewater", "If you discharge industrial effluent, is it treated and tested regularly against the discharge limits that apply to you?"], ["Environmental Management", "Are your monitoring records (effluent, emissions, waste) complete and easy to find if an officer asks for them?"], ["Air Pollution Control", "If you have boilers, generators, scrubbers or stacks, are their emissions controlled and checked regularly?"], ["Waste Management", "Is scheduled waste labelled, kept in a proper storage area and sent to licensed contractors, with records kept?"], ["Site Conditions", "Are chemicals stored with secondary containment (bunding), with spill kits close by?"], ["Site Conditions", "Are your surface drains separate from process wastewater and free of oil or chemical traces?"], ["Environmental Management", "Has your premises gone the last 2 years without a notice, compound or complaint about environmental matters?"], ["Sustainability & ESG", "Do you track energy use, water use or carbon emissions for ESG or customer reporting?"]]
+    "questions": [
+      [
+        "Environmental Management",
+        "Do you have an up-to-date list of the environmental permits, licences and approvals that apply to your premises?"
+      ],
+      [
+        "Environmental Management",
+        "Is a named person responsible for environmental matters, with trained or certified staff where the law requires them?"
+      ],
+      [
+        "Water & Wastewater",
+        "If you discharge industrial effluent, is it treated and tested regularly against the discharge limits that apply to you?"
+      ],
+      [
+        "Environmental Management",
+        "Are your monitoring records (effluent, emissions, waste) complete and easy to find if an officer asks for them?"
+      ],
+      [
+        "Air Pollution Control",
+        "If you have boilers, generators, scrubbers or stacks, are their emissions controlled and checked regularly?"
+      ],
+      [
+        "Waste Management",
+        "Is scheduled waste labelled, kept in a proper storage area and sent to licensed contractors, with records kept?"
+      ],
+      [
+        "Site Conditions",
+        "Are chemicals stored with secondary containment (bunding), with spill kits close by?"
+      ],
+      [
+        "Site Conditions",
+        "Are your surface drains separate from process wastewater and free of oil or chemical traces?"
+      ],
+      [
+        "Environmental Management",
+        "Has your premises gone the last 2 years without a notice, compound or complaint about environmental matters?"
+      ],
+      [
+        "Sustainability & ESG",
+        "Do you track energy use, water use or carbon emissions for ESG or customer reporting?"
+      ]
+    ]
   },
   "privacy": {
     "title": "Privacy Notice | UNA Envirotech",
@@ -922,14 +1443,14 @@
     "title": "Terms of Use | UNA Envirotech",
     "description": "Terms of use for the UNA Envirotech Sdn Bhd website, including intellectual property, acceptable use and governing law.",
     "h1": "Terms of <span>Use</span>",
-    "body": "<p>These Terms of Use apply to your use of www.unaenvirotech.com (the \"website\"), operated by UNA Envirotech Sdn. Bhd. (\"UNA\", \"we\", \"us\"). By using this website you agree to these terms. If you do not agree, please do not use the website.</p>\n<h2>1. Information only</h2>\n<p>The website gives general information about UNA and our services and products. Nothing on the website is an offer or a binding quotation. Prices shown are indicative; the scope, price and terms of any work are confirmed only in a written quotation and service order signed by both parties. Specific price terms for the UNA Environmental Health Check are set out on the Health Check page.</p>\n<h2>2. Intellectual property</h2>\n<p>Unless stated otherwise, the content of this website, including text, graphics, the UNA logo and the names \"UNA Envirotech\" and \"UNA Environmental Health Check\", belongs to UNA. You may view and print pages for your own reference. You may not copy, modify, republish or use our content, logo or names for commercial purposes without our written permission. Some product photos are used under open licences from Wikimedia Commons; their authors and licences are credited with each photo.</p>\n<h2>3. Acceptable use</h2>\n<p>You agree not to misuse the website, including by attempting to gain unauthorised access to it or to the Staff Portal, interfering with its operation, or using it to send unlawful or misleading content.</p>\n<h2>4. Links to other websites</h2>\n<p>The website may link to websites run by others. We are not responsible for their content, availability or privacy practices.</p>\n<h2>5. Liability</h2>\n<p>Your use of the website is also subject to our <a href=\"../disclaimer/\">Disclaimer</a>. To the extent permitted by law, UNA is not liable for any loss arising from your use of, or reliance on, the website.</p>\n<h2>6. Privacy</h2>\n<p>How we handle personal data is explained in our <a href=\"../privacy/\">Privacy Notice</a>.</p>\n<h2>7. Changes</h2>\n<p>We may update these terms at any time. The version on this page applies from the date shown above.</p>\n<h2>8. Governing law</h2>\n<p>These terms are governed by the laws of Malaysia, and the courts of Malaysia have jurisdiction over any dispute.</p>\n<h2>9. Contact</h2>\n<p>Questions about these terms: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
+    "body": "<p>These Terms of Use apply to your use of www.unaenvirotech.com (the \"website\"), operated by UNA Envirotech Sdn. Bhd. (\"UNA\", \"we\", \"us\"). By using this website you agree to these terms. If you do not agree, please do not use the website.</p>\n<h2>1. Information only</h2>\n<p>The website gives general information about UNA and our services and products. Nothing on the website is an offer or a binding quotation. The scope, price and terms of any work are confirmed only in a written quotation and service order signed by both parties. Terms for the UNA Environmental Health Check are set out on the Health Check page.</p>\n<h2>2. Intellectual property</h2>\n<p>Unless stated otherwise, the content of this website, including text, graphics, the UNA logo and the names \"UNA Envirotech\" and \"UNA Environmental Health Check\", belongs to UNA. You may view and print pages for your own reference. You may not copy, modify, republish or use our content, logo or names for commercial purposes without our written permission. Some product photos are used under open licences from Wikimedia Commons; their authors and licences are credited with each photo.</p>\n<h2>3. Acceptable use</h2>\n<p>You agree not to misuse the website, including by attempting to gain unauthorised access to it or to the Staff Portal, interfering with its operation, or using it to send unlawful or misleading content.</p>\n<h2>4. Links to other websites</h2>\n<p>The website may link to websites run by others. We are not responsible for their content, availability or privacy practices.</p>\n<h2>5. Liability</h2>\n<p>Your use of the website is also subject to our <a href=\"../disclaimer/\">Disclaimer</a>. To the extent permitted by law, UNA is not liable for any loss arising from your use of, or reliance on, the website.</p>\n<h2>6. Privacy</h2>\n<p>How we handle personal data is explained in our <a href=\"../privacy/\">Privacy Notice</a>.</p>\n<h2>7. Changes</h2>\n<p>We may update these terms at any time. The version on this page applies from the date shown above.</p>\n<h2>8. Governing law</h2>\n<p>These terms are governed by the laws of Malaysia, and the courts of Malaysia have jurisdiction over any dispute.</p>\n<h2>9. Contact</h2>\n<p>Questions about these terms: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
     "updated": "22 December 2026"
   },
   "disclaimer": {
     "title": "Disclaimer | UNA Envirotech",
     "description": "Disclaimer for the UNA Envirotech website: general information only, Environmental Health Check scope, products, projects and limitation of liability.",
     "h1": "<span>Disclaimer</span>",
-    "body": "<p>The information on www.unaenvirotech.com is provided by UNA Envirotech Sdn. Bhd. (\"UNA\") for general information only.</p>\n<h2>1. Not professional advice</h2>\n<p>Content on this website is not engineering, legal, regulatory or other professional advice for your specific site. Please contact us or another qualified professional before acting on it.</p>\n<h2>2. UNA Environmental Health Check</h2>\n<p>The UNA Environmental Health Check is a preliminary screening that helps you identify environmental risks and priorities. It is not an official audit or inspection by the Department of Environment (DOE) or any other authority, it does not certify compliance, and it does not replace any statutory report, Environmental Impact Assessment (EIA), or design or endorsement by a Professional Engineer that the law may require.</p>\n<h2>3. Regulations change</h2>\n<p>Environmental laws, standards and guidelines change from time to time. While we try to keep this website accurate and up to date, please confirm current requirements with the relevant authority.</p>\n<h2>4. Products</h2>\n<p>Product descriptions and specifications are based on information from manufacturers and suppliers and may change without notice. Photos are for illustration and may not show the exact product supplied. Availability, specifications and prices are confirmed in our quotation.</p>\n<h2>5. Projects and track record</h2>\n<p>Projects shown on this website were carried out by members of our technical team before UNA was incorporated, mainly through university-industry collaboration with Universiti Teknologi MARA (UiTM). Results depend on site conditions and may differ for other sites.</p>\n<h2>6. No warranty and limitation of liability</h2>\n<p>The website is provided \"as is\". We do not guarantee that it is complete, error-free or always available. To the extent permitted by law, UNA is not liable for any direct or indirect loss arising from the use of, or reliance on, information on this website or on any linked website.</p>\n<h2>7. Copyright</h2>\n<p>&copy; UNA Envirotech Sdn. Bhd. All rights reserved. See our <a href=\"../terms/\">Terms of Use</a> for how our content may be used.</p>\n<h2>8. Contact</h2>\n<p>Questions about this disclaimer: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
+    "body": "<p>The information on www.unaenvirotech.com is provided by UNA Envirotech Sdn. Bhd. (\"UNA\") for general information only.</p>\n<h2>1. Not professional advice</h2>\n<p>Content on this website is not engineering, legal, regulatory or other professional advice for your specific site. Please contact us or another qualified professional before acting on it.</p>\n<h2>2. UNA Environmental Health Check</h2>\n<p>The UNA Environmental Health Check is a preliminary screening that helps you identify environmental risks and priorities. It is not an official audit or inspection by the Department of Environment (DOE) or any other authority, it does not certify compliance, and it does not replace any statutory report, Environmental Impact Assessment (EIA), or design or endorsement by a Professional Engineer that the law may require.</p>\n<h2>3. Regulations change</h2>\n<p>Environmental laws, standards and guidelines change from time to time. While we try to keep this website accurate and up to date, please confirm current requirements with the relevant authority.</p>\n<h2>4. Products</h2>\n<p>Product descriptions and specifications are based on information from manufacturers and suppliers and may change without notice. Photos are for illustration and may not show the exact product supplied. Availability, specifications and prices are confirmed in our quotation.</p>\n<h2>5. Projects and track record</h2>\n<p>Projects shown on this website were carried out by members of our technical team. Results depend on site conditions and may differ for other sites.</p>\n<h2>6. No warranty and limitation of liability</h2>\n<p>The website is provided \"as is\". We do not guarantee that it is complete, error-free or always available. To the extent permitted by law, UNA is not liable for any direct or indirect loss arising from the use of, or reliance on, information on this website or on any linked website.</p>\n<h2>7. Copyright</h2>\n<p>&copy; UNA Envirotech Sdn. Bhd. All rights reserved. See our <a href=\"../terms/\">Terms of Use</a> for how our content may be used.</p>\n<h2>8. Contact</h2>\n<p>Questions about this disclaimer: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
     "updated": "22 December 2026"
   },
   "notfound": {
@@ -948,16 +1469,9 @@
     "proj_text": "Technical projects led by our team across wastewater, waste, energy and environmental research. Click a project to see the details.",
     "proj_all": "View all projects",
     "proj_view": "View project",
-    "proj_note": "UNA Envirotech was incorporated in 2026. These projects were carried out by our technical team, led by our Technical Director, before the company was formed, mainly through university-industry collaboration with UiTM.",
     "all": "All",
-    "client": "Client / Partner",
     "period": "Period",
     "location": "Location",
-    "lead": "Technical Lead",
-    "need": "Project Need",
-    "scope": "Scope of Work",
-    "findings": "Key Findings",
-    "solutions": "Recommendations",
     "outcome": "Key Project Outcome",
     "close": "Close",
     "prev": "Previous project",
@@ -968,6 +1482,7 @@
     "page_link": "Open project page",
     "back": "All projects",
     "meta_suffix": "UNA Envirotech Projects",
-    "detail_lang": ""
+    "detail_lang": "",
+    "summary": "Project Summary"
   }
 }

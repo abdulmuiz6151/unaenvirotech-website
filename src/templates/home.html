@@ -134,10 +134,8 @@
       </div>
     </div>
     <div class="v2-ehc__card reveal">
-      <a class="v2-ehc__top" href="{{ link('health_check') }}#pricing-terms">
+      <a class="v2-ehc__top" href="{{ link('health_check') }}#packages">
         <span class="v2-ehc__name">UNA Environmental Health Check&trade;</span>
-        <div class="v2-price"><small>{{ t.ehc.offer_from }}</small><b>{{ t.ehc.offer_price }}</b></div>
-        <small class="v2-ehc__note">{{ t.ehc.offer_note|safe }}</small>
       </a>
       <ul class="v2-checks v2-checks--one">
         {% for p in h.ehc_points %}<li>{{ icon('check')|safe }}{{ p }}</li>{% endfor %}

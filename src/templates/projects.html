@@ -6,10 +6,6 @@
 
 <section class="v2-proj v2-proj--page">
   <div class="container">
-    <div class="pj-stats">
-      {% for s in p.stats %}<div class="reveal"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}
-    </div>
-    <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
     <div class="pj-filter" role="toolbar" aria-label="Filter">
       <button type="button" class="active" data-filter="all" aria-pressed="true">{{ t.v2.all }} <span>{{ pj['items']|length }}</span></button>
       {% for k, c in pj.cats.items() %}<button type="button" data-filter="{{ k }}" aria-pressed="false">{{ icon(c[0])|safe }}{{ c[1] if lang == 'en' else c[2] }} <span>{{ pj['items']|selectattr('cat','equalto',k)|list|length }}</span></button>{% endfor %}

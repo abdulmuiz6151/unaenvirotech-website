@@ -1,127 +1,188 @@
 {
   "cats": {
-    "waste": ["recycle", "Waste & Circular Economy", "Sisa & Ekonomi Kitaran"],
-    "water": ["drop", "Industrial Wastewater & Leachate", "Air Sisa Industri & Larut Resapan"],
-    "energy": ["wind", "Energy Efficiency & Air Pollution Control", "Kecekapan Tenaga & Kawalan Pencemaran Udara"],
-    "research": ["flask", "Environmental Research & Technology", "Penyelidikan & Teknologi Alam Sekitar"]
+    "waste": [
+      "recycle",
+      "Waste & Circular Economy",
+      "Sisa & Ekonomi Kitaran"
+    ],
+    "water": [
+      "drop",
+      "Industrial Wastewater & Leachate",
+      "Air Sisa Industri & Larut Resapan"
+    ],
+    "energy": [
+      "wind",
+      "Energy Efficiency & Air Pollution Control",
+      "Kecekapan Tenaga & Kawalan Pencemaran Udara"
+    ],
+    "research": [
+      "flask",
+      "Environmental Research & Technology",
+      "Penyelidikan & Teknologi Alam Sekitar"
+    ]
   },
   "items": [
     {
-      "code": "p01", "cat": "waste", "cover": 1,
+      "code": "p01",
+      "cat": "waste",
+      "cover": 1,
       "title": "Co-Composting of Palm Oil EFB & POME",
       "subtitle": "Physicochemical characterisation, odour assessment and operational improvement",
-      "client": "Graphite Signature Sdn. Bhd. / HK Gua Musang Sdn. Bhd. / UiTM",
-      "period": "2021 – 2022", "location": "Gua Musang, Kelantan",
-      "need": "The co-composting facility required scientific verification of compost quality, odour generation and potential impacts on workers, nearby receptors and the environment.",
-      "scope": ["Repeated sampling of windrow and curing-pile compost", "Physicochemical and heavy-metal analyses", "Monitoring of CH₄, CO₂, H₂S, PM, HCHO and TVOC", "VOC composition analysis", "Field odorimetry at site boundaries and receptors", "Best Available Techniques (BAT)-based operational review"],
-      "findings": ["Final compost showed generally good and stable characteristics", "Most moisture values were within the recommended range", "Heavy-metal concentrations in the final compost were low", "Monitored emissions were within referenced allowable levels", "No significant compost-related odour was detected at selected sensitive receptors"],
-      "solutions": ["Optimise POME spraying and windrow turning schedules", "Control temperature, moisture, pH and C:N ratio more consistently", "Strengthen odour, contact-water, dust, bioaerosol, noise, fire and GHG controls", "Implement routine environmental monitoring and compost product testing"],
+      "period": "2021 – 2022",
+      "location": "Gua Musang, Kelantan",
       "outcome": "Delivered evidence-based compost quality verification and a practical roadmap for safer, more consistent and lower-impact facility operation.",
-      "photos": ["Composting system", "Sampling & analysis", "Gas & odour measurement", "Field monitoring equipment"]
+      "photos": [
+        "Composting system",
+        "Sampling & analysis",
+        "Gas & odour measurement",
+        "Field monitoring equipment"
+      ],
+      "summary": "Our team assessed compost quality and odour at a palm oil co-composting facility, combining field sampling, laboratory analysis and gas and odour monitoring. The work gave the operator clear evidence on product quality and practical steps to run the facility more safely and consistently.",
+      "summary_ms": "Pasukan kami menilai kualiti kompos dan bau di sebuah fasiliti pengkomposan bersama sisa kelapa sawit, melalui persampelan di tapak, analisis makmal serta pemantauan gas dan bau. Hasilnya memberi bukti jelas tentang kualiti produk dan langkah praktikal untuk operasi yang lebih selamat dan konsisten."
     },
     {
-      "code": "p02", "cat": "waste", "cover": 4,
+      "code": "p02",
+      "cat": "waste",
+      "cover": 4,
       "title": "Review of Shah Alam Low Carbon City Action Plan 2017–2030",
       "subtitle": "Strategic Core 3: Green Waste Management System",
-      "client": "Majlis Bandaraya Shah Alam (MBSA) / UiTM",
-      "period": "2020 – 2021", "location": "Shah Alam, Selangor",
-      "need": "The existing waste strategies within the Shah Alam Low Carbon City Action Plan required a clearer, more integrated and measurable framework to strengthen implementation, monitoring, reporting and greenhouse-gas reduction performance.",
-      "scope": ["Review of existing low-carbon city action plan and waste initiatives", "Evaluation of policies, programmes, implementation readiness and KPIs", "SWOT analysis and gap assessment", "Development of strategic pillars and action programmes", "Recommendations for circular economy, monitoring and reporting"],
-      "findings": ["Existing initiatives were comprehensive but required a clearer structure", "Stronger targets, KPIs and an implementation roadmap were needed", "Broader waste-sector coverage was required beyond municipal solid waste", "Improved GHG data and monitoring mechanisms were necessary", "Community engagement and reporting needed further strengthening"],
-      "solutions": ["Proposed four strategic pillars: municipal solid waste, industrial waste, construction & demolition waste, and sewage sludge management", "Added reduction-at-source, e-waste, industrial recovery and circular-economy measures", "Strengthened public reporting and a measurable KPI framework"],
+      "period": "2020 – 2021",
+      "location": "Shah Alam, Selangor",
       "outcome": "Delivered a structured and future-ready green waste management framework to support Shah Alam's low-carbon city implementation, monitoring and long-term sustainability performance.",
-      "photos": ["Stakeholder meeting with MBSA team", "Recycling programme assessment", "Food waste composting facility visit", "Material recovery facility (MRF) assessment"]
+      "photos": [
+        "Stakeholder meeting with MBSA team",
+        "Recycling programme assessment",
+        "Food waste composting facility visit",
+        "Material recovery facility (MRF) assessment"
+      ],
+      "summary": "Our team reviewed the green waste management strategy in Shah Alam's low carbon city action plan and proposed a clearer, measurable framework to strengthen implementation, monitoring and reporting.",
+      "summary_ms": "Pasukan kami mengkaji semula strategi pengurusan sisa hijau dalam pelan tindakan bandar rendah karbon Shah Alam dan mencadangkan rangka kerja yang lebih jelas dan boleh diukur untuk memperkukuh pelaksanaan, pemantauan dan pelaporan."
     },
     {
-      "code": "p03", "cat": "water", "cover": 4,
+      "code": "p03",
+      "cat": "water",
+      "cover": 4,
       "title": "Oil Emulsion & Water Separation Treatability Study",
       "subtitle": "Preliminary treatability assessment for oily wastewater samples",
-      "client": "Industrial client (undisclosed) / UiTM",
-      "period": "Aug – Sep 2023", "location": "UiTM laboratory",
-      "need": "The submitted oily-water emulsion required effective separation into oil and aqueous phases before further treatment, recovery or disposal planning could be determined.",
-      "scope": ["Visual inspection of samples from different IBC levels", "Acid-assisted emulsion breaking trials", "Microbubble treatment for phase destabilisation", "24-hour settling and phase separation observation", "Preliminary treatability evaluation"],
-      "findings": ["Observable oil / aqueous phase separation was achieved", "Different samples showed different separation behaviour", "Treatment response indicated variable emulsion stability", "The reaction was exothermic and required safety control", "Further analytical verification is needed before scale-up"],
-      "solutions": ["Optimise acid dose, mixing intensity and settling time", "Conduct COD, oil & grease and pH testing on separated phases", "Evaluate neutralisation and secondary-waste handling", "Confirm scale-up safety, operability and treatment compatibility"],
+      "period": "Aug – Sep 2023",
+      "location": "Laboratory study",
       "outcome": "Provided a practical basis for selecting an oil-water separation pathway and defining the next-stage wastewater treatment strategy.",
-      "photos": ["IBC sample source", "Sample submission bottle", "Acid conditioning / pre-treatment", "Oil-water phase separation"]
+      "photos": [
+        "IBC sample source",
+        "Sample submission bottle",
+        "Acid conditioning / pre-treatment",
+        "Oil-water phase separation"
+      ],
+      "summary": "A laboratory treatability study to separate an industrial oily-water emulsion, giving the client a practical basis for choosing a separation method and planning the next stage of treatment.",
+      "summary_ms": "Kajian kebolehrawatan di makmal untuk memisahkan emulsi minyak dan air industri, sebagai asas praktikal untuk memilih kaedah pemisahan dan merancang peringkat rawatan seterusnya."
     },
     {
-      "code": "p08", "cat": "water", "cover": 1,
+      "code": "p08",
+      "cat": "water",
+      "cover": 1,
       "title": "Leachate Treatment Plant Coagulation Assessment",
       "subtitle": "Process optimisation for colour, turbidity, TSS and DAF performance",
-      "client": "Graphite Signature Sdn. Bhd. / Papan Landfill / UiTM",
-      "period": "2022", "location": "Papan Landfill, Perak",
-      "need": "The leachate treatment plant experienced slow sludge flotation that caused settlement and carryover into the DAF system, pump blockages and operational inefficiencies. The project was conducted to optimise coagulation-flocculation conditions and improve treatment performance.",
-      "scope": ["Process problem review of coagulation, DAF and SBR operations", "Laboratory jar testing with varied PAC dose and concentration", "Colour, turbidity and TSS analysis", "Chemical dosing calculations and optimisation recommendations"],
-      "findings": ["Higher PAC dose or concentration improved colour and turbidity removal", "Increased coagulant loading improved captured TSS", "A tripled PAC dose shortened flotation time", "An equivalent concentration near 750–763.5 mg/L was proposed when pump volume remained fixed"],
-      "solutions": ["Optimise PAC concentration and dosing strategy", "Verify full-scale flotation and sludge behaviour after implementation", "Reduce DAF pump blockage and improve operational control", "Address dead zones and sludge accumulation in the SBR pond", "Continue routine monitoring of treatment performance"],
+      "period": "2022",
+      "location": "Perak, Malaysia",
       "outcome": "Delivered a practical coagulation-optimisation assessment to support improved leachate treatment efficiency, better DAF performance and more reliable plant operation.",
-      "photos": ["Leachate sample comparison", "Jar-test & separation assessment", "On-site quality monitoring", "Treatment parameter verification"]
+      "photos": [
+        "Leachate sample comparison",
+        "Jar-test & separation assessment",
+        "On-site quality monitoring",
+        "Treatment parameter verification"
+      ],
+      "summary": "An assessment of chemical treatment at a landfill leachate treatment plant, aimed at improving sludge separation and making the plant run more reliably.",
+      "summary_ms": "Penilaian rawatan kimia di loji rawatan larut resap tapak pelupusan, bagi menambah baik pemisahan enap cemar dan menjadikan operasi loji lebih stabil."
     },
     {
-      "code": "p09", "cat": "water", "cover": 1,
+      "code": "p09",
+      "cat": "water",
+      "cover": 1,
       "title": "Food Industry Wastewater Treatment Optimisation",
       "subtitle": "For chilli- and soy-based production",
-      "client": "Mudim Zakaria Food Industries Sdn. Bhd. / UiTM",
-      "period": "2023", "location": "Kedah, Malaysia",
-      "need": "High-strength wastewater from chilli- and soy-based production required optimisation of COD and TSS reduction. The study identified practical coagulation, flocculation and carbon-polishing conditions for improved treatment performance.",
-      "scope": ["Coagulation and flocculation optimisation for chilli and soy wastewater", "Ferric chloride and polymer jar testing", "Palm-shell activated carbon filtration / polishing", "COD and TSS analysis and treatment-condition comparison"],
-      "findings": ["Different wastewater streams required different treatment conditions", "Optimised coagulant and polymer combinations improved clarification", "Activated-carbon polishing supported residual colour and organic reduction", "The study established practical treatment conditions for scale-up evaluation"],
-      "solutions": ["Optimise coagulant dose and polymer use separately for chilli and soy streams", "Add carbon polishing for residual organics and colour", "Validate chemical consumption, sludge generation and compliance at full scale", "Continue monitoring COD, TSS and operational consistency"],
+      "period": "2023",
+      "location": "Kedah, Malaysia",
       "outcome": "Delivered a practical wastewater-treatment optimisation framework for chilli- and soy-based production to support better COD/TSS reduction, improved effluent quality and future process scale-up.",
-      "photos": ["Jar-test condition matrix", "Sample comparison", "Flocculation setup", "Activated carbon medium"]
+      "photos": [
+        "Jar-test condition matrix",
+        "Sample comparison",
+        "Flocculation setup",
+        "Activated carbon medium"
+      ],
+      "summary": "A study to improve wastewater treatment for a food manufacturer, identifying practical treatment conditions for better effluent quality and future scale-up.",
+      "summary_ms": "Kajian untuk menambah baik rawatan air sisa bagi sebuah pengeluar makanan, mengenal pasti keadaan rawatan yang praktikal untuk kualiti efluen yang lebih baik dan peningkatan skala pada masa depan."
     },
     {
-      "code": "p05", "cat": "energy", "cover": 4,
+      "code": "p05",
+      "cat": "energy",
+      "cover": 4,
       "title": "Boiler Performance, Energy Efficiency & Dust Emission Assessment",
       "subtitle": "Biomass boiler system evaluation",
-      "client": "LNL Timber Sdn. Bhd. / UiTM",
-      "period": "2022", "location": "Kedah, Malaysia",
-      "need": "The biomass-fired boiler system required evaluation of thermal performance, energy efficiency and dust-emission control to improve operational performance and support environmental compliance.",
-      "scope": ["Boiler-efficiency assessment using direct and indirect methods", "Heat-loss and combustion-performance evaluation", "Ambient-air and stack-emission review", "Cyclone / dust-collection system assessment", "Fuel handling, ash management and operational review"],
-      "findings": ["Boiler efficiency was 82.93% by the direct method", "Boiler efficiency was 78.66% by the indirect method", "Ambient-air observations were within referenced standards", "Stack dust and gaseous emissions were below referenced limits", "Fly ash and bottom ash quantities were not systematically measured"],
-      "solutions": ["Implement routine boiler-efficiency performance testing", "Improve fuel quality control, draft and excess-air management", "Optimise soot-blowing, blowdown, insulation and water-treatment control", "Strengthen ash quantification, record-keeping and dust-control equipment maintenance"],
+      "period": "2022",
+      "location": "Kedah, Malaysia",
       "outcome": "Delivered evidence-based guidance to improve biomass boiler efficiency, reduce energy losses and strengthen dust-emission control and environmental performance.",
-      "photos": ["Dust collection unit", "Biomass fuel storage", "Timber / fuel handling area", "Drying chamber / timber stacks"]
+      "photos": [
+        "Dust collection unit",
+        "Biomass fuel storage",
+        "Timber / fuel handling area",
+        "Drying chamber / timber stacks"
+      ],
+      "summary": "An evaluation of a biomass boiler's performance, energy efficiency and dust emission control, with practical guidance to cut energy losses and support environmental compliance.",
+      "summary_ms": "Penilaian prestasi dandang biojisim, kecekapan tenaga dan kawalan pelepasan habuk, dengan panduan praktikal untuk mengurangkan kehilangan tenaga dan menyokong pematuhan alam sekitar."
     },
     {
-      "code": "p07", "cat": "energy", "cover": 3,
+      "code": "p07",
+      "cat": "energy",
+      "cover": 3,
       "title": "Energy Audit on Dragon Kiln & Wet Scrubber Performance",
       "subtitle": "Energy efficiency and emission assessment",
-      "client": "Wan Li Pottery / UiTM",
-      "period": "May 2023", "location": "Gopeng, Perak",
-      "need": "A traditional wood-fired dragon kiln required an energy-efficiency assessment together with a wet-scrubber performance review to understand heat losses, operating efficiency and emission-control effectiveness.",
-      "scope": ["Energy balance and heat-loss analysis of the dragon kiln", "Wet-scrubber performance review", "Ambient-air and stack-emission evaluation", "Ash-management review"],
-      "findings": ["Approx. 18.276% of energy was unaccounted for", "Heat absorbed by the kiln structure was the largest identified loss, at 46.350%", "Stack and ambient parameters met referenced DOE requirements", "Ash collection was not systematically quantified"],
-      "solutions": ["Improve kiln insulation and air control", "Reduce thermal mass where practicable", "Standardise fuel and product-loading data", "Conduct annual energy audits and maintain operating logs", "Measure ash quantities and wet-scrubber operating parameters"],
+      "period": "May 2023",
+      "location": "Gopeng, Perak",
       "outcome": "Delivered an evidence-based energy and emission performance assessment to support operational improvement and environmental compliance.",
-      "photos": ["Dragon kiln and raw material storage", "Kiln firing operation assessment", "Wet scrubber system performance review", "On-site flue gas & parameter measurement"]
+      "photos": [
+        "Dragon kiln and raw material storage",
+        "Kiln firing operation assessment",
+        "Wet scrubber system performance review",
+        "On-site flue gas & parameter measurement"
+      ],
+      "summary": "An energy audit of a traditional wood-fired kiln together with a review of its wet scrubber, to understand heat losses and improve emission control.",
+      "summary_ms": "Audit tenaga ke atas tanur tradisional berbahan api kayu serta semakan prestasi penyental basahnya, untuk memahami kehilangan haba dan menambah baik kawalan pelepasan."
     },
     {
-      "code": "p04", "cat": "research", "cover": 2,
+      "code": "p04",
+      "cat": "research",
+      "cover": 2,
       "title": "Microwave-Assisted N/Cu Modified Palm-Shell Activated Carbon",
       "subtitle": "H₂S removal and spent-adsorbent valorisation",
-      "client": "Confidential / UiTM",
-      "period": "Dec 2020 – Jun 2023", "location": "UiTM Cawangan Pulau Pinang",
-      "need": "Develop a high-performance adsorbent for low-temperature H₂S removal while reducing dependence on conventional materials and exploring beneficial use of spent adsorbent.",
-      "scope": ["Synthesis of Cu/N modified palm-shell activated carbon using microwave-assisted processing", "Material characterisation using BET, SEM, FTIR, XRD, XPS and elemental analysis", "Fixed-bed H₂S adsorption testing under varied operating conditions", "Equilibrium and kinetic modelling of adsorption behaviour", "Evaluation of spent adsorbent for value-added soil-conditioning potential"],
-      "findings": ["Cu-np/N/PSAC adsorbent was successfully synthesised", "Reported optimum conditions: 40% RH, 30°C and 1000 ppm H₂S", "Breakthrough and total adsorption capacities reached 82.06 mg/g and 94.72 mg/g", "Redlich–Peterson showed a strong equilibrium-model fit", "Spent adsorbent showed potential for beneficial reuse as soil amendment"],
-      "solutions": ["Advance ambient-temperature H₂S treatment using engineered adsorbents", "Optimise oxygen and nitrogen active sites for higher adsorption efficiency", "Leverage microwave synthesis to improve process efficiency", "Pursue safe valorisation of spent adsorbent instead of disposal-only pathways"],
+      "period": "Dec 2020 – Jun 2023",
+      "location": "Pulau Pinang",
       "outcome": "Delivered a research-backed adsorbent development platform for H₂S removal, with validated performance, detailed characterisation and a practical pathway for spent-adsorbent valorisation.",
-      "photos": ["Acid digestion method", "Filtrate dilution procedure", "N₂ adsorption / SEM equipment", "TGA instrument setup"]
+      "photos": [
+        "Acid digestion method",
+        "Filtrate dilution procedure",
+        "N₂ adsorption / SEM equipment",
+        "TGA instrument setup"
+      ],
+      "summary": "Research and development of a modified palm shell activated carbon for hydrogen sulphide (H₂S) removal, including ways to reuse the spent material.",
+      "summary_ms": "Penyelidikan dan pembangunan karbon teraktif tempurung sawit yang diubah suai untuk penyingkiran hidrogen sulfida (H₂S), termasuk cara menggunakan semula bahan terpakai."
     },
     {
-      "code": "p06", "cat": "research", "cover": 1,
+      "code": "p06",
+      "cat": "research",
+      "cover": 1,
       "title": "Nitrogen & Nickel-Modified Palm Shell Activated Carbon",
       "subtitle": "Low-temperature H₂S removal research",
-      "client": "FRGS research grant / UiTM",
-      "period": "", "location": "UiTM Cawangan Pulau Pinang",
-      "need": "A low-cost, high-capacity adsorbent was needed for effective low-temperature hydrogen sulfide (H₂S) removal using sustainable biomass-derived material.",
-      "scope": ["Synthesis of nitrogen- and nickel-modified palm shell activated carbon (PSAC)", "Materials characterisation using TGA, BET, SEM, FTIR, XRD, XPS and CHNO", "Fixed-bed H₂S adsorption testing", "Evaluation of temperature, humidity, flow rate and concentration effects", "Adsorption equilibrium and kinetic modelling"],
-      "findings": ["Ni nanoparticles and nitrogen functional groups were successfully incorporated onto PSAC", "A 6 wt% Ni-modified sample achieved approximately 9.51 mg/g H₂S adsorption capacity", "Reported optimum operating conditions included 50°C, 60% RH, 150 mL/min and 3000 ppm H₂S", "Temkin showed a strong fit in the reported adsorption analysis"],
-      "solutions": ["Optimise Ni loading and surface functionality to enhance low-temperature H₂S capture", "Utilise palm-shell biomass as a sustainable precursor for high-value adsorbent development", "Advance further validation, performance optimisation and potential scale-up for gas-treatment application"],
+      "period": "",
+      "location": "Pulau Pinang",
       "outcome": "Developed a biomass-derived adsorbent platform for low-temperature H₂S removal and strengthened research capability in sustainable gas-treatment technology.",
-      "photos": ["Experimental adsorption setup", "Custom-designed H₂S rig", "Palm shell biomass feedstock", "Research data & analysis"]
+      "photos": [
+        "Experimental adsorption setup",
+        "Custom-designed H₂S rig",
+        "Palm shell biomass feedstock",
+        "Research data & analysis"
+      ],
+      "summary": "Research on a low-cost, biomass-based activated carbon for removing hydrogen sulphide (H₂S) at low temperature.",
+      "summary_ms": "Penyelidikan karbon teraktif berasaskan biojisim kos rendah untuk penyingkiran hidrogen sulfida (H₂S) pada suhu rendah."
     }
   ]
 }

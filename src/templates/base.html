@@ -85,7 +85,6 @@
   </div>
   <div class="container v2-footer__mid">
     <p>{{ t.ui.footer_about }}</p>
-    <p class="v2-footer__areas">{{ t.ui.areas_served }}</p>
     <nav class="v2-footer__links" aria-label="{{ t.ui.quick_links }}">
       {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}<a href="{{ link(key) }}">{{ t.nav[key] }}</a>{% endfor %}
     </nav>

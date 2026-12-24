@@ -132,9 +132,7 @@ def page_jsonld(key, t, meta, canonical, L):
         out.append({"@context": "https://schema.org", "@type": "Service", "name": "UNA Environmental Health Check",
                     "serviceType": "Environmental compliance screening", "url": canonical,
                     "provider": {"@type": "ProfessionalService", "name": "UNA Envirotech Sdn. Bhd.", "url": SITE_URL + "/"},
-                    "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}],
-                    "offers": {"@type": "Offer", "priceCurrency": "MYR", "price": "2500",
-                               "description": "Package A1 from RM2,500. A2 from RM4,500. A3 by quotation."}})
+                    "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}]})
     return out
 
 

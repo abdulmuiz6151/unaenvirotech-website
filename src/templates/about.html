@@ -42,15 +42,6 @@
 
 <section class="section section--soft">
   <div class="container">
-    <div class="sec-head"><span class="eyebrow">{{ a.roadmap_eyebrow }}</span><h2>{{ a.roadmap_title|safe }}</h2>{{ underline() }}</div>
-    <div class="roadmap">
-      {% for r in a.roadmap %}<div class="rm reveal"><div class="dot">{{ r[0] }}</div><div><h3>{{ r[1] }}</h3><p>{{ r[2] }}</p></div></div>{% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
     <div class="sec-head"><span class="eyebrow">{{ a.lead_eyebrow }}</span><h2>{{ a.lead_title|safe }}</h2>{{ underline() }}</div>
     <div class="grid g-2">
       {% for l in a.leaders %}

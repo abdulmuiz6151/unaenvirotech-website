@@ -643,3 +643,21 @@ html.pj-lock { overflow: hidden; }
   .bio-modal__body { padding: 24px 22px 28px; }
 }
 .svc-regs .svc-h, .svc-regs h2 { font-size: clamp(1.15rem, 1.8vw, 1.35rem); }
+
+/* Dec 24 2026: public site trimmed (no client/lead per project, summary instead of 4 boxes, no step detail, no footer areas) */
+.pj-modal__facts, .pj-page__box .pj-modal__facts { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.pj-modal__summary { margin: 18px 26px 0; padding: 20px 22px; background: #fff; border: 1px solid #E3EAF1; border-radius: 16px; }
+.pj-modal__summary h3 { font-size: .95rem; text-transform: uppercase; letter-spacing: .3px; color: var(--n1); margin: 0 0 8px; }
+.pj-modal__summary p { margin: 0; font-size: .95rem; line-height: 1.65; color: #2E3A47; }
+@media (max-width: 600px) {
+  .pj-modal__facts, .pj-page__box .pj-modal__facts { grid-template-columns: 1fr 1fr; }
+  .pj-modal__facts div + div { border-top: 0; border-left: 1px solid #DCE8E0; }
+  .pj-modal__summary { margin: 14px 16px 0; padding: 16px 18px; }
+}
+.cj-step { padding-bottom: 14px; }
+.cj .cj-tag { margin-bottom: 0; }
+@media (min-width: 1401px) { .cj-info { grid-template-columns: 1.3fr 1fr; } }
+@media (min-width: 961px) and (max-width: 1400px) { .cj-more { grid-column: auto; } }
+.v2-footer__mid { grid-template-columns: 1fr; gap: 14px; }
+.v2-footer__mid p { max-width: none; }
+.v2-footer__legal p { max-width: none; width: 100%; }

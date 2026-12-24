@@ -86,21 +86,13 @@
 
 {% macro proj_detail(p) -%}
     <div class="pj-modal__facts">
-      <div>{{ icon('users')|safe }}<span><small>{{ t.v2.client }}</small>{{ p.client }}</span></div>
       {% if p.period %}<div>{{ icon('calendar')|safe }}<span><small>{{ t.v2.period }}</small>{{ p.period }}</span></div>{% endif %}
       <div>{{ icon('pin')|safe }}<span><small>{{ t.v2.location }}</small>{{ p.location }}</span></div>
-      <div>{{ icon('award')|safe }}<span><small>{{ t.v2.lead }}</small>Dr. Norhusna Mohamad Nor</span></div>
     </div>
     <div class="pj-modal__gallery" aria-label="{{ t.v2.gallery }}">
       {% for cap in p.photos %}<figure>{{ proj_img(p.code, loop.index, cap) }}<figcaption>{{ cap }}</figcaption></figure>{% endfor %}
     </div>
-    {% if t.v2.detail_lang %}<p class="pj-modal__lang">{{ icon('info')|safe }}{{ t.v2.detail_lang }}</p>{% endif %}
-    <div class="pj-modal__grid">
-      <section><h3><b>1</b>{{ t.v2.need }}</h3><p>{{ p.need }}</p></section>
-      <section><h3><b>2</b>{{ t.v2.scope }}</h3><ul>{% for x in p.scope %}<li>{{ x }}</li>{% endfor %}</ul></section>
-      <section><h3><b>3</b>{{ t.v2.findings }}</h3><ul>{% for x in p.findings %}<li>{{ x }}</li>{% endfor %}</ul></section>
-      <section><h3><b>4</b>{{ t.v2.solutions }}</h3><ul>{% for x in p.solutions %}<li>{{ x }}</li>{% endfor %}</ul></section>
-    </div>
+    <div class="pj-modal__summary"><h3>{{ t.v2.summary }}</h3><p>{{ p.summary_ms if lang == 'ms' and p.summary_ms else p.summary }}</p></div>
     <div class="pj-modal__outcome">{{ icon('target')|safe }}<div><h3>{{ t.v2.outcome }}</h3><p>{{ p.outcome }}</p></div></div>
 {%- endmacro %}
 

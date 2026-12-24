@@ -38,9 +38,12 @@
     "quick_links": "Pautan Pantas",
     "our_solutions": "Penyelesaian Kami",
     "contact": "Hubungi",
-    "pillars": ["Melindungi Alam", "Memperkasa Industri", "Memperbaiki Hari Esok"],
+    "pillars": [
+      "Melindungi Alam",
+      "Memperkasa Industri",
+      "Memperbaiki Hari Esok"
+    ],
     "footer_about": "Syarikat teknologi dan kejuruteraan alam sekitar yang membantu industri meningkatkan pematuhan, mengurangkan kos operasi dan mencapai matlamat kelestarian.",
-    "areas_served": "Berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya), serta pelanggan di seluruh Malaysia.",
     "reg": "No. Syarikat",
     "cta_title_1": "Mari Bina Masa Depan",
     "cta_title_2": "Lebih Hijau",
@@ -50,7 +53,8 @@
   "nav": {
     "home": "Utama",
     "about": "Tentang Kami",
-    "solutions": "Penyelesaian", "products": "Produk",
+    "solutions": "Penyelesaian",
+    "products": "Produk",
     "health_check": "Pemeriksaan Kesihatan",
     "projects": "Projek",
     "contact": "Hubungi"
@@ -65,58 +69,162 @@
     "hero_btn1": "Penyelesaian Kami",
     "hero_btn2": "Hubungi Kami",
     "strip": [
-      ["shield-leaf", "Penyelesaian Lestari"],
-      ["gear", "Kecemerlangan Kejuruteraan"],
-      ["flask", "Inovasi & Teknologi"],
-      ["drop", "Kecekapan Sumber"],
-      ["shield-check", "Pematuhan Peraturan"],
-      ["users", "Komuniti & Alam Sekitar"]
+      [
+        "shield-leaf",
+        "Penyelesaian Lestari"
+      ],
+      [
+        "gear",
+        "Kecemerlangan Kejuruteraan"
+      ],
+      [
+        "flask",
+        "Inovasi & Teknologi"
+      ],
+      [
+        "drop",
+        "Kecekapan Sumber"
+      ],
+      [
+        "shield-check",
+        "Pematuhan Peraturan"
+      ],
+      [
+        "users",
+        "Komuniti & Alam Sekitar"
+      ]
     ],
     "who_eyebrow": "Siapa Kami",
     "who_title": "Penyedia <span class=\"script\">Penyelesaian</span> Teknologi & Kejuruteraan Alam Sekitar",
     "who_text": "UNA Envirotech menyampaikan penyelesaian alam sekitar yang inovatif dan praktikal bagi membantu industri mencapai kecemerlangan alam sekitar, kecekapan operasi dan pertumbuhan lestari. Kami bukan sekadar perunding, dan bukan sekadar pembekal: kami Rakan Teknologi Alam Sekitar anda.",
-    "who_checks": ["Proses Lebih Bersih", "Operasi Lestari", "Pematuhan Alam Sekitar", "Nilai Jangka Panjang", "Kecekapan Kos & Sumber", "Masa Depan Lebih Baik untuk Semua"],
+    "who_checks": [
+      "Proses Lebih Bersih",
+      "Operasi Lestari",
+      "Pematuhan Alam Sekitar",
+      "Nilai Jangka Panjang",
+      "Kecekapan Kos & Sumber",
+      "Masa Depan Lebih Baik untuk Semua"
+    ],
     "who_btn": "Ketahui Lanjut Tentang Kami",
     "who_img_alt": "Kerja makmal alam sekitar dan rawatan air sisa UNA Envirotech",
     "sol_eyebrow": "Penyelesaian Teras Kami",
     "sol_title": "Mengubah Cabaran kepada <span class=\"script\">Penyelesaian Lestari</span>",
     "solutions": [
-      ["drop", "", "Penyelesaian Air & Air Sisa", "Rawatan, penyelesaian masalah, pengoptimuman dan pemulihan sumber."],
-      ["wind", "green", "Kawalan Pencemaran Udara", "Sistem kawalan pelepasan, audit tenaga dan pengoptimuman proses."],
-      ["monitor", "navy", "Pemantauan Alam Sekitar", "Persampelan, penyelarasan analisis makmal dan pemantauan alam sekitar."],
-      ["recycle", "green", "Kelestarian & ESG", "Sokongan ESG, pengurusan sisa dan penyelesaian ekonomi kitaran."],
-      ["gear", "navy", "Perundingan Kejuruteraan", "Nasihat pematuhan, kajian teknikal dan pengurusan projek."],
-      ["bulb", "amber", "Penyelidikan & Teknologi", "Teknologi dan bahan alam sekitar yang inovatif."]
+      [
+        "drop",
+        "",
+        "Penyelesaian Air & Air Sisa",
+        "Rawatan, penyelesaian masalah, pengoptimuman dan pemulihan sumber."
+      ],
+      [
+        "wind",
+        "green",
+        "Kawalan Pencemaran Udara",
+        "Sistem kawalan pelepasan, audit tenaga dan pengoptimuman proses."
+      ],
+      [
+        "monitor",
+        "navy",
+        "Pemantauan Alam Sekitar",
+        "Persampelan, penyelarasan analisis makmal dan pemantauan alam sekitar."
+      ],
+      [
+        "recycle",
+        "green",
+        "Kelestarian & ESG",
+        "Sokongan ESG, pengurusan sisa dan penyelesaian ekonomi kitaran."
+      ],
+      [
+        "gear",
+        "navy",
+        "Perundingan Kejuruteraan",
+        "Nasihat pematuhan, kajian teknikal dan pengurusan projek."
+      ],
+      [
+        "bulb",
+        "amber",
+        "Penyelidikan & Teknologi",
+        "Teknologi dan bahan alam sekitar yang inovatif."
+      ]
     ],
     "values_title": "Asas Kami &ndash; Nilai <span>U.N.A</span>",
     "ehc_eyebrow": "Mula Di Sini",
     "ehc_title": "Adakah Premis Anda <span class=\"hl-green\">Bersedia dari Segi Alam Sekitar?</span>",
     "ehc_text": "Kenal pasti risiko alam sekitar anda sebelum ia menjadi masalah yang lebih besar. Pemeriksaan Kesihatan Alam Sekitar UNA&trade; ialah saringan awal pematuhan dan operasi premis anda merangkumi 6 bidang utama, lengkap dengan laporan dan pelan tindakan mengikut keutamaan.",
-    "ehc_points": ["Penilaian tapak oleh pasukan teknikal kami", "Laporan penemuan & pelan tindakan mengikut keutamaan", "Pembentangan penemuan kepada pasukan anda"],
+    "ehc_points": [
+      "Penilaian tapak oleh pasukan teknikal kami",
+      "Laporan penemuan & pelan tindakan mengikut keutamaan",
+      "Pembentangan penemuan kepada pasukan anda"
+    ],
     "ehc_btn": "Lihat Pakej Pemeriksaan",
     "ind_title": "Industri Yang Kami Layani",
     "ind_text": "Bekerjasama dengan pelbagai industri untuk membina operasi yang lebih bersih, selamat dan lestari.",
     "ind_btn": "Lihat Penyelesaian Kami",
     "industries": [
-      ["factory", "Pembuatan"],
-      ["flask", "Kimia & Petrokimia"],
-      ["palm", "Sawit & Agro"],
-      ["food", "Makanan & Minuman"],
-      ["pill", "Farmaseutikal"],
-      ["building", "Perbandaran & Utiliti"],
-      ["dots", "Industri Lain"]
+      [
+        "factory",
+        "Pembuatan"
+      ],
+      [
+        "flask",
+        "Kimia & Petrokimia"
+      ],
+      [
+        "palm",
+        "Sawit & Agro"
+      ],
+      [
+        "food",
+        "Makanan & Minuman"
+      ],
+      [
+        "pill",
+        "Farmaseutikal"
+      ],
+      [
+        "building",
+        "Perbandaran & Utiliti"
+      ],
+      [
+        "dots",
+        "Industri Lain"
+      ]
     ],
     "why": [
-      ["users", "Pasukan Pakar"],
-      ["handshake", "Penyelesaian Bersepadu"],
-      ["flask", "Teknologi Inovatif"],
-      ["leaf", "Impak Lestari"]
+      [
+        "users",
+        "Pasukan Pakar"
+      ],
+      [
+        "handshake",
+        "Penyelesaian Bersepadu"
+      ],
+      [
+        "flask",
+        "Teknologi Inovatif"
+      ],
+      [
+        "leaf",
+        "Impak Lestari"
+      ]
     ]
   },
   "values": [
-    ["U", "Uncompromised Quality", "Kualiti tanpa kompromi: penyelesaian yang boleh dipercayai dengan profesionalisme dan kecemerlangan teknikal."],
-    ["N", "Nature Driven Innovation", "Inovasi berpaksikan alam: teknologi yang diilhamkan oleh kelestarian dan tanggungjawab alam sekitar."],
-    ["A", "Advancing Sustainability", "Memajukan kelestarian: mewujudkan nilai jangka panjang untuk industri dan komuniti."]
+    [
+      "U",
+      "Uncompromised Quality",
+      "Kualiti tanpa kompromi: penyelesaian yang boleh dipercayai dengan profesionalisme dan kecemerlangan teknikal."
+    ],
+    [
+      "N",
+      "Nature Driven Innovation",
+      "Inovasi berpaksikan alam: teknologi yang diilhamkan oleh kelestarian dan tanggungjawab alam sekitar."
+    ],
+    [
+      "A",
+      "Advancing Sustainability",
+      "Memajukan kelestarian: mewujudkan nilai jangka panjang untuk industri dan komuniti."
+    ]
   ],
   "about": {
     "title": "Tentang Kami | UNA Envirotech Sdn Bhd",
@@ -131,9 +239,18 @@
       "Kami bukan sekadar perunding dan bukan sekadar pembekal. Kami bersama pelanggan dari perbincangan pertama hingga perkongsian jangka panjang."
     ],
     "facts": [
-      ["calendar", "Ditubuhkan 2026"],
-      ["pin", "Kepala Batas, Pulau Pinang"],
-      ["award", "No. Syarikat 202601036775 (1698870-W)"]
+      [
+        "calendar",
+        "Ditubuhkan 2026"
+      ],
+      [
+        "pin",
+        "Kepala Batas, Pulau Pinang"
+      ],
+      [
+        "award",
+        "No. Syarikat 202601036775 (1698870-W)"
+      ]
     ],
     "vm_vision_t": "Visi Kami",
     "vm_vision": "Menjadi syarikat teknologi alam sekitar serantau yang dipercayai, yang mengubah cabaran alam sekitar kepada nilai lestari untuk industri dan komuniti.",
@@ -143,27 +260,114 @@
     "journey_eyebrow": "Cara Kami Bekerja",
     "journey_title": "Dari Perbincangan Pertama ke <span class=\"script\">Perkongsian</span>",
     "journey": [
-      ["Kesedaran", "Sesi Penerokaan Alam Sekitar", "Sesi percuma 30 hingga 60 minit untuk memahami tapak, cabaran dan matlamat anda."],
-      ["Diagnostik", "Pemeriksaan Kesihatan Alam Sekitar&trade;", "Penilaian berstruktur premis anda dengan laporan jelas dan pelan tindakan mengikut keutamaan."],
-      ["Penyelesaian", "Kejuruteraan & Penambahbaikan", "Penyelesaian praktikal dan kos efektif, direka dan dilaksanakan bersama pasukan anda."],
-      ["Perkongsian", "Sokongan Berterusan", "Pemantauan, latihan dan penambahbaikan berterusan seiring pertumbuhan operasi anda."]
-    ],
-    "roadmap_eyebrow": "Hala Tuju Kami",
-    "roadmap_title": "Perjalanan <span class=\"script\">Pertumbuhan</span> Kami",
-    "roadmap": [
-      ["2026", "Permulaan", "Syarikat dilancarkan di Pulau Pinang"],
-      ["2028", "Perunding Dipercayai", "Rakan pilihan pelanggan industri"],
-      ["2030", "Penyedia Bersepadu", "Penyelesaian alam sekitar hujung ke hujung"],
-      ["2033", "Pemilik Teknologi", "Teknologi & produk alam sekitar sendiri"],
-      ["2035", "Pemain Serantau", "Syarikat teknologi lestari serantau"]
+      [
+        "Kesedaran",
+        "Sesi Penerokaan Alam Sekitar",
+        "Sesi percuma 30 hingga 60 minit untuk memahami tapak, cabaran dan matlamat anda."
+      ],
+      [
+        "Diagnostik",
+        "Pemeriksaan Kesihatan Alam Sekitar&trade;",
+        "Penilaian berstruktur premis anda dengan laporan jelas dan pelan tindakan mengikut keutamaan."
+      ],
+      [
+        "Penyelesaian",
+        "Kejuruteraan & Penambahbaikan",
+        "Penyelesaian praktikal dan kos efektif, direka dan dilaksanakan bersama pasukan anda."
+      ],
+      [
+        "Perkongsian",
+        "Sokongan Berterusan",
+        "Pemantauan, latihan dan penambahbaikan berterusan seiring pertumbuhan operasi anda."
+      ]
     ],
     "lead_eyebrow": "Kepimpinan",
     "lead_title": "Kenali <span class=\"script\">Pengarah</span> Kami",
-    "leader_photos": ["leader-muiz-full.webp", "leader-norhusna-full.webp"],
-    "bio": {"open": "Baca profil", "close": "Tutup", "bios": [{"chips": ["MBA (USM)", "Calon PhD (USM)", "Calon CIMA"], "stats": [["~RM200j", "portfolio geran diurus"], ["RM1.5b+", "pelaburan direalisasikan"], ["4,000+", "peluang pekerjaan"]], "paras": ["Mu'iz menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian UNA Envirotech. Beliau membawa lebih 15 tahun pengalaman mengurus program pembiayaan awam, dengan portfolio hampir RM200 juta di bawah dua inisiatif nasional.", "Di Northern Corridor Implementation Authority (NCIA), beliau menerajui program Dana Usahawan NCER bernilai RM95 juta dari 2019 hingga 2025. Program ini membantu merealisasikan lebih RM1.5 bilion pelaburan dan lebih 4,000 peluang pekerjaan di wilayah utara. Sebelum itu, di CREST, beliau mengurus portfolio geran penyelidikan dan pembangunan (R&amp;D) bernilai RM100 juta yang menyokong 165 projek elektrik dan elektronik, menghubungkan universiti, industri dan kerajaan.", "Kerja beliau sentiasa berada di titik pertemuan kerajaan, industri, institusi kewangan dan akademia. Rangkaian ini kini membantu pelanggan UNA bergerak daripada dapatan kepada tindakan praktikal yang dibiayai.", "Mu'iz memiliki MBA dari Universiti Sains Malaysia (USM) dengan kepujian (distinction) dan Ijazah Sarjana Muda Kewangan dari Universiti Tenaga Nasional (UNITEN). Beliau calon PhD Perakaunan di USM dan calon Chartered Institute of Management Accountants (CIMA)."]}, {"chips": ["PhD Kejuruteraan Kimia (USM)", "Jurutera Siswazah BEM", "Ketua, Pusat Pengajian Siswazah, UiTM"], "stats": [["37", "penerbitan"], ["17", "geran penyelidikan"], ["4", "pingat emas antarabangsa"]], "paras": ["Dr. Norhusna menerajui kejuruteraan, pelaksanaan teknikal dan inovasi UNA Envirotech. Beliau jurutera kimia dengan PhD dari Universiti Sains Malaysia (USM) dalam bidang kawalan dan pemantauan pencemaran udara, dan telah lebih 15 tahun menukar hasil penyelidikan kepada penyelesaian praktikal untuk industri. Ini termasuk penyingkiran hidrogen sulfida (H&#8322;S) di loji biogas kilang sawit dan kilang penapisan, rawatan air sisa, serta penangkapan karbon dioksida (CO&#8322;).", "Beliau Pensyarah Kanan Kejuruteraan Kimia di Universiti Teknologi MARA (UiTM) Pulau Pinang, merangkap Ketua Pusat Pengajian Siswazah, dan Jurutera Siswazah Lembaga Jurutera Malaysia (BEM). Beliau terlibat dalam 17 projek penyelidikan bernilai lebih RM1.3 juta, enam daripadanya sebagai ketua penyelidik. Beliau juga pernah menasihati agensi awam, termasuk semakan Pelan Tindakan Bandar Rendah Karbon 2030 Majlis Bandaraya Shah Alam.", "Hasil kerja beliau termasuk 37 penerbitan dengan lebih 1,000 sitasi, empat pingat emas antarabangsa untuk inovasi dan Anugerah Penyelidikan Terbaik UiTM (Platinum). Beliau telah menyelia 13 penyelidik PhD dan Sarjana. Beliau juga memiliki MSc dan BEng (Kepujian) Kejuruteraan Kimia dari Universiti Teknologi PETRONAS (UTP)."]}]},
+    "leader_photos": [
+      "leader-muiz-full.webp",
+      "leader-norhusna-full.webp"
+    ],
+    "bio": {
+      "open": "Baca profil",
+      "close": "Tutup",
+      "bios": [
+        {
+          "chips": [
+            "MBA (USM)",
+            "Calon PhD (USM)",
+            "Calon CIMA"
+          ],
+          "stats": [
+            [
+              "~RM200j",
+              "portfolio geran diurus"
+            ],
+            [
+              "RM1.5b+",
+              "pelaburan direalisasikan"
+            ],
+            [
+              "4,000+",
+              "peluang pekerjaan"
+            ]
+          ],
+          "paras": [
+            "Mu'iz menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian UNA Envirotech. Beliau membawa lebih 15 tahun pengalaman mengurus program pembiayaan awam, dengan portfolio hampir RM200 juta di bawah dua inisiatif nasional.",
+            "Di Northern Corridor Implementation Authority (NCIA), beliau menerajui program Dana Usahawan NCER bernilai RM95 juta dari 2019 hingga 2025. Program ini membantu merealisasikan lebih RM1.5 bilion pelaburan dan lebih 4,000 peluang pekerjaan di wilayah utara. Sebelum itu, di CREST, beliau mengurus portfolio geran penyelidikan dan pembangunan (R&amp;D) bernilai RM100 juta yang menyokong 165 projek elektrik dan elektronik, menghubungkan universiti, industri dan kerajaan.",
+            "Kerja beliau sentiasa berada di titik pertemuan kerajaan, industri, institusi kewangan dan akademia. Rangkaian ini kini membantu pelanggan UNA bergerak daripada dapatan kepada tindakan praktikal yang dibiayai.",
+            "Mu'iz memiliki MBA dari Universiti Sains Malaysia (USM) dengan kepujian (distinction) dan Ijazah Sarjana Muda Kewangan dari Universiti Tenaga Nasional (UNITEN). Beliau calon PhD Perakaunan di USM dan calon Chartered Institute of Management Accountants (CIMA)."
+          ]
+        },
+        {
+          "chips": [
+            "PhD Kejuruteraan Kimia (USM)",
+            "Jurutera Siswazah BEM"
+          ],
+          "stats": [
+            [
+              "37",
+              "penerbitan"
+            ],
+            [
+              "17",
+              "geran penyelidikan"
+            ],
+            [
+              "4",
+              "pingat emas antarabangsa"
+            ]
+          ],
+          "paras": [
+            "Dr. Norhusna menerajui kejuruteraan, pelaksanaan teknikal dan inovasi UNA Envirotech. Beliau jurutera kimia dengan PhD dari Universiti Sains Malaysia (USM) dalam bidang kawalan dan pemantauan pencemaran udara, dan telah lebih 15 tahun menukar hasil penyelidikan kepada penyelesaian praktikal untuk industri. Ini termasuk penyingkiran hidrogen sulfida (H&#8322;S) di loji biogas kilang sawit dan kilang penapisan, rawatan air sisa, serta penangkapan karbon dioksida (CO&#8322;).",
+            "Beliau Pensyarah Kanan Kejuruteraan Kimia di Universiti Teknologi MARA (UiTM) Pulau Pinang, merangkap Ketua Pusat Pengajian Siswazah, dan Jurutera Siswazah Lembaga Jurutera Malaysia (BEM). Beliau terlibat dalam 17 projek penyelidikan bernilai lebih RM1.3 juta, enam daripadanya sebagai ketua penyelidik. Beliau juga pernah menasihati agensi awam, termasuk semakan Pelan Tindakan Bandar Rendah Karbon 2030 Majlis Bandaraya Shah Alam.",
+            "Hasil kerja beliau termasuk 37 penerbitan dengan lebih 1,000 sitasi, empat pingat emas antarabangsa untuk inovasi dan Anugerah Penyelidikan Terbaik UiTM (Platinum). Beliau telah menyelia 13 penyelidik PhD dan Sarjana. Beliau juga memiliki MSc dan BEng (Kepujian) Kejuruteraan Kimia dari Universiti Teknologi PETRONAS (UTP)."
+          ]
+        }
+      ]
+    },
     "leaders": [
-      ["AM", "Abdul Mu'iz Abu Bakar, MBA (USM)", "Pengarah Urusan", "Menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian.", ["MBA (USM), Ijazah Sarjana Muda Kewangan (UNITEN); calon PhD (USM)", "15+ tahun mengurus program dan portfolio geran kerajaan", "Menerajui pemasaran, jualan dan hubungan pelanggan"]],
-      ["NM", "Dr. Norhusna Mohamad Nor, PhD", "Pengarah Teknikal", "Menerajui kejuruteraan, pelaksanaan teknikal dan inovasi.", ["PhD Kejuruteraan Kimia (USM), MSc & BEng Kejuruteraan Kimia (UTP)", "Pensyarah Kanan, UiTM Pulau Pinang; Jurutera Siswazah BEM", "Penyelidikan kawalan pencemaran udara, penyingkiran H&#8322;S, biogas dan karbon teraktif"]]
+      [
+        "AM",
+        "Abdul Mu'iz Abu Bakar, MBA (USM)",
+        "Pengarah Urusan",
+        "Menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian.",
+        [
+          "MBA (USM), Ijazah Sarjana Muda Kewangan (UNITEN); calon PhD (USM)",
+          "15+ tahun mengurus program dan portfolio geran kerajaan",
+          "Menerajui pemasaran, jualan dan hubungan pelanggan"
+        ]
+      ],
+      [
+        "NM",
+        "Dr. Norhusna Mohamad Nor, PhD",
+        "Pengarah Teknikal",
+        "Menerajui kejuruteraan, pelaksanaan teknikal dan inovasi.",
+        [
+          "PhD Kejuruteraan Kimia (USM), MSc & BEng Kejuruteraan Kimia (UTP)",
+          "Pensyarah Kanan, UiTM Pulau Pinang; Jurutera Siswazah BEM",
+          "Penyelidikan kawalan pencemaran udara, penyingkiran H&#8322;S, biogas dan karbon teraktif"
+        ]
+      ]
     ]
   },
   "solutions": {
@@ -172,73 +376,242 @@
     "h1": "Penyelesaian <span>Kami</span>",
     "lead": "Perkhidmatan alam sekitar bersepadu untuk industri, dari pematuhan dan diagnostik hingga kejuruteraan, kelestarian dan pembangunan teknologi.",
     "services": [
-      ["shield-check", "", "Nasihat & Pematuhan Alam Sekitar", "Ketahui kedudukan anda dan langkah seterusnya.", ["<b>Pemeriksaan Kesihatan Alam Sekitar&trade;</b>: saringan awal pematuhan & operasi", "<b>Pelan Penambahbaikan Alam Sekitar</b>: pelan mengikut keutamaan untuk tapak anda", "Semakan dokumentasi pematuhan dan khidmat nasihat"]],
-      ["drop", "navy", "Kejuruteraan Air & Air Sisa", "Pastikan sistem rawatan anda patuh dan cekap.", ["Penyelesaian masalah loji rawatan air sisa (WWTP / IETS)", "Program pengoptimuman WWTP", "Kajian kebolehrawatan dan projek penyelesaian kejuruteraan"]],
-      ["wind", "", "Kawalan Pencemaran Udara & Tenaga", "Kurangkan pelepasan dan pembaziran tenaga.", ["Penilaian sistem kawalan pencemaran udara (APCS)", "Kajian prestasi dandang, tanur dan penyental", "Audit tenaga dan penambahbaikan kecekapan"]],
-      ["recycle", "navy", "Kelestarian & ESG", "Jadikan kelestarian satu kelebihan perniagaan.", ["Pakej Permulaan ESG untuk PKS", "Transformasi kelestarian industri", "Pengurusan sisa dan penyelesaian ekonomi kitaran"]],
-      ["bulb", "", "Penyelidikan, Inovasi & Teknologi", "Merapatkan penyelidikan dan industri.", ["Perkongsian R&D industri", "Pembangunan teknologi: bahan penjerap, bahan karbon, penukaran sisa", "Kajian rintis dan pengkomersialan teknologi"]],
-      ["school", "navy", "Latihan & Pembangunan Kapasiti", "Bina keupayaan alam sekitar dalam pasukan anda.", ["Kesedaran pematuhan alam sekitar", "Asas rawatan air sisa", "Pengenalan ESG; program dalaman korporat"]]
+      [
+        "shield-check",
+        "",
+        "Nasihat & Pematuhan Alam Sekitar",
+        "Ketahui kedudukan anda dan langkah seterusnya.",
+        [
+          "<b>Pemeriksaan Kesihatan Alam Sekitar&trade;</b>: saringan awal pematuhan & operasi",
+          "<b>Pelan Penambahbaikan Alam Sekitar</b>: pelan mengikut keutamaan untuk tapak anda",
+          "Semakan dokumentasi pematuhan dan khidmat nasihat"
+        ]
+      ],
+      [
+        "drop",
+        "navy",
+        "Kejuruteraan Air & Air Sisa",
+        "Pastikan sistem rawatan anda patuh dan cekap.",
+        [
+          "Penyelesaian masalah loji rawatan air sisa (WWTP / IETS)",
+          "Program pengoptimuman WWTP",
+          "Kajian kebolehrawatan dan projek penyelesaian kejuruteraan"
+        ]
+      ],
+      [
+        "wind",
+        "",
+        "Kawalan Pencemaran Udara & Tenaga",
+        "Kurangkan pelepasan dan pembaziran tenaga.",
+        [
+          "Penilaian sistem kawalan pencemaran udara (APCS)",
+          "Kajian prestasi dandang, tanur dan penyental",
+          "Audit tenaga dan penambahbaikan kecekapan"
+        ]
+      ],
+      [
+        "recycle",
+        "navy",
+        "Kelestarian & ESG",
+        "Jadikan kelestarian satu kelebihan perniagaan.",
+        [
+          "Pakej Permulaan ESG untuk PKS",
+          "Transformasi kelestarian industri",
+          "Pengurusan sisa dan penyelesaian ekonomi kitaran"
+        ]
+      ],
+      [
+        "bulb",
+        "",
+        "Penyelidikan, Inovasi & Teknologi",
+        "Merapatkan penyelidikan dan industri.",
+        [
+          "Perkongsian R&D industri",
+          "Pembangunan teknologi: bahan penjerap, bahan karbon, penukaran sisa",
+          "Kajian rintis dan pengkomersialan teknologi"
+        ]
+      ],
+      [
+        "school",
+        "navy",
+        "Latihan & Pembangunan Kapasiti",
+        "Bina keupayaan alam sekitar dalam pasukan anda.",
+        [
+          "Kesedaran pematuhan alam sekitar",
+          "Asas rawatan air sisa",
+          "Pengenalan ESG; program dalaman korporat"
+        ]
+      ]
     ],
     "products_eyebrow": "Produk & Teknologi",
     "products_title": "Produk <span class=\"script\">Alam Sekitar</span>",
     "products_text": "Selain perkhidmatan, kami membekalkan produk alam sekitar yang praktikal untuk tapak industri, dan membangunkan teknologi sendiri hasil penyelidikan.",
     "products_btn": "Lihat Semua Produk",
     "products": [
-      ["box", "Penyerap Industri", "Penyerap minyak dan bahan kimia untuk pengemasan harian dan tindak balas tumpahan."],
-      ["shield-check", "Kit Tumpahan", "Kit tindak balas tumpahan sedia guna untuk bengkel, loji dan gudang."],
-      ["flask", "Bahan Termaju", "Bahan penjerap dan karbon hasil penyelidikan kami, untuk aplikasi rawatan."]
+      [
+        "box",
+        "Penyerap Industri",
+        "Penyerap minyak dan bahan kimia untuk pengemasan harian dan tindak balas tumpahan."
+      ],
+      [
+        "shield-check",
+        "Kit Tumpahan",
+        "Kit tindak balas tumpahan sedia guna untuk bengkel, loji dan gudang."
+      ],
+      [
+        "flask",
+        "Bahan Termaju",
+        "Bahan penjerap dan karbon hasil penyelidikan kami, untuk aplikasi rawatan."
+      ]
     ],
     "sectors_eyebrow": "Sektor Sasaran",
     "sectors_title": "Siapa Yang <span class=\"script\">Kami Bantu</span>",
-    "sectors": ["Semikonduktor & E&E", "Kimia & Petrokimia", "Makanan & Minuman", "Sawit, Biojisim & Agro", "Farmaseutikal & Kesihatan", "Perbandaran & Utiliti", "Pembinaan & Infrastruktur", "Pengurusan Sisa", "PKS", "Agensi Kerajaan", "Universiti & Penyelidikan"]
+    "sectors": [
+      "Semikonduktor & E&E",
+      "Kimia & Petrokimia",
+      "Makanan & Minuman",
+      "Sawit, Biojisim & Agro",
+      "Farmaseutikal & Kesihatan",
+      "Perbandaran & Utiliti",
+      "Pembinaan & Infrastruktur",
+      "Pengurusan Sisa",
+      "PKS",
+      "Agensi Kerajaan",
+      "Universiti & Penyelidikan"
+    ]
   },
   "ehc": {
-    "title": "Pemeriksaan Kesihatan Alam Sekitar UNA | Saringan Pematuhan dari RM2,500 | UNA Envirotech",
-    "description": "Kenal pasti risiko alam sekitar sebelum ia menjadi masalah besar. Pemeriksaan Kesihatan Alam Sekitar UNA: penilaian tapak 6 bidang utama, laporan dalam 5 hari bekerja dan pelan tindakan. Pakej A dari RM2,500, dengan harga perkenalan RM1,500 untuk 10 pelanggan pertama.",
+    "title": "Pemeriksaan Kesihatan Alam Sekitar UNA | Saringan Pematuhan Alam Sekitar | UNA Envirotech",
+    "description": "Kenal pasti risiko alam sekitar sebelum ia menjadi masalah besar. Pemeriksaan Kesihatan Alam Sekitar UNA: penilaian tapak 6 bidang utama, laporan dalam 5 hari bekerja dan pelan tindakan mengikut keutamaan. Pakej A ada tiga tahap, disahkan dalam sebut harga bertulis untuk tapak anda.",
     "h1": "Pemeriksaan Kesihatan <span>Alam Sekitar UNA&trade;</span>",
     "lead": "Kenal pasti risiko alam sekitar anda sebelum ia menjadi masalah yang lebih besar. Penilaian berstruktur dan praktikal ke atas premis anda, dengan laporan jelas dan pelan tindakan mengikut keutamaan.",
-    "offer_from": "dari",
-    "offer_price": "RM1,500",
-    "offer_note": "Harga perkenalan, Pakej A1<br>10 pelanggan pertama sahaja &middot; <u>lihat syarat</u>",
     "btn_book": "Tempah Pemeriksaan",
     "areas_eyebrow": "Apa Yang Kami Nilai",
     "areas_title": "6 Bidang <span class=\"script\">Utama</span>",
     "areas": [
-      ["Pengurusan Alam Sekitar", "Dokumentasi, rekod, permit dan tanggungjawab."],
-      ["Air & Air Sisa", "Efluen, sistem rawatan dan penggunaan air."],
-      ["Kawalan Pencemaran Udara", "Sumber pelepasan dan sistem kawalan."],
-      ["Pengurusan Sisa", "Pengendalian dan penyimpanan sisa terjadual dan sisa am."],
-      ["Kelestarian & ESG", "Penggunaan sumber, tenaga dan kesediaan ESG."],
-      ["Keadaan Tapak", "Pengemasan, saliran, penyimpanan dan risiko tumpahan."]
+      [
+        "Pengurusan Alam Sekitar",
+        "Dokumentasi, rekod, permit dan tanggungjawab."
+      ],
+      [
+        "Air & Air Sisa",
+        "Efluen, sistem rawatan dan penggunaan air."
+      ],
+      [
+        "Kawalan Pencemaran Udara",
+        "Sumber pelepasan dan sistem kawalan."
+      ],
+      [
+        "Pengurusan Sisa",
+        "Pengendalian dan penyimpanan sisa terjadual dan sisa am."
+      ],
+      [
+        "Kelestarian & ESG",
+        "Penggunaan sumber, tenaga dan kesediaan ESG."
+      ],
+      [
+        "Keadaan Tapak",
+        "Pengemasan, saliran, penyimpanan dan risiko tumpahan."
+      ]
     ],
     "pk_eyebrow": "Pakej",
     "pk_title": "Pilih <span class=\"script\">Pakej</span> Yang Sesuai",
     "pk_text": "Setiap pakej boleh diambil secara berasingan. Kebanyakan pelanggan bermula dengan Pakej A, kemudian meneruskan dengan Pakej B atau C berdasarkan penemuan.",
     "packages": [
-      ["Pakej A", "Pemeriksaan Kesihatan Alam Sekitar &ndash; Umum", "Dari RM2,500", "Paling popular", "Saringan awal pematuhan dan operasi bagi kesemua 6 bidang utama, dalam tiga tahap (A1 hingga A3) mengikut tapak anda.", ["Penilaian tapak oleh pasukan teknikal kami", "Laporan penuh dengan ringkasan penemuan & gambar tapak", "Pelan tindakan mengikut keutamaan", "Pembentangan penemuan"]],
-      ["Pakej B", "Pemeriksaan Kesihatan Teknikal", "Sebut harga mengikut skop", "", "Penilaian teknikal mendalam bagi sistem terpilih.", ["IETS & rawatan air sisa", "Sistem kawalan pencemaran udara (APCS)", "Pengurusan sisa terjadual", "Garis dasar ESG & kecekapan sumber", "Semakan dokumentasi pematuhan"]],
-      ["Pakej C", "Tindakan Pembetulan & Penambahbaikan", "Sebut harga atas permintaan", "", "Kami bantu anda menutup jurang dan meningkatkan prestasi.", ["Perancangan tindakan & penambahbaikan proses", "Latihan & pembangunan kapasiti", "Pemantauan alam sekitar", "Kajian teknikal", "Dokumentasi alam sekitar"]]
+      [
+        "Pakej A",
+        "Pemeriksaan Kesihatan Alam Sekitar &ndash; Umum",
+        "Sebut harga ikut tahap",
+        "Paling popular",
+        "Saringan awal pematuhan dan operasi bagi kesemua 6 bidang utama, dalam tiga tahap (A1 hingga A3) mengikut tapak anda.",
+        [
+          "Penilaian tapak oleh pasukan teknikal kami",
+          "Laporan penuh dengan ringkasan penemuan & gambar tapak",
+          "Pelan tindakan mengikut keutamaan",
+          "Pembentangan penemuan"
+        ]
+      ],
+      [
+        "Pakej B",
+        "Pemeriksaan Kesihatan Teknikal",
+        "Sebut harga mengikut skop",
+        "",
+        "Penilaian teknikal mendalam bagi sistem terpilih.",
+        [
+          "IETS & rawatan air sisa",
+          "Sistem kawalan pencemaran udara (APCS)",
+          "Pengurusan sisa terjadual",
+          "Garis dasar ESG & kecekapan sumber",
+          "Semakan dokumentasi pematuhan"
+        ]
+      ],
+      [
+        "Pakej C",
+        "Tindakan Pembetulan & Penambahbaikan",
+        "Sebut harga atas permintaan",
+        "",
+        "Kami bantu anda menutup jurang dan meningkatkan prestasi.",
+        [
+          "Perancangan tindakan & penambahbaikan proses",
+          "Latihan & pembangunan kapasiti",
+          "Pemantauan alam sekitar",
+          "Kajian teknikal",
+          "Dokumentasi alam sekitar"
+        ]
+      ]
     ],
-    "pk_note": "Harga Pakej A bergantung pada tahap (A1 hingga A3). Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang. Setiap pakej adalah berasingan.",
-    "tiers_eyebrow": "Harga Pakej A",
-    "tiers_title": "Tiga Tahap, Harga Yang <span class=\"script\">Jelas</span>",
+    "pk_note": "Tahap Pakej A anda (A1 hingga A3) disahkan dalam sebut harga bertulis. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang. Setiap pakej adalah berasingan.",
+    "tiers_eyebrow": "Tahap Pakej A",
+    "tiers_title": "Tiga Tahap Ikut <span class=\"script\">Tapak Anda</span>",
     "tiers_text": "Tahap ditentukan oleh bilangan titik pemeriksaan dan sistem di tapak anda, bukan bilangan pekerja. Titik air, udara dan sisa dikira bersama, dan kami sahkan tahap anda dalam sebut harga.",
     "tiers": [
-      ["A1", "Asas", "RM2,500", "RM1,500 untuk 10 pelanggan pertama", ["Hingga 5 titik pemeriksaan", "Satu bangunan proses, tiada sistem rawatan efluen atau satu sistem kecil, hingga 2 cerobong", "Kira-kira 3.5 hingga 4 jam di tapak", "Laporan ringkas dan pelan tindakan"]],
-      ["A2", "Standard", "Dari RM4,500", "", ["6 hingga 10 titik pemeriksaan", "Satu tapak dengan satu sistem rawatan efluen dan 3 hingga 5 cerobong", "Kira-kira 5 hingga 6 jam di tapak, 2 orang", "Laporan penuh dan pelan tindakan"]],
-      ["A3", "Komprehensif", "Ikut sebut harga", "", ["11 hingga 20 titik pemeriksaan", "Atau lebih satu sistem rawatan, lebih 5 cerobong, lebih satu bangunan, atau industri berisiko tinggi", "Kira-kira 1.5 hingga 2 hari di tapak, 2 hingga 3 orang", "Laporan penuh ikut kawasan dan pelan tindakan"]]
+      [
+        "A1",
+        "Asas",
+        "",
+        "",
+        [
+          "Hingga 5 titik pemeriksaan",
+          "Satu bangunan proses, tiada sistem rawatan efluen atau satu sistem kecil, hingga 2 cerobong",
+          "Kira-kira 3.5 hingga 4 jam di tapak",
+          "Laporan ringkas dan pelan tindakan"
+        ]
+      ],
+      [
+        "A2",
+        "Standard",
+        "",
+        "",
+        [
+          "6 hingga 10 titik pemeriksaan",
+          "Satu tapak dengan satu sistem rawatan efluen dan 3 hingga 5 cerobong",
+          "Kira-kira 5 hingga 6 jam di tapak, 2 orang",
+          "Laporan penuh dan pelan tindakan"
+        ]
+      ],
+      [
+        "A3",
+        "Komprehensif",
+        "",
+        "",
+        [
+          "11 hingga 20 titik pemeriksaan",
+          "Atau lebih satu sistem rawatan, lebih 5 cerobong, lebih satu bangunan, atau industri berisiko tinggi",
+          "Kira-kira 1.5 hingga 2 hari di tapak, 2 hingga 3 orang",
+          "Laporan penuh ikut kawasan dan pelan tindakan"
+        ]
+      ]
     ],
     "tier_example": "Contoh: kilang makanan dengan Sistem Rawatan Efluen Perindustrian (IETS), satu dandang, stor sisa, stor kimia dan longkang ada 7 titik, jadi ia tahap A2.",
-    "terms_title": "Syarat &amp; terma harga",
-    "terms": ["Harga perkenalan RM1,500 hanya untuk Pakej A1, bagi 10 pelanggan Pemeriksaan Kesihatan UNA yang pertama, satu premis setiap pelanggan. Selepas itu, A1 berharga RM2,500.", "Industri berisiko tinggi seperti penyaduran logam, kimia, farmaseutikal dan kilang sawit dinilai sebagai A3. Harga A3 diberikan melalui sebut harga bertulis, mengikut skop tapak anda.", "Anda nyatakan bilangan titik pemeriksaan dalam borang pra-penilaian kami, dan tahap serta harga disahkan dalam sebut harga bertulis sebelum kerja bermula.", "Jika kami dapati titik pemeriksaan di tapak melebihi tahap anda, ia direkod sebagai variasi dan kami minta kelulusan anda sebelum sebarang caj tambahan.", "Laporan anda diserahkan dalam 5 hari bekerja selepas lawatan tapak.", "Kerja disahkan dengan pesanan perkhidmatan yang ditandatangani dan deposit.", "Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang.", "Pakej B dan C disebut harga secara berasingan, mengikut skop."],
-    "deliv_eyebrow": "Apa Yang Anda Terima",
-    "deliv_title": "Hasil Jelas Yang Boleh <span class=\"script\">Dilaksanakan</span>",
-    "deliverables": [
-      ["file", "Laporan Pemeriksaan (PDF)"],
-      ["list", "Ringkasan Penemuan Eksekutif"],
-      ["camera", "Gambar Tapak"],
-      ["target", "Pelan Tindakan Mengikut Keutamaan"],
-      ["present", "Pembentangan Penemuan"]
+    "terms_title": "Terma &amp; syarat",
+    "terms": [
+      "Tahap (A1 hingga A3) dan harga anda disahkan dalam sebut harga bertulis sebelum kerja bermula, berdasarkan bilangan titik pemeriksaan yang anda nyatakan dalam borang pra-penilaian kami.",
+      "Industri berisiko tinggi seperti penyaduran logam, kimia, farmaseutikal dan kilang sawit dinilai sebagai A3.",
+      "Jika kami dapati titik pemeriksaan di tapak melebihi tahap anda, ia direkod sebagai variasi dan kami minta kelulusan anda sebelum sebarang caj tambahan.",
+      "Laporan anda diserahkan dalam 5 hari bekerja selepas lawatan tapak.",
+      "Kerja disahkan dengan pesanan perkhidmatan yang ditandatangani dan deposit.",
+      "Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang.",
+      "Pakej B dan C disebut harga secara berasingan, mengikut skop."
     ],
     "j_eyebrow": "Perjalanan Pelanggan",
     "j_title": "Cara Ia Berfungsi: <span class=\"script\">8 Langkah Mudah</span>",
@@ -257,38 +630,17 @@
             {
               "icon": "chat",
               "title": "Perhubungan Awal",
-              "sub": "Mari Berbincang",
-              "points": [
-                "Anda hubungi kami (WhatsApp, panggilan, emel atau mesyuarat)",
-                "Kami memahami keperluan anda dan menerangkan skop, proses dan yuran Pakej A",
-                "Menetapkan tarikh cadangan dan langkah seterusnya"
-              ],
-              "out_icon": "users",
-              "out": "Kongsi maklumat asas syarikat anda"
+              "sub": "Mari Berbincang"
             },
             {
               "icon": "file-pen",
               "title": "Sebut Harga & Perjanjian",
-              "sub": "Terma yang Jelas",
-              "points": [
-                "Kami keluarkan sebut harga (Q01) bersama Job Service Order, dengan pengesahan tahap anda (A1 hingga A3)",
-                "Anda menyemak dan mengesahkan skop, tarikh dan terma",
-                "Anda menandatangani perjanjian",
-                "Anda membuat bayaran deposit / mobilisasi (Invois INV01A)"
-              ],
-              "out_icon": "file",
-              "out": "Perjanjian ditandatangani dan bayaran deposit diterima"
+              "sub": "Terma yang Jelas"
             },
             {
               "icon": "clipboard",
               "title": "Pra-Penilaian",
-              "sub": "Bersedia Bersama",
-              "points": [
-                "Kami hantar borang pra-penilaian ringkas (F01) untuk maklumat asas",
-                "Anda mengesahkan pelan lawatan tapak, pegawai terlibat dan dokumen yang perlu disediakan"
-              ],
-              "out_icon": "file",
-              "out": "F01 lengkap dan persediaan lawatan tapak disahkan"
+              "sub": "Bersedia Bersama"
             }
           ]
         },
@@ -300,15 +652,7 @@
             {
               "icon": "helmet",
               "title": "Lawatan Tapak & Pemeriksaan",
-              "sub": "Penilaian di Lokasi",
-              "points": [
-                "Pasukan kami menjalankan lawatan tapak secara berstruktur (setengah hari hingga 2 hari, ikut tahap)",
-                "Pemeriksaan visual, pengukuran lapangan dan temubual",
-                "Penilaian berdasarkan 6 bidang utama (F03 – F08), dengan titik pemeriksaan fizikal ikut tahap",
-                "Rakaman dapatan, gambar dan bukti"
-              ],
-              "out_icon": "factory",
-              "out": "Pemeriksaan tapak selesai"
+              "sub": "Penilaian di Lokasi"
             }
           ]
         },
@@ -320,42 +664,17 @@
             {
               "icon": "file-chart",
               "title": "Penyediaan Laporan",
-              "sub": "Menukar Dapatan kepada Maklumat",
-              "points": [
-                "Kami menganalisis semua dapatan dan menyediakan:",
-                [
-                  "Laporan (R01): ringkas untuk A1, penuh untuk A2 dan A3",
-                  "Ringkasan Eksekutif (R02)"
-                ],
-                "Cadangan keutamaan disusun dengan jelas berdasarkan risiko, keperluan pematuhan dan amalan terbaik",
-                "Semakan dan kelulusan teknikal sebelum laporan dikeluarkan"
-              ],
-              "out_icon": "file",
-              "out": "R01 & R02 disemak dan diluluskan"
+              "sub": "Menukar Dapatan kepada Maklumat"
             },
             {
               "icon": "users",
               "title": "Pembentangan Dapatan",
-              "sub": "Bincang & Rancang Tindakan",
-              "points": [
-                "Kami membentangkan dapatan utama kepada pasukan anda (di tapak atau atas talian)",
-                "Perbincangan tentang implikasi, menjawab soalan dan bersetuju dengan hala tuju seterusnya",
-                "Mengenal pasti peluang penambahbaikan dan keperluan tambahan (cth. Pakej B atau C, jika perlu)"
-              ],
-              "out_icon": "present",
-              "out": "Pembentangan teknikal akhir (P01)"
+              "sub": "Bincang & Rancang Tindakan"
             },
             {
               "icon": "file-check",
               "title": "Penyerahan Akhir & Pengesahan",
-              "sub": "Melengkapkan Proses",
-              "points": [
-                "Anda menerima laporan akhir (R01 & R02)",
-                "Anda menandatangani Borang Penyiapan Perkhidmatan (SCF01) sebagai pengesahan siap dan terima",
-                "Anda membuat bayaran akhir (Invois INV01B)"
-              ],
-              "out_icon": "check",
-              "out": "SCF01 ditandatangani dan bayaran akhir diterima"
+              "sub": "Melengkapkan Proses"
             }
           ]
         },
@@ -367,14 +686,7 @@
             {
               "icon": "leaf",
               "title": "Sokongan Berterusan",
-              "sub": "Selepas Laporan",
-              "points": [
-                "Kami sentiasa bersedia menyokong perjalanan penambahbaikan anda",
-                "Penilaian lanjut (Pakej B / C) jika diperlukan",
-                "Perkhidmatan rundingan, pemantauan dan sokongan pematuhan"
-              ],
-              "out_icon": "leaf",
-              "out": "Perkongsian jangka panjang untuk operasi lebih lestari"
+              "sub": "Selepas Laporan"
             }
           ]
         }
@@ -414,19 +726,6 @@
           "semua industri"
         ]
       ],
-      "del_title": "Dokumen / Output Yang Diterima",
-      "deliverables": [
-        "Job Service Order (Q01) – salinan ditandatangani",
-        "Rekod penilaian berkaitan (F03 – F08), jika dipersetujui",
-        "Laporan Environmental Health Check (R01)",
-        "Ringkasan Eksekutif Environmental Health Snapshot (R02)",
-        "Pembentangan Teknikal Akhir (P01)",
-        "Borang Penyiapan Perkhidmatan (SCF01) – salinan ditandatangani",
-        "Rekod gambar dan bukti pemeriksaan (dalam laporan)",
-        "Senarai dapatan dan cadangan penambahbaikan",
-        "Pelan tindakan yang jelas untuk rujukan anda",
-        "Sokongan nasihat selepas penyerahan laporan (jika diperlukan)"
-      ],
       "more_title": "Lebih Daripada<br>Pematuhan",
       "more_text": "Kami bersama anda membina persekitaran yang lebih bersih, lebih selamat dan lebih lestari.",
       "values": [
@@ -458,11 +757,26 @@
     },
     "faq_title": "Soalan <span class=\"script\">Lazim</span>",
     "faq": [
-      ["Untuk siapa Pemeriksaan Kesihatan ini?", "Kilang, loji dan premis komersial yang mahukan gambaran jelas tentang pematuhan dan prestasi alam sekitar mereka, termasuk pembuatan, kimia, sawit, makanan & minuman, farmaseutikal, utiliti, pembinaan dan pengurusan sisa."],
-      ["Bagaimana harga Pakej A ditentukan?", "Mengikut tahap anda. A1 untuk hingga 5 titik pemeriksaan, A2 untuk 6 hingga 10 dan A3 untuk 11 hingga 20 atau tapak berisiko tinggi. Ceritakan tentang tapak anda dan kami akan sahkan tahap serta harga dalam sebut harga bertulis."],
-      ["Adakah ini audit rasmi?", "Tidak. Ia saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan lebih awal. Jika perlu, kami akan mencadangkan kerja teknikal lanjut atau proses peraturan yang berkaitan."],
-      ["Adakah anda melayani tapak di luar Pulau Pinang?", "Ya. Kami berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya), serta di seluruh Malaysia. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang."],
-      ["Bolehkah saya terus ke Pakej B atau C?", "Boleh. Setiap pakej adalah berasingan. Jika anda sudah tahu sistem mana yang perlu diberi perhatian, kami boleh terus menskop Pakej B atau C."]
+      [
+        "Untuk siapa Pemeriksaan Kesihatan ini?",
+        "Kilang, loji dan premis komersial yang mahukan gambaran jelas tentang pematuhan dan prestasi alam sekitar mereka, termasuk pembuatan, kimia, sawit, makanan & minuman, farmaseutikal, utiliti, pembinaan dan pengurusan sisa."
+      ],
+      [
+        "Bagaimana harga Pakej A ditentukan?",
+        "Mengikut tahap anda. A1 untuk hingga 5 titik pemeriksaan, A2 untuk 6 hingga 10 dan A3 untuk 11 hingga 20 atau tapak berisiko tinggi. Ceritakan tentang tapak anda dan kami akan sahkan tahap serta harga dalam sebut harga bertulis."
+      ],
+      [
+        "Adakah ini audit rasmi?",
+        "Tidak. Ia saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan lebih awal. Jika perlu, kami akan mencadangkan kerja teknikal lanjut atau proses peraturan yang berkaitan."
+      ],
+      [
+        "Adakah anda melayani tapak di luar Pulau Pinang?",
+        "Ya. Kami berkhidmat di Pulau Pinang, Kedah, Perlis, Perak dan Lembah Klang (Kuala Lumpur, Selangor, Putrajaya), serta di seluruh Malaysia. Caj perjalanan tambahan dikenakan bagi tapak di luar Pulau Pinang."
+      ],
+      [
+        "Bolehkah saya terus ke Pakej B atau C?",
+        "Boleh. Setiap pakej adalah berasingan. Jika anda sudah tahu sistem mana yang perlu diberi perhatian, kami boleh terus menskop Pakej B atau C."
+      ]
     ]
   },
   "projects": {
@@ -470,32 +784,170 @@
     "description": "Rekod prestasi teknikal pasukan UNA Envirotech: rawatan air sisa dan larut resap, sisa dan ekonomi kitaran, kecekapan tenaga dan kawalan pencemaran udara, serta penyelidikan teknologi alam sekitar.",
     "h1": "Projek & <span>Rekod Prestasi</span>",
     "lead": "Kerja terpilih yang diterajui pasukan teknikal kami, merangkumi air sisa industri, sisa dan ekonomi kitaran, kecekapan tenaga, kawalan pencemaran udara dan penyelidikan teknologi alam sekitar.",
-    "notice": "UNA Envirotech ditubuhkan pada 2026. Projek di bawah dilaksanakan oleh pasukan teknikal kami (diketuai Pengarah Teknikal kami) sebelum syarikat ditubuhkan, kebanyakannya melalui kerjasama universiti-industri bersama UiTM. Ia menunjukkan kepakaran yang pasukan kami bawa kepada setiap pelanggan.",
-    "stats": [
-      ["9", "Projek teknikal"],
-      ["4", "Bidang kepakaran"],
-      ["4", "Negeri di Malaysia"],
-      ["2020", "Rekod prestasi sejak"]
-    ],
-    "client_label": "Pelanggan",
     "cats": [
-      ["recycle", "Sisa & Ekonomi Kitaran", "Menukar aliran sisa kepada nilai dan merancang bandar rendah karbon.", [
-        ["P01", "Pengkomposan Bersama EFB Sawit & POME", "Graphite Signature Sdn Bhd / HK Gua Musang Sdn Bhd", ["2021&ndash;2022", "Gua Musang, Kelantan"], "Pencirian kompos, penilaian bau dan penambahbaikan operasi bagi kemudahan pengkomposan bersama tandan kosong sawit dan POME.", ["Pencirian kualiti kompos", "Penilaian bau", "Cadangan penambahbaikan operasi"]],
-        ["P02", "Semakan Pelan Tindakan Bandar Rendah Karbon Shah Alam 2017&ndash;2030", "Majlis Bandaraya Shah Alam (MBSA)", ["2020&ndash;2021", "Shah Alam, Selangor"], "Semakan Teras Strategik 3: Pengurusan Sisa Hijau dalam pelan tindakan rendah karbon bandar.", ["Cadangan 4 tunjang strategik", "Kerangka KPI pengurusan sisa hijau", "Input perancangan iklim & ESG"]]
-      ]],
-      ["drop", "Air Sisa Industri & Larut Resap", "Kajian kebolehrawatan dan pengoptimuman bagi air sisa yang sukar dirawat.", [
-        ["P03", "Air Sisa Berminyak: Pemisahan Emulsi & Kajian Kebolehrawatan", "Pelanggan industri (dirahsiakan)", ["2023", "Makmal UiTM"], "Ujian pemisahan emulsi minyak-air dan kebolehrawatan untuk mengenal pasti kaedah rawatan yang praktikal.", ["Ujian pemecahan & pemisahan emulsi", "Penilaian kebolehrawatan", "Cadangan rawatan"]],
-        ["P08", "Loji Rawatan Larut Resap: Penilaian Pengentalan", "Graphite Signature / Tapak Pelupusan Papan", ["2022", "Perak"], "Penilaian prestasi pengentalan bagi rawatan larut resap tapak pelupusan.", ["Penyingkiran warna, kekeruhan dan TSS", "Penilaian pengapungan udara terlarut (DAF)", "Pengoptimuman dos bahan kimia"]],
-        ["P09", "Pengoptimuman Air Sisa Industri Makanan", "Mudim Zakaria Food Industries Sdn Bhd", ["2023", "Kedah"], "Pengoptimuman rawatan air sisa bagi pemprosesan sos cili dan kicap.", ["Pengoptimuman pengentalan & pengelompokan", "Langkah penggilapan karbon teraktif tempurung sawit", "Kualiti efluen yang lebih baik"]]
-      ]],
-      ["zap", "Kecekapan Tenaga & Kawalan Pencemaran Udara", "Mengukur prestasi serta mengurangkan pelepasan dan pembaziran tenaga.", [
-        ["P05", "Prestasi Dandang Biojisim, Kecekapan Tenaga & Pelepasan Habuk", "LNL Timber Sdn Bhd", ["2022", "Kedah"], "Penilaian prestasi dandang dan pelepasan habuk bagi dandang berbahan api biojisim.", ["Kecekapan dandang 82.93% (langsung) / 78.66% (tidak langsung)", "Penilaian pelepasan habuk", "Cadangan penambahbaikan kecekapan"]],
-        ["P07", "Audit Tenaga: Tanur Naga & Penyental Basah", "Wan Li Pottery", ["2023", "Gopeng, Perak"], "Audit tenaga bagi tanur naga tradisional dan sistem penyental basahnya.", ["Imbangan dan kehilangan tenaga", "Semakan prestasi penyental basah", "Peluang penjimatan tenaga"]]
-      ]],
-      ["flask", "Penyelidikan & Pembangunan Teknologi Alam Sekitar", "Membangunkan bahan baharu untuk rawatan udara dan gas yang lebih bersih.", [
-        ["P04", "Karbon Teraktif Tempurung Sawit Diubah Suai N/Cu (Bantuan Gelombang Mikro) untuk Penyingkiran H&#8322;S", "Rakan industri (sulit)", ["2020&ndash;2023", "Penyelidikan & pembangunan"], "Pembangunan karbon teraktif tempurung sawit yang diubah suai untuk penyingkiran hidrogen sulfida, termasuk penilaian semula penjerap terpakai.", ["Kapasiti penjerapan H&#8322;S sehingga 94.72 mg/g", "Pengubahsuaian berbantu gelombang mikro", "Penilaian semula penjerap terpakai"]],
-        ["P06", "Karbon Teraktif Tempurung Sawit Diubah Suai N & Ni untuk Penyingkiran H&#8322;S Suhu Rendah", "Skim Geran Penyelidikan Fundamental (FRGS)", ["Geran penyelidikan", "Malaysia"], "Penyelidikan karbon teraktif diubah suai nitrogen dan nikel untuk penyingkiran H&#8322;S pada suhu rendah.", ["Penjerapan H&#8322;S suhu rendah", "Pencirian bahan", "Asas untuk produk penjerap masa depan"]]
-      ]]
+      [
+        "recycle",
+        "Sisa & Ekonomi Kitaran",
+        "Menukar aliran sisa kepada nilai dan merancang bandar rendah karbon.",
+        [
+          [
+            "P01",
+            "Pengkomposan Bersama EFB Sawit & POME",
+            "Graphite Signature Sdn Bhd / HK Gua Musang Sdn Bhd",
+            [
+              "2021&ndash;2022",
+              "Gua Musang, Kelantan"
+            ],
+            "Pencirian kompos, penilaian bau dan penambahbaikan operasi bagi kemudahan pengkomposan bersama tandan kosong sawit dan POME.",
+            [
+              "Pencirian kualiti kompos",
+              "Penilaian bau",
+              "Cadangan penambahbaikan operasi"
+            ]
+          ],
+          [
+            "P02",
+            "Semakan Pelan Tindakan Bandar Rendah Karbon Shah Alam 2017&ndash;2030",
+            "Majlis Bandaraya Shah Alam (MBSA)",
+            [
+              "2020&ndash;2021",
+              "Shah Alam, Selangor"
+            ],
+            "Semakan Teras Strategik 3: Pengurusan Sisa Hijau dalam pelan tindakan rendah karbon bandar.",
+            [
+              "Cadangan 4 tunjang strategik",
+              "Kerangka KPI pengurusan sisa hijau",
+              "Input perancangan iklim & ESG"
+            ]
+          ]
+        ]
+      ],
+      [
+        "drop",
+        "Air Sisa Industri & Larut Resap",
+        "Kajian kebolehrawatan dan pengoptimuman bagi air sisa yang sukar dirawat.",
+        [
+          [
+            "P03",
+            "Air Sisa Berminyak: Pemisahan Emulsi & Kajian Kebolehrawatan",
+            "Pelanggan industri (dirahsiakan)",
+            [
+              "2023",
+              "Makmal UiTM"
+            ],
+            "Ujian pemisahan emulsi minyak-air dan kebolehrawatan untuk mengenal pasti kaedah rawatan yang praktikal.",
+            [
+              "Ujian pemecahan & pemisahan emulsi",
+              "Penilaian kebolehrawatan",
+              "Cadangan rawatan"
+            ]
+          ],
+          [
+            "P08",
+            "Loji Rawatan Larut Resap: Penilaian Pengentalan",
+            "Graphite Signature / Tapak Pelupusan Papan",
+            [
+              "2022",
+              "Perak"
+            ],
+            "Penilaian prestasi pengentalan bagi rawatan larut resap tapak pelupusan.",
+            [
+              "Penyingkiran warna, kekeruhan dan TSS",
+              "Penilaian pengapungan udara terlarut (DAF)",
+              "Pengoptimuman dos bahan kimia"
+            ]
+          ],
+          [
+            "P09",
+            "Pengoptimuman Air Sisa Industri Makanan",
+            "Mudim Zakaria Food Industries Sdn Bhd",
+            [
+              "2023",
+              "Kedah"
+            ],
+            "Pengoptimuman rawatan air sisa bagi pemprosesan sos cili dan kicap.",
+            [
+              "Pengoptimuman pengentalan & pengelompokan",
+              "Langkah penggilapan karbon teraktif tempurung sawit",
+              "Kualiti efluen yang lebih baik"
+            ]
+          ]
+        ]
+      ],
+      [
+        "zap",
+        "Kecekapan Tenaga & Kawalan Pencemaran Udara",
+        "Mengukur prestasi serta mengurangkan pelepasan dan pembaziran tenaga.",
+        [
+          [
+            "P05",
+            "Prestasi Dandang Biojisim, Kecekapan Tenaga & Pelepasan Habuk",
+            "LNL Timber Sdn Bhd",
+            [
+              "2022",
+              "Kedah"
+            ],
+            "Penilaian prestasi dandang dan pelepasan habuk bagi dandang berbahan api biojisim.",
+            [
+              "Kecekapan dandang 82.93% (langsung) / 78.66% (tidak langsung)",
+              "Penilaian pelepasan habuk",
+              "Cadangan penambahbaikan kecekapan"
+            ]
+          ],
+          [
+            "P07",
+            "Audit Tenaga: Tanur Naga & Penyental Basah",
+            "Wan Li Pottery",
+            [
+              "2023",
+              "Gopeng, Perak"
+            ],
+            "Audit tenaga bagi tanur naga tradisional dan sistem penyental basahnya.",
+            [
+              "Imbangan dan kehilangan tenaga",
+              "Semakan prestasi penyental basah",
+              "Peluang penjimatan tenaga"
+            ]
+          ]
+        ]
+      ],
+      [
+        "flask",
+        "Penyelidikan & Pembangunan Teknologi Alam Sekitar",
+        "Membangunkan bahan baharu untuk rawatan udara dan gas yang lebih bersih.",
+        [
+          [
+            "P04",
+            "Karbon Teraktif Tempurung Sawit Diubah Suai N/Cu (Bantuan Gelombang Mikro) untuk Penyingkiran H&#8322;S",
+            "Rakan industri (sulit)",
+            [
+              "2020&ndash;2023",
+              "Penyelidikan & pembangunan"
+            ],
+            "Pembangunan karbon teraktif tempurung sawit yang diubah suai untuk penyingkiran hidrogen sulfida, termasuk penilaian semula penjerap terpakai.",
+            [
+              "Kapasiti penjerapan H&#8322;S sehingga 94.72 mg/g",
+              "Pengubahsuaian berbantu gelombang mikro",
+              "Penilaian semula penjerap terpakai"
+            ]
+          ],
+          [
+            "P06",
+            "Karbon Teraktif Tempurung Sawit Diubah Suai N & Ni untuk Penyingkiran H&#8322;S Suhu Rendah",
+            "Skim Geran Penyelidikan Fundamental (FRGS)",
+            [
+              "Geran penyelidikan",
+              "Malaysia"
+            ],
+            "Penyelidikan karbon teraktif diubah suai nitrogen dan nikel untuk penyingkiran H&#8322;S pada suhu rendah.",
+            [
+              "Penjerapan H&#8322;S suhu rendah",
+              "Pencirian bahan",
+              "Asas untuk produk penjerap masa depan"
+            ]
+          ]
+        ]
+      ]
     ]
   },
   "products": {
@@ -876,7 +1328,18 @@
     "f_phone": "Telefon",
     "f_email": "E-mel",
     "f_interest": "Saya berminat dengan",
-    "f_interests": ["Pemeriksaan Kesihatan Alam Sekitar (Pakej A)", "Pemeriksaan Kesihatan Teknikal (Pakej B)", "Tindakan Pembetulan & Penambahbaikan (Pakej C)", "Air & Air Sisa", "Kawalan Pencemaran Udara & Tenaga", "Kelestarian & ESG", "Latihan", "Produk & Bekalan (Sebut Harga)", "Sesi Penerokaan Alam Sekitar Percuma", "Lain-lain"],
+    "f_interests": [
+      "Pemeriksaan Kesihatan Alam Sekitar (Pakej A)",
+      "Pemeriksaan Kesihatan Teknikal (Pakej B)",
+      "Tindakan Pembetulan & Penambahbaikan (Pakej C)",
+      "Air & Air Sisa",
+      "Kawalan Pencemaran Udara & Tenaga",
+      "Kelestarian & ESG",
+      "Latihan",
+      "Produk & Bekalan (Sebut Harga)",
+      "Sesi Penerokaan Alam Sekitar Percuma",
+      "Lain-lain"
+    ],
     "f_message": "Mesej",
     "form_text_saved": "Isi borang dan hantar kepada kami melalui WhatsApp atau e-mel. Kami juga menyimpan salinan supaya kami boleh membuat susulan jika mesej anda tidak sampai.",
     "f_consent": "Dengan menghantar borang ini, anda bersetuju UNA boleh menggunakan butiran anda untuk menjawab pertanyaan anda, seperti yang diterangkan dalam",
@@ -893,11 +1356,28 @@
     "description": "Semakan kendiri percuma 2 minit untuk kilang dan loji di Malaysia: 10 soalan tentang permit, efluen, pelepasan, sisa terjadual, bahan kimia dan ESG, dengan skor kesediaan segera.",
     "h1": "Semakan Kendiri <span>Kesediaan Alam Sekitar</span>",
     "lead": "10 soalan ringkas, kira-kira 2 minit. Dapatkan skor segera dan lihat bahagian premis anda yang mungkin perlu perhatian.",
-    "opts": ["Ya", "Tidak pasti", "Tidak"],
+    "opts": [
+      "Ya",
+      "Tidak pasti",
+      "Tidak"
+    ],
     "btn": "Lihat keputusan saya",
     "incomplete": "Sila jawab kesemua 10 soalan.",
     "result_label": "Skor kesediaan anda",
-    "bands": [["Risiko lebih tinggi", "Beberapa perkara asas mungkin belum ada. Pemeriksaan Kesihatan boleh tunjukkan apa yang perlu dibaiki dahulu sebelum menjadi masalah."], ["Ada sedikit jurang", "Anda sudah ada asas, dengan beberapa bahagian yang perlu perhatian."], ["Asas yang baik", "Perkara asas anda nampak lengkap. Pemeriksaan Kesihatan boleh mengesahkannya dan mencari penjimatan."]],
+    "bands": [
+      [
+        "Risiko lebih tinggi",
+        "Beberapa perkara asas mungkin belum ada. Pemeriksaan Kesihatan boleh tunjukkan apa yang perlu dibaiki dahulu sebelum menjadi masalah."
+      ],
+      [
+        "Ada sedikit jurang",
+        "Anda sudah ada asas, dengan beberapa bahagian yang perlu perhatian."
+      ],
+      [
+        "Asas yang baik",
+        "Perkara asas anda nampak lengkap. Pemeriksaan Kesihatan boleh mengesahkannya dan mencari penjimatan."
+      ]
+    ],
     "gaps_title": "Bahagian untuk diberi perhatian",
     "no_gaps": "Tiada jurang daripada jawapan anda.",
     "lead_title": "Dapatkan keputusan anda dan Sesi Penerokaan percuma",
@@ -909,7 +1389,48 @@
     "score_word": "Skor",
     "disclaimer": "Semakan kendiri ini hanya indikatif, berdasarkan jawapan anda sendiri. Ia bukan audit dan tidak mengesahkan pematuhan. Lihat",
     "cta_hc": "Lihat Pakej Pemeriksaan Kesihatan",
-    "questions": [["Pengurusan Alam Sekitar", "Adakah anda mempunyai senarai terkini permit, lesen dan kelulusan alam sekitar yang terpakai bagi premis anda?"], ["Pengurusan Alam Sekitar", "Adakah seorang yang dinamakan bertanggungjawab atas hal alam sekitar, dengan kakitangan terlatih atau bertauliah jika dikehendaki undang-undang?"], ["Air & Air Sisa", "Jika anda melepaskan efluen perindustrian, adakah ia dirawat dan diuji secara berkala mengikut had pelepasan yang terpakai?"], ["Pengurusan Alam Sekitar", "Adakah rekod pemantauan anda (efluen, pelepasan, sisa) lengkap dan mudah dicari jika pegawai memintanya?"], ["Kawalan Pencemaran Udara", "Jika anda ada dandang, generator, scrubber atau cerobong, adakah pelepasannya dikawal dan diperiksa secara berkala?"], ["Pengurusan Sisa", "Adakah sisa terjadual dilabel, disimpan di tempat simpanan yang betul dan dihantar kepada kontraktor berlesen, dengan rekod disimpan?"], ["Keadaan Tapak", "Adakah bahan kimia disimpan dengan bendung (secondary containment), dan kit tumpahan berada berdekatan?"], ["Keadaan Tapak", "Adakah longkang permukaan anda berasingan daripada air sisa proses dan bebas daripada kesan minyak atau bahan kimia?"], ["Pengurusan Alam Sekitar", "Adakah premis anda tidak menerima sebarang notis, kompaun atau aduan berkaitan alam sekitar dalam 2 tahun lepas?"], ["Kelestarian & ESG", "Adakah anda menjejak penggunaan tenaga, air atau pelepasan karbon untuk laporan ESG atau pelanggan?"]]
+    "questions": [
+      [
+        "Pengurusan Alam Sekitar",
+        "Adakah anda mempunyai senarai terkini permit, lesen dan kelulusan alam sekitar yang terpakai bagi premis anda?"
+      ],
+      [
+        "Pengurusan Alam Sekitar",
+        "Adakah seorang yang dinamakan bertanggungjawab atas hal alam sekitar, dengan kakitangan terlatih atau bertauliah jika dikehendaki undang-undang?"
+      ],
+      [
+        "Air & Air Sisa",
+        "Jika anda melepaskan efluen perindustrian, adakah ia dirawat dan diuji secara berkala mengikut had pelepasan yang terpakai?"
+      ],
+      [
+        "Pengurusan Alam Sekitar",
+        "Adakah rekod pemantauan anda (efluen, pelepasan, sisa) lengkap dan mudah dicari jika pegawai memintanya?"
+      ],
+      [
+        "Kawalan Pencemaran Udara",
+        "Jika anda ada dandang, generator, scrubber atau cerobong, adakah pelepasannya dikawal dan diperiksa secara berkala?"
+      ],
+      [
+        "Pengurusan Sisa",
+        "Adakah sisa terjadual dilabel, disimpan di tempat simpanan yang betul dan dihantar kepada kontraktor berlesen, dengan rekod disimpan?"
+      ],
+      [
+        "Keadaan Tapak",
+        "Adakah bahan kimia disimpan dengan bendung (secondary containment), dan kit tumpahan berada berdekatan?"
+      ],
+      [
+        "Keadaan Tapak",
+        "Adakah longkang permukaan anda berasingan daripada air sisa proses dan bebas daripada kesan minyak atau bahan kimia?"
+      ],
+      [
+        "Pengurusan Alam Sekitar",
+        "Adakah premis anda tidak menerima sebarang notis, kompaun atau aduan berkaitan alam sekitar dalam 2 tahun lepas?"
+      ],
+      [
+        "Kelestarian & ESG",
+        "Adakah anda menjejak penggunaan tenaga, air atau pelepasan karbon untuk laporan ESG atau pelanggan?"
+      ]
+    ]
   },
   "privacy": {
     "title": "Notis Privasi | UNA Envirotech",
@@ -922,14 +1443,14 @@
     "title": "Terma Penggunaan | UNA Envirotech",
     "description": "Terma penggunaan laman web UNA Envirotech Sdn Bhd, termasuk harta intelek, penggunaan yang dibenarkan dan undang-undang yang mentadbir.",
     "h1": "Terma <span>Penggunaan</span>",
-    "body": "<p>Terma Penggunaan ini terpakai bagi penggunaan www.unaenvirotech.com (\"laman web\") yang dikendalikan oleh UNA Envirotech Sdn. Bhd. (\"UNA\", \"kami\"). Dengan menggunakan laman web ini, anda bersetuju dengan terma ini. Jika anda tidak bersetuju, sila jangan gunakan laman web ini.</p>\n<h2>1. Maklumat sahaja</h2>\n<p>Laman web ini memberi maklumat umum tentang UNA serta perkhidmatan dan produk kami. Tiada apa-apa di laman web ini merupakan tawaran atau sebut harga yang mengikat. Harga yang dipaparkan adalah indikatif; skop, harga dan terma sebarang kerja hanya disahkan dalam sebut harga bertulis dan pesanan perkhidmatan yang ditandatangani kedua-dua pihak. Terma harga khusus bagi Pemeriksaan Kesihatan Alam Sekitar UNA dinyatakan di halaman Pemeriksaan Kesihatan.</p>\n<h2>2. Harta intelek</h2>\n<p>Melainkan dinyatakan sebaliknya, kandungan laman web ini, termasuk teks, grafik, logo UNA dan nama \"UNA Envirotech\" serta \"UNA Environmental Health Check\", adalah milik UNA. Anda boleh melihat dan mencetak halaman untuk rujukan sendiri. Anda tidak boleh menyalin, mengubah, menerbitkan semula atau menggunakan kandungan, logo atau nama kami untuk tujuan komersial tanpa kebenaran bertulis kami. Sesetengah gambar produk digunakan di bawah lesen terbuka dari Wikimedia Commons; pengarang dan lesennya dikreditkan bersama setiap gambar.</p>\n<h2>3. Penggunaan yang dibenarkan</h2>\n<p>Anda bersetuju untuk tidak menyalahgunakan laman web ini, termasuk cuba mendapatkan akses tanpa kebenaran kepadanya atau kepada Portal Staf, mengganggu operasinya, atau menggunakannya untuk menghantar kandungan yang menyalahi undang-undang atau mengelirukan.</p>\n<h2>4. Pautan ke laman web lain</h2>\n<p>Laman web ini mungkin mengandungi pautan ke laman web pihak lain. Kami tidak bertanggungjawab atas kandungan, ketersediaan atau amalan privasi laman web tersebut.</p>\n<h2>5. Liabiliti</h2>\n<p>Penggunaan laman web ini juga tertakluk kepada <a href=\"../disclaimer/\">Penafian</a> kami. Setakat yang dibenarkan undang-undang, UNA tidak bertanggungjawab atas sebarang kerugian akibat penggunaan atau pergantungan anda pada laman web ini.</p>\n<h2>6. Privasi</h2>\n<p>Cara kami mengendalikan data peribadi diterangkan dalam <a href=\"../privacy/\">Notis Privasi</a> kami.</p>\n<h2>7. Perubahan</h2>\n<p>Kami boleh mengemas kini terma ini pada bila-bila masa. Versi di halaman ini terpakai mulai tarikh yang dinyatakan di atas.</p>\n<h2>8. Undang-undang yang mentadbir</h2>\n<p>Terma ini ditadbir oleh undang-undang Malaysia, dan mahkamah Malaysia mempunyai bidang kuasa ke atas sebarang pertikaian.</p>\n<h2>9. Hubungi</h2>\n<p>Pertanyaan tentang terma ini: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
+    "body": "<p>Terma Penggunaan ini terpakai bagi penggunaan www.unaenvirotech.com (\"laman web\") yang dikendalikan oleh UNA Envirotech Sdn. Bhd. (\"UNA\", \"kami\"). Dengan menggunakan laman web ini, anda bersetuju dengan terma ini. Jika anda tidak bersetuju, sila jangan gunakan laman web ini.</p>\n<h2>1. Maklumat sahaja</h2>\n<p>Laman web ini memberi maklumat umum tentang UNA serta perkhidmatan dan produk kami. Tiada apa-apa di laman web ini merupakan tawaran atau sebut harga yang mengikat. Skop, harga dan terma sebarang kerja hanya disahkan dalam sebut harga bertulis dan pesanan perkhidmatan yang ditandatangani kedua-dua pihak. Terma bagi Pemeriksaan Kesihatan Alam Sekitar UNA dinyatakan di halaman Pemeriksaan Kesihatan.</p>\n<h2>2. Harta intelek</h2>\n<p>Melainkan dinyatakan sebaliknya, kandungan laman web ini, termasuk teks, grafik, logo UNA dan nama \"UNA Envirotech\" serta \"UNA Environmental Health Check\", adalah milik UNA. Anda boleh melihat dan mencetak halaman untuk rujukan sendiri. Anda tidak boleh menyalin, mengubah, menerbitkan semula atau menggunakan kandungan, logo atau nama kami untuk tujuan komersial tanpa kebenaran bertulis kami. Sesetengah gambar produk digunakan di bawah lesen terbuka dari Wikimedia Commons; pengarang dan lesennya dikreditkan bersama setiap gambar.</p>\n<h2>3. Penggunaan yang dibenarkan</h2>\n<p>Anda bersetuju untuk tidak menyalahgunakan laman web ini, termasuk cuba mendapatkan akses tanpa kebenaran kepadanya atau kepada Portal Staf, mengganggu operasinya, atau menggunakannya untuk menghantar kandungan yang menyalahi undang-undang atau mengelirukan.</p>\n<h2>4. Pautan ke laman web lain</h2>\n<p>Laman web ini mungkin mengandungi pautan ke laman web pihak lain. Kami tidak bertanggungjawab atas kandungan, ketersediaan atau amalan privasi laman web tersebut.</p>\n<h2>5. Liabiliti</h2>\n<p>Penggunaan laman web ini juga tertakluk kepada <a href=\"../disclaimer/\">Penafian</a> kami. Setakat yang dibenarkan undang-undang, UNA tidak bertanggungjawab atas sebarang kerugian akibat penggunaan atau pergantungan anda pada laman web ini.</p>\n<h2>6. Privasi</h2>\n<p>Cara kami mengendalikan data peribadi diterangkan dalam <a href=\"../privacy/\">Notis Privasi</a> kami.</p>\n<h2>7. Perubahan</h2>\n<p>Kami boleh mengemas kini terma ini pada bila-bila masa. Versi di halaman ini terpakai mulai tarikh yang dinyatakan di atas.</p>\n<h2>8. Undang-undang yang mentadbir</h2>\n<p>Terma ini ditadbir oleh undang-undang Malaysia, dan mahkamah Malaysia mempunyai bidang kuasa ke atas sebarang pertikaian.</p>\n<h2>9. Hubungi</h2>\n<p>Pertanyaan tentang terma ini: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
     "updated": "22 Disember 2026"
   },
   "disclaimer": {
     "title": "Penafian | UNA Envirotech",
     "description": "Penafian laman web UNA Envirotech: maklumat umum sahaja, skop Pemeriksaan Kesihatan Alam Sekitar, produk, projek dan had liabiliti.",
     "h1": "<span>Penafian</span>",
-    "body": "<p>Maklumat di www.unaenvirotech.com disediakan oleh UNA Envirotech Sdn. Bhd. (\"UNA\") sebagai maklumat umum sahaja.</p>\n<h2>1. Bukan nasihat profesional</h2>\n<p>Kandungan laman web ini bukan nasihat kejuruteraan, undang-undang, peraturan atau nasihat profesional lain bagi tapak anda secara khusus. Sila hubungi kami atau profesional yang berkelayakan sebelum bertindak berdasarkannya.</p>\n<h2>2. Pemeriksaan Kesihatan Alam Sekitar UNA</h2>\n<p>Pemeriksaan Kesihatan Alam Sekitar UNA ialah saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan alam sekitar. Ia bukan audit atau pemeriksaan rasmi oleh Jabatan Alam Sekitar (JAS) atau mana-mana pihak berkuasa, tidak mengesahkan pematuhan, dan tidak menggantikan sebarang laporan berkanun, Penilaian Kesan kepada Alam Sekeliling (EIA), atau reka bentuk dan pengesahan Jurutera Profesional yang mungkin dikehendaki undang-undang.</p>\n<h2>3. Peraturan berubah</h2>\n<p>Undang-undang, piawaian dan garis panduan alam sekitar berubah dari semasa ke semasa. Walaupun kami berusaha memastikan laman web ini tepat dan terkini, sila sahkan keperluan semasa dengan pihak berkuasa berkaitan.</p>\n<h2>4. Produk</h2>\n<p>Penerangan dan spesifikasi produk berdasarkan maklumat daripada pengilang dan pembekal dan boleh berubah tanpa notis. Gambar adalah ilustrasi dan mungkin tidak menunjukkan produk sebenar yang dibekalkan. Ketersediaan, spesifikasi dan harga disahkan dalam sebut harga kami.</p>\n<h2>5. Projek dan rekod prestasi</h2>\n<p>Projek yang dipaparkan di laman web ini dijalankan oleh ahli pasukan teknikal kami sebelum UNA ditubuhkan, terutamanya melalui kerjasama universiti-industri dengan Universiti Teknologi MARA (UiTM). Hasil bergantung pada keadaan tapak dan mungkin berbeza bagi tapak lain.</p>\n<h2>6. Tiada jaminan dan had liabiliti</h2>\n<p>Laman web ini disediakan \"seadanya\". Kami tidak menjamin bahawa ia lengkap, bebas ralat atau sentiasa tersedia. Setakat yang dibenarkan undang-undang, UNA tidak bertanggungjawab atas sebarang kerugian langsung atau tidak langsung akibat penggunaan atau pergantungan pada maklumat di laman web ini atau mana-mana laman web yang dipautkan.</p>\n<h2>7. Hak cipta</h2>\n<p>&copy; UNA Envirotech Sdn. Bhd. Hak cipta terpelihara. Lihat <a href=\"../terms/\">Terma Penggunaan</a> kami tentang cara kandungan kami boleh digunakan.</p>\n<h2>8. Hubungi</h2>\n<p>Pertanyaan tentang penafian ini: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
+    "body": "<p>Maklumat di www.unaenvirotech.com disediakan oleh UNA Envirotech Sdn. Bhd. (\"UNA\") sebagai maklumat umum sahaja.</p>\n<h2>1. Bukan nasihat profesional</h2>\n<p>Kandungan laman web ini bukan nasihat kejuruteraan, undang-undang, peraturan atau nasihat profesional lain bagi tapak anda secara khusus. Sila hubungi kami atau profesional yang berkelayakan sebelum bertindak berdasarkannya.</p>\n<h2>2. Pemeriksaan Kesihatan Alam Sekitar UNA</h2>\n<p>Pemeriksaan Kesihatan Alam Sekitar UNA ialah saringan awal untuk membantu anda mengenal pasti risiko dan keutamaan alam sekitar. Ia bukan audit atau pemeriksaan rasmi oleh Jabatan Alam Sekitar (JAS) atau mana-mana pihak berkuasa, tidak mengesahkan pematuhan, dan tidak menggantikan sebarang laporan berkanun, Penilaian Kesan kepada Alam Sekeliling (EIA), atau reka bentuk dan pengesahan Jurutera Profesional yang mungkin dikehendaki undang-undang.</p>\n<h2>3. Peraturan berubah</h2>\n<p>Undang-undang, piawaian dan garis panduan alam sekitar berubah dari semasa ke semasa. Walaupun kami berusaha memastikan laman web ini tepat dan terkini, sila sahkan keperluan semasa dengan pihak berkuasa berkaitan.</p>\n<h2>4. Produk</h2>\n<p>Penerangan dan spesifikasi produk berdasarkan maklumat daripada pengilang dan pembekal dan boleh berubah tanpa notis. Gambar adalah ilustrasi dan mungkin tidak menunjukkan produk sebenar yang dibekalkan. Ketersediaan, spesifikasi dan harga disahkan dalam sebut harga kami.</p>\n<h2>5. Projek dan rekod prestasi</h2>\n<p>Projek yang dipaparkan di laman web ini dijalankan oleh ahli pasukan teknikal kami. Hasil bergantung pada keadaan tapak dan mungkin berbeza bagi tapak lain.</p>\n<h2>6. Tiada jaminan dan had liabiliti</h2>\n<p>Laman web ini disediakan \"seadanya\". Kami tidak menjamin bahawa ia lengkap, bebas ralat atau sentiasa tersedia. Setakat yang dibenarkan undang-undang, UNA tidak bertanggungjawab atas sebarang kerugian langsung atau tidak langsung akibat penggunaan atau pergantungan pada maklumat di laman web ini atau mana-mana laman web yang dipautkan.</p>\n<h2>7. Hak cipta</h2>\n<p>&copy; UNA Envirotech Sdn. Bhd. Hak cipta terpelihara. Lihat <a href=\"../terms/\">Terma Penggunaan</a> kami tentang cara kandungan kami boleh digunakan.</p>\n<h2>8. Hubungi</h2>\n<p>Pertanyaan tentang penafian ini: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a>.</p>",
     "updated": "22 Disember 2026"
   },
   "notfound": {
@@ -948,16 +1469,9 @@
     "proj_text": "Projek teknikal yang diketuai pasukan kami dalam air sisa, pengurusan sisa, tenaga dan penyelidikan alam sekitar. Klik projek untuk melihat butirannya.",
     "proj_all": "Lihat semua projek",
     "proj_view": "Lihat projek",
-    "proj_note": "UNA Envirotech diperbadankan pada 2026. Projek-projek ini dilaksanakan oleh pasukan teknikal kami, diketuai Pengarah Teknikal kami, sebelum syarikat ditubuhkan, kebanyakannya melalui kerjasama universiti-industri dengan UiTM.",
     "all": "Semua",
-    "client": "Klien / Rakan Kerjasama",
     "period": "Tempoh",
     "location": "Lokasi",
-    "lead": "Ketua Teknikal",
-    "need": "Keperluan Projek",
-    "scope": "Skop Kerja",
-    "findings": "Penemuan Utama",
-    "solutions": "Cadangan",
     "outcome": "Hasil Utama Projek",
     "close": "Tutup",
     "prev": "Projek sebelumnya",
@@ -968,6 +1482,7 @@
     "page_link": "Buka halaman projek",
     "back": "Semua projek",
     "meta_suffix": "Projek UNA Envirotech",
-    "detail_lang": "Butiran teknikal projek dipaparkan dalam Bahasa Inggeris."
+    "detail_lang": "Butiran teknikal projek dipaparkan dalam Bahasa Inggeris.",
+    "summary": "Ringkasan Projek"
   }
 }

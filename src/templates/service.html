@@ -38,7 +38,6 @@
 <section class="v2-proj v2-proj--page" data-cta="svc_projects">
   <div class="container">
     <div class="sec-head"><h2>{{ u.related }}</h2>{{ underline() }}</div>
-    <p class="pj-note">{{ icon('info')|safe }}<span>{{ t.v2.proj_note }}</span></p>
     <div class="pj-grid" data-pj-group>{% for it in items %}{{ proj_card(it) }}{% endfor %}</div>
   </div>
   {{ proj_modals(items) }}
