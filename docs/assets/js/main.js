@@ -399,3 +399,56 @@
     });
   });
 })();
+
+// "Add to Home Screen" pop-up (phones and tablets only). Android/Chrome: the browser's own install prompt.
+// iPhone/iPad: iOS has no install prompt, so the pop-up shows the Share > Add to Home Screen steps.
+// Hidden when the site is already opened from the home screen; "Not now" hides it for 30 days.
+(function () {
+  var box = document.getElementById('a2hs');
+  if (!box) return;
+  var KEY = 'una_a2hs_hide_until';
+  var DAYS = 30;
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  var deferred = null;
+  var shown = false;
+  function hiddenUntil() { try { return +localStorage.getItem(KEY) || 0; } catch (e) { return 0; } }
+  function hideFor(days) { try { localStorage.setItem(KEY, String(Date.now() + days * 864e5)); } catch (e) {} }
+  function track(n) { if (window.unaTrack) window.unaTrack(n); }
+
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function () { hideFor(3650); box.hidden = true; track('a2hs_installed'); });
+
+  if (standalone || (!isIOS && !isAndroid) || Date.now() < hiddenUntil()) return;
+
+  var installBtn = box.querySelector('[data-a2hs-install]');
+  function mode(m) {
+    box.querySelectorAll('[data-a2hs-mode]').forEach(function (p) { p.hidden = p.getAttribute('data-a2hs-mode') !== m; });
+    if (m !== 'native') installBtn.hidden = true;
+    box.querySelector('[data-a2hs-close].btn').textContent = m === 'native' ? box.getAttribute('data-later') : box.getAttribute('data-ok');
+  }
+  function show() {
+    if (shown) return;
+    var cookie = document.getElementById('cookie-banner');
+    if (cookie && !cookie.hidden) { setTimeout(show, 3000); return; } // wait until the cookie notice is answered
+    if (deferred) mode('native'); else mode(isIOS ? 'ios' : 'android');
+    shown = true; box.hidden = false; track('a2hs_shown');
+  }
+  box.setAttribute('data-later', box.querySelector('[data-a2hs-close].btn').textContent);
+  box.setAttribute('data-ok', box.getAttribute('data-ok-label') || 'OK');
+  installBtn.addEventListener('click', function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function (r) {
+      track(r && r.outcome === 'accepted' ? 'a2hs_accepted' : 'a2hs_declined');
+      if (!r || r.outcome !== 'accepted') hideFor(DAYS);
+    });
+    deferred = null; box.hidden = true;
+  });
+  box.querySelectorAll('[data-a2hs-close]').forEach(function (b) {
+    b.addEventListener('click', function () { hideFor(DAYS); box.hidden = true; track('a2hs_dismissed'); });
+  });
+  setTimeout(show, 8000);
+})();

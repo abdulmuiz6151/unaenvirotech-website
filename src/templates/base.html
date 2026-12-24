@@ -18,6 +18,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ root }}favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="{{ root }}assets/img/apple-touch-icon.png">
+<link rel="manifest" href="{{ root }}manifest.webmanifest">
+<meta name="application-name" content="unaenvirotech.com">
+<meta name="apple-mobile-web-app-title" content="unaenvirotech.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -122,6 +125,20 @@
   </div>
 </div>
 {% endif %}
+<div class="a2hs" id="a2hs" role="dialog" aria-labelledby="a2hs-title" data-ok-label="{{ t.ui.a2hs_ok }}" hidden>
+  <img class="a2hs__icon" src="{{ root }}assets/img/apple-touch-icon.png" alt="" width="52" height="52">
+  <div class="a2hs__body">
+    <p class="a2hs__title" id="a2hs-title">{{ t.ui.a2hs_title }}</p>
+    <p class="a2hs__text" data-a2hs-mode="native">{{ t.ui.a2hs_text }}</p>
+    <p class="a2hs__text" data-a2hs-mode="ios" hidden>{{ t.ui.a2hs_ios|safe }}</p>
+    <p class="a2hs__text" data-a2hs-mode="android" hidden>{{ t.ui.a2hs_android|safe }}</p>
+    <div class="a2hs__actions">
+      <button type="button" class="btn btn--green" data-a2hs-install>{{ t.ui.a2hs_install }}</button>
+      <button type="button" class="btn btn--outline" data-a2hs-close>{{ t.ui.a2hs_later }}</button>
+    </div>
+  </div>
+  <button type="button" class="a2hs__x" data-a2hs-close aria-label="{{ t.ui.a2hs_close }}">&times;</button>
+</div>
 <script src="{{ root }}assets/js/main.js?v={{ version }}" defer></script>
 </body>
 </html>

@@ -698,3 +698,20 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
   .pkgs { grid-template-rows: auto 1fr; }
   .pkgs .pkg { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
 }
+
+/* ---------- Add to Home Screen pop-up ---------- */
+.a2hs { position: fixed; left: 12px; right: 12px; bottom: 16px; z-index: 71; max-width: 460px; margin: 0 auto;
+  background: #fff; border-radius: 18px; box-shadow: 0 14px 40px rgba(8,44,99,.28); padding: 16px 44px 16px 16px;
+  display: flex; gap: 14px; align-items: flex-start; font-size: .9rem; color: #3a4450; animation: a2hs-in .35s ease-out; }
+.a2hs[hidden], .a2hs [hidden] { display: none !important; }
+.a2hs__icon { width: 52px; height: 52px; border-radius: 12px; border: 1px solid #e3e8ee; flex-shrink: 0; }
+.a2hs__body { flex: 1; }
+.a2hs__title { margin: 0 0 4px; font-weight: 700; color: var(--navy-deep); line-height: 1.3; }
+.a2hs__text { margin: 0 0 12px; line-height: 1.45; }
+.a2hs__share { width: 18px; height: 18px; vertical-align: -3px; color: #0A7AFF; }
+.a2hs__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.a2hs__actions .btn { padding: 9px 18px; }
+.a2hs__x { position: absolute; top: 6px; right: 8px; width: 34px; height: 34px; border: 0; background: none;
+  font-size: 1.6rem; line-height: 1; color: #8a96a3; cursor: pointer; }
+@keyframes a2hs-in { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (max-width: 560px) { .a2hs { bottom: 86px; } }

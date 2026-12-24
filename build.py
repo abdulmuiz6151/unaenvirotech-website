@@ -181,7 +181,7 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    for f in ["favicon.png", "favicon.ico"]:
+    for f in ["favicon.png", "favicon.ico", "manifest.webmanifest"]:
         shutil.copy(ROOT / f, OUT / f)
 
     env = Environment(loader=FileSystemLoader(ROOT / "src" / "templates"),
