@@ -60,8 +60,8 @@
     "contact": "Contact"
   },
   "home": {
-    "title": "Environmental Consultant in Penang & Northern Malaysia | UNA Envirotech",
-    "description": "UNA Envirotech Sdn Bhd is an environmental consultancy and engineering company in Kepala Batas, Penang, serving factories in Penang, Kedah, Perlis, Perak and the Klang Valley: wastewater and IETS, air pollution control, scheduled waste, DOE compliance, ESG and the UNA Environmental Health Check.",
+    "title": "Environmental Consultant in Penang | UNA Envirotech",
+    "description": "Environmental consultant in Penang for factories in Northern Malaysia and Klang Valley: IETS, air pollution control, scheduled waste, DOE compliance and ESG.",
     "hero_h1_a": "Innovating Green",
     "hero_h1_b": "Solution",
     "hero_sub": "Environmental Solutions for a <b class=\"hl-blue\">Cleaner</b>, <b class=\"hl-green\">Greener</b> Future",
@@ -371,8 +371,8 @@
     ]
   },
   "solutions": {
-    "title": "Our Solutions | Environmental, Wastewater, ESG & Engineering | UNA Envirotech",
-    "description": "Environmental advisory and DOE compliance, industrial wastewater and IETS engineering, air pollution control, sustainability and ESG, R&D and training for factories in Penang, Kedah, Perlis, Perak, the Klang Valley and across Malaysia.",
+    "title": "Environmental, Wastewater & ESG Solutions | UNA Envirotech",
+    "description": "DOE compliance advice, wastewater and IETS engineering, air pollution control, ESG, R&D and training for factories in Northern Malaysia and the Klang Valley.",
     "h1": "Our <span>Solutions</span>",
     "lead": "Integrated environmental services for industry, from compliance and diagnostics to engineering, sustainability and technology development.",
     "services": [
@@ -481,8 +481,8 @@
     ]
   },
   "ehc": {
-    "title": "UNA Environmental Health Check | Environmental Compliance Screening | UNA Envirotech",
-    "description": "Know your environmental risks before they become bigger problems. UNA Environmental Health Check: site assessment of 6 key areas, report in 5 working days and a prioritised action plan. Package A comes in three levels, confirmed in a written quotation for your site.",
+    "title": "Environmental Health Check for Factories | UNA Envirotech",
+    "description": "Site assessment of 6 key environmental areas, a report in 5 working days and a prioritised action plan. Know your compliance risks before they grow.",
     "h1": "UNA Environmental <span>Health Check&trade;</span>",
     "lead": "Know your environmental risks before they become bigger problems. A structured, practical assessment of your premises, with a clear report and a prioritised action plan.",
     "btn_book": "Book a Health Check",
@@ -781,7 +781,7 @@
   },
   "projects": {
     "title": "Projects & Track Record | UNA Envirotech",
-    "description": "Technical track record of the UNA Envirotech team: wastewater and leachate treatment, waste and circular economy, energy efficiency and air pollution control, and environmental technology research.",
+    "description": "Technical track record of the UNA Envirotech team: wastewater and leachate treatment, circular economy, energy efficiency, air pollution control and research.",
     "h1": "Projects & <span>Track Record</span>",
     "lead": "Selected work led by our technical team, covering industrial wastewater, waste and circular economy, energy efficiency, air pollution control and environmental technology research.",
     "cats": [
@@ -951,8 +951,8 @@
     ]
   },
   "products": {
-    "title": "Industrial Products & Supplies | Water Treatment Chemicals, Activated Carbon, Spill Kits | UNA Envirotech",
-    "description": "Water and wastewater treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits for factories in Northern Malaysia. Request a quotation from UNA Envirotech.",
+    "title": "Water Treatment Chemicals & Supplies | UNA Envirotech",
+    "description": "Water treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits for factories in Northern Malaysia. Request a quotation.",
     "h1": "Products & <span>Supplies</span>",
     "lead": "Consumables that keep your treatment systems running and your site compliant, recommended by the same team that assesses your site.",
     "crumb": "Products",
@@ -1312,8 +1312,8 @@
     }
   },
   "contact": {
-    "title": "Contact Us | UNA Envirotech Sdn Bhd, Kepala Batas, Penang",
-    "description": "Contact UNA Envirotech Sdn Bhd in Kepala Batas, Penang. We serve Penang, Kedah, Perlis, Perak and the Klang Valley (Kuala Lumpur, Selangor, Putrajaya). Call 04-518 4947, WhatsApp 011-1211 8547 or email info@unaenvirotech.com.",
+    "title": "Contact UNA Envirotech | Kepala Batas, Penang",
+    "description": "Contact UNA Envirotech in Kepala Batas, Penang. We serve Penang, Kedah, Perlis, Perak and the Klang Valley. WhatsApp 011-1211 8547 or call 04-518 4947.",
     "h1": "Contact <span>Us</span>",
     "lead": "Tell us about your site and your challenges. We will get back to you as soon as possible.",
     "info_title": "Get in Touch",
@@ -1353,7 +1353,7 @@
   "self_check": {
     "crumb": "Self-Check",
     "title": "Environmental Readiness Self-Check | UNA Envirotech",
-    "description": "Free 2-minute self-check for Malaysian factories and plants: 10 questions on permits, effluent, emissions, scheduled waste, chemicals and ESG, with an instant readiness score.",
+    "description": "Free 2-minute self-check for Malaysian factories: 10 questions on permits, effluent, emissions, scheduled waste, chemicals and ESG, with an instant score.",
     "h1": "Environmental Readiness <span>Self-Check</span>",
     "lead": "10 quick questions, about 2 minutes. Get an instant score and see where your premises may need attention.",
     "opts": [

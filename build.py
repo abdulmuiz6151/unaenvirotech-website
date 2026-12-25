@@ -115,6 +115,9 @@ def page_jsonld(key, t, meta, canonical, L):
             crumbs.append({"@type": "ListItem", "position": 2, "name": t["nav"][parent], "item": home + PAGES[parent][1]})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": meta["title"].split(" | ")[0], "item": canonical})
         out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+    if key == "home":
+        out.append({"@context": "https://schema.org", "@type": "WebSite", "name": "UNA Envirotech",
+                    "alternateName": ["UNA Envirotech Sdn. Bhd.", "UNA"], "url": home, "inLanguage": L["hreflang"]})
     if key.startswith("svc_"):
         c = SERVICES["pages"][key[4:]][L["code"]]
         out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
