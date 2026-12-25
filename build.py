@@ -162,7 +162,9 @@ def org_jsonld():
             "addressCountry": "MY",
         },
         "areaServed": [{"@type": "State", "name": n} for n in AREAS] + [{"@type": "Country", "name": "Malaysia"}],
-        "contactPoint": [{"@type": "ContactPoint", "telephone": COMPANY["mobile_e164"], "contactType": "sales",
+        "contactPoint": [{"@type": "ContactPoint", "telephone": COMPANY["tel_e164"], "contactType": "customer service",
+                          "areaServed": "MY", "availableLanguage": ["en", "ms"]},
+                         {"@type": "ContactPoint", "telephone": COMPANY["mobile_e164"], "contactType": "sales",
                           "areaServed": "MY", "availableLanguage": ["en", "ms"]}],
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Environmental services", "itemListElement": [
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in [
