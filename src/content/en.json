@@ -57,7 +57,8 @@
     "products": "Products",
     "health_check": "Health Check",
     "projects": "Projects",
-    "contact": "Contact"
+    "contact": "Contact",
+    "articles": "Articles"
   },
   "home": {
     "title": "Environmental Consultant in Penang | UNA Envirotech",
@@ -1484,5 +1485,27 @@
     "meta_suffix": "UNA Envirotech Projects",
     "detail_lang": "",
     "summary": "Project Summary"
+  },
+  "articles": {
+    "title": "Articles & News on Environmental Compliance | UNA Envirotech",
+    "description": "Practical articles, news and events on scheduled waste, industrial wastewater and IETS, DOE compliance and water treatment for Malaysian factories.",
+    "h1": "Insights & News",
+    "lead": "Practical guides on environmental compliance for Malaysian factories, plus news and events from UNA Envirotech.",
+    "filter_label": "Filter articles",
+    "filter_type": "Type",
+    "filter_topic": "Topic",
+    "all": "All",
+    "read_more": "Read article",
+    "empty": "Nothing here yet. New posts are coming soon.",
+    "photo": "Photo",
+    "cta_title": "Need help with this at your factory?",
+    "cta_text": "Talk to our team on WhatsApp or book a free discovery session.",
+    "cta_wa": "WhatsApp Us Now",
+    "wa_text": "Hi UNA Envirotech, I read your article:",
+    "share": "Share this article",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "back": "All articles",
+    "note": "This article is general information, not legal advice. Check the latest Department of Environment (DOE) requirements for your premises."
   }
 }

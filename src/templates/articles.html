@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "_macros.html" import page_hero with context %}
+{% set a = t.articles %}
+{% block main %}
+{{ page_hero(a.h1, a.lead, t.nav.articles, 'ph-lab') }}
+<section class="art-hub">
+  <div class="container art-hub__wrap">
+    <aside class="art-side" aria-label="{{ a.filter_label }}">
+      <p class="art-side__h">{{ a.filter_type }}</p>
+      <div class="art-tabs" role="toolbar">
+        <button type="button" class="active" data-art-filter="all" aria-pressed="true">{{ icon('list')|safe }}{{ a.all }} <span>{{ arts['items']|length }}</span></button>
+        {% for k in ['article','news','event'] %}{% set tg = arts.tags[k] %}<button type="button" data-art-filter="{{ k }}" aria-pressed="false">{{ icon(tg[0])|safe }}{{ tg[1] if lang == 'en' else tg[2] }} <span>{{ arts['items']|selectattr('type','equalto',k)|list|length }}</span></button>{% endfor %}
+      </div>
+      <p class="art-side__h">{{ a.filter_topic }}</p>
+      <div class="art-tabs art-tabs--topic" role="toolbar">
+        {% for k, tg in arts.tags.items() if k not in ['article','news','event'] %}{% set n = arts.counts.get(k, 0) %}{% if n %}<button type="button" data-art-filter="{{ k }}" aria-pressed="false">{{ icon(tg[0])|safe }}{{ tg[1] if lang == 'en' else tg[2] }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+      </div>
+    </aside>
+    <div class="art-grid">
+      {% for it in arts['items'] %}{% set c = it[lang] %}{% set tg = arts.tags[it.type] %}
+      <a class="art-card reveal" href="{{ link('art_' ~ it.slug) }}" data-tags="{{ it.type }} {{ it.tags|join(' ') }}">
+        <span class="art-card__img"><img src="{{ root }}assets/img/{{ it.cover }}.webp" alt="{{ c.title }}" loading="lazy"><span class="art-card__type">{{ icon(tg[0])|safe }}{{ tg[1] if lang == 'en' else tg[2] }}</span></span>
+        <span class="art-card__body">
+          <span class="art-card__date">{{ icon('calendar')|safe }}<time datetime="{{ it.date }}">{{ fmt_date(it.date) }}</time></span>
+          <span class="art-card__title">{{ c.title }}</span>
+          <span class="art-card__desc">{{ c.description }}</span>
+          <span class="art-card__tags">{% for k in it.tags %}<i>{{ arts.tags[k][1] if lang == 'en' else arts.tags[k][2] }}</i>{% endfor %}</span>
+          <span class="art-card__more">{{ a.read_more }} {{ icon('arrow')|safe }}</span>
+        </span>
+      </a>{% endfor %}
+      <p class="art-empty" hidden>{{ a.empty }}</p>
+    </div>
+  </div>
+</section>
+<script>
+(function(){var bs=document.querySelectorAll('[data-art-filter]'),cs=document.querySelectorAll('.art-card'),em=document.querySelector('.art-empty');
+bs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-art-filter'),n=0;
+bs.forEach(function(x){var on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on);});
+cs.forEach(function(c){var show=f==='all'||(' '+c.getAttribute('data-tags')+' ').indexOf(' '+f+' ')>-1;c.hidden=!show;if(show)n++;});
+em.hidden=n>0;});});})();
+</script>
+{% endblock %}

@@ -59,6 +59,19 @@ PROJECTS = json.loads((ROOT / "src" / "content" / "projects.json").read_text(enc
 for _p in PROJECTS:
     PAGES["proj_" + _p["code"]] = ("project_detail.html", "projects/%s-%s/" % (_p["code"], _slug(_p["title"])), "projects")
 
+# Articles, news and events (src/content/articles.json), e.g. articles/scheduled-waste-codes-storage-records/
+ARTICLES = json.loads((ROOT / "src" / "content" / "articles.json").read_text(encoding="utf-8"))
+ARTICLES["items"].sort(key=lambda x: x["date"], reverse=True)
+ARTICLES["counts"] = {}
+for _a in ARTICLES["items"]:
+    for _k in [_a["type"]] + _a["tags"]:
+        ARTICLES["counts"][_k] = ARTICLES["counts"].get(_k, 0) + 1
+PAGES["articles"] = ("articles.html", "articles/", "articles")
+for _a in ARTICLES["items"]:
+    PAGES["art_" + _a["slug"]] = ("article.html", "articles/%s/" % _a["slug"], "articles")
+CREDITS = {x["f"]: x for v in json.loads((ROOT / "src" / "content" / "product_images.json").read_text(encoding="utf-8")).values() for x in v}
+MONTHS = {"en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), "ms": "Jan Feb Mac Apr Mei Jun Jul Ogo Sep Okt Nov Dis".split()}
+
 # Service landing pages (SEO and ads), content in src/content/services.json
 SERVICES = json.loads((ROOT / "src" / "content" / "services.json").read_text(encoding="utf-8"))
 for _k, _v in SERVICES["pages"].items():
@@ -110,14 +123,24 @@ def page_jsonld(key, t, meta, canonical, L):
     home = SITE_URL + "/" + lang_prefix(L["code"])
     if key not in ("home", "404"):
         crumbs = [{"@type": "ListItem", "position": 1, "name": t["nav"]["home"], "item": home}]
-        if key.startswith("proj_") or key.startswith("prod_") or key.startswith("svc_"):
-            parent = {"proj": "projects", "prod": "products", "svc": "solutions"}[key.split("_")[0]]
+        if key.split("_")[0] in ("proj", "prod", "svc", "art"):
+            parent = {"proj": "projects", "prod": "products", "svc": "solutions", "art": "articles"}[key.split("_")[0]]
             crumbs.append({"@type": "ListItem", "position": 2, "name": t["nav"][parent], "item": home + PAGES[parent][1]})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": meta["title"].split(" | ")[0], "item": canonical})
         out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
     if key == "home":
         out.append({"@context": "https://schema.org", "@type": "WebSite", "name": "UNA Envirotech",
                     "alternateName": ["UNA Envirotech Sdn. Bhd.", "UNA"], "url": home, "inLanguage": L["hreflang"]})
+    if key.startswith("art_"):
+        a = next(x for x in ARTICLES["items"] if "art_" + x["slug"] == key)
+        org = {"@type": "Organization", "name": "UNA Envirotech Sdn. Bhd.", "url": SITE_URL + "/",
+               "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/img/icon-512.png"}}
+        out.append({"@context": "https://schema.org", "@type": "NewsArticle" if a["type"] != "article" else "Article",
+                    "headline": a[L["code"]]["title"], "description": a[L["code"]]["description"],
+                    "image": SITE_URL + "/assets/img/" + a["cover"] + ".webp", "datePublished": a["date"],
+                    "dateModified": a.get("updated", a["date"]), "inLanguage": L["hreflang"], "mainEntityOfPage": canonical,
+                    "keywords": ", ".join(ARTICLES["tags"][k][1 if L["code"] == "en" else 2] for k in a["tags"]),
+                    "author": org, "publisher": org})
     if key.startswith("svc_"):
         c = SERVICES["pages"][key[4:]][L["code"]]
         out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -233,9 +256,14 @@ def build():
                 proj, proj_prev, proj_next = PROJECTS[i], PROJECTS[i - 1], PROJECTS[(i + 1) % len(PROJECTS)]
                 meta = {"title": "%s | %s" % (proj["title"], t["v2"]["meta_suffix"]),
                         "description": "%s. %s, %s. %s" % (proj["subtitle"], proj["location"], proj["period"], proj["outcome"])}
+            art = None
+            if key.startswith("art_"):
+                art = next(x for x in ARTICLES["items"] if "art_" + x["slug"] == key)
+                meta = {"title": "%s | UNA Envirotech" % art[L["code"]]["title"], "description": art[L["code"]]["description"]}
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
-                t=t, page=key, meta=meta, svc=svc, svc_ui=SERVICES["ui"], page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, root=root, link=link, lang_link=lang_link,
+                t=t, page=key, meta=meta, svc=svc, svc_ui=SERVICES["ui"], page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, art=art, arts=ARTICLES, credits=CREDITS,
+                fmt_date=lambda d, _c=L["code"]: "%d %s %s" % (int(d[8:]), MONTHS[_c][int(d[5:7]) - 1], d[:4]), root=root, link=link, lang_link=lang_link,
                 languages=LANGUAGES, canonical=canonical, alternates=alternates, site_url=SITE_URL,
                 company=COMPANY, analytics=ANALYTICS, leads=LEADS, book_link=book_link, icon=icon, pimg=pimg, pj=pj, lang=L["code"], version=version, year=year, org_jsonld=org_jsonld(),
                 wa_link=f"https://wa.me/{COMPANY['wa_number']}?text=" + quote(wa_text),

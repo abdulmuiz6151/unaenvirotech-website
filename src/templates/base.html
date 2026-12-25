@@ -40,8 +40,8 @@
       <img src="{{ root }}assets/img/logo-una.png" alt="UNA Envirotech – Innovating Green Solution" width="900" height="310">
     </a>
     <nav class="nav" id="nav" aria-label="Main">
-      {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}
-      <a href="{{ link(key) }}"{% if key == page or (key == 'products' and page.startswith('prod_')) %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
+      {% for key in ['home','about','solutions','products','health_check','projects','articles','contact'] %}
+      <a href="{{ link(key) }}"{% if key == page or (key == 'products' and page.startswith('prod_')) or (key == 'articles' and page.startswith('art_')) %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
       {% endfor %}
       <a class="btn btn--green" href="{{ link('contact') }}">{{ t.ui.get_in_touch }} {{ icon('arrow')|safe }}</a>
     </nav>
@@ -87,7 +87,7 @@
   <div class="container v2-footer__mid">
     <p>{{ t.ui.footer_about }}</p>
     <nav class="v2-footer__links" aria-label="{{ t.ui.quick_links }}">
-      {% for key in ['home','about','solutions','products','health_check','projects','contact'] %}<a href="{{ link(key) }}">{{ t.nav[key] }}</a>{% endfor %}
+      {% for key in ['home','about','solutions','products','health_check','projects','articles','contact'] %}<a href="{{ link(key) }}">{{ t.nav[key] }}</a>{% endfor %}
     </nav>
   </div>
   <div class="v2-footer__contact">

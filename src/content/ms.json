@@ -57,7 +57,8 @@
     "products": "Produk",
     "health_check": "Pemeriksaan Kesihatan",
     "projects": "Projek",
-    "contact": "Hubungi"
+    "contact": "Hubungi",
+    "articles": "Artikel"
   },
   "home": {
     "title": "Perunding Alam Sekitar Pulau Pinang | UNA Envirotech",
@@ -1484,5 +1485,27 @@
     "meta_suffix": "Projek UNA Envirotech",
     "detail_lang": "Butiran teknikal projek dipaparkan dalam Bahasa Inggeris.",
     "summary": "Ringkasan Projek"
+  },
+  "articles": {
+    "title": "Artikel & Berita Pematuhan Alam Sekitar | UNA Envirotech",
+    "description": "Artikel praktikal, berita dan acara tentang buangan terjadual, air sisa industri dan IETS, pematuhan JAS dan rawatan air untuk kilang di Malaysia.",
+    "h1": "Artikel & Berita",
+    "lead": "Panduan praktikal pematuhan alam sekitar untuk kilang di Malaysia, serta berita dan acara daripada UNA Envirotech.",
+    "filter_label": "Tapis artikel",
+    "filter_type": "Jenis",
+    "filter_topic": "Topik",
+    "all": "Semua",
+    "read_more": "Baca artikel",
+    "empty": "Belum ada lagi. Kandungan baharu akan datang.",
+    "photo": "Foto",
+    "cta_title": "Perlukan bantuan untuk perkara ini di kilang anda?",
+    "cta_text": "Bincang dengan pasukan kami melalui WhatsApp atau tempah sesi discovery percuma.",
+    "cta_wa": "WhatsApp Kami Sekarang",
+    "wa_text": "Hai UNA Envirotech, saya baca artikel anda:",
+    "share": "Kongsi artikel ini",
+    "copy": "Salin pautan",
+    "copied": "Pautan disalin",
+    "back": "Semua artikel",
+    "note": "Artikel ini ialah maklumat umum, bukan nasihat undang-undang. Semak keperluan terkini Jabatan Alam Sekitar (JAS) untuk premis anda."
   }
 }

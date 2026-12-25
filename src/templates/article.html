@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave with context %}
+{% set a = t.articles %}{% set c = art[lang] %}{% set tg = arts.tags[art.type] %}
+{% macro fig(f, cls='') -%}{% set cr = credits.get(f.split('/')[-1]) %}
+<figure class="art-fig {{ cls }}"><img src="{{ root }}assets/img/{{ f }}.webp" alt="{{ cr[lang] if cr else c.title }}" loading="{{ 'eager' if cls == 'art-fig--cover' else 'lazy' }}">
+{% if cr %}<figcaption>{{ cr[lang] }}. <small>{{ a.photo }}: {{ cr.author }}, <a href="{{ cr.source }}" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>, {{ cr.license }}</small></figcaption>{% endif %}</figure>
+{%- endmacro %}
+{% block main %}
+<section class="page-hero art-hero">
+  <div class="container">
+    <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / <a href="{{ link('articles') }}">{{ t.nav.articles }}</a> / {{ tg[1] if lang == 'en' else tg[2] }}</div>
+    <h1>{{ c.title }}</h1>
+    <p class="art-meta">{{ icon('calendar')|safe }}<time datetime="{{ art.date }}">{{ fmt_date(art.date) }}</time> · UNA Envirotech
+      <span class="art-card__tags">{% for k in [art.type] + art.tags %}<a href="{{ link('articles') }}">{{ arts.tags[k][1] if lang == 'en' else arts.tags[k][2] }}</a>{% endfor %}</span></p>
+  </div>
+  {{ wave() }}
+</section>
+<article class="art-page">
+  <div class="container art-page__wrap">
+    {{ fig(art.cover, 'art-fig--cover') }}
+    <p class="art-lead">{{ c.lead|safe }}</p>
+    <ul class="art-points">{% for p in c.points %}<li>{{ icon(p[0])|safe }}<span>{{ p[1] }}</span></li>{% endfor %}</ul>
+    <div class="art-body">{{ c.body|safe }}</div>
+    {% if art.inline %}{{ fig(art.inline) }}{% endif %}
+
+    <div class="art-cta">
+      <div><b>{{ a.cta_title }}</b><p>{{ a.cta_text }}</p></div>
+      <div class="art-cta__btns">
+        <a class="btn btn--wa" href="https://wa.me/{{ company.wa_number }}?text={{ (a.wa_text ~ ' ' ~ c.title)|urlencode }}" target="_blank" rel="noopener" data-track="article_whatsapp">{{ icon('whatsapp')|safe }} {{ a.cta_wa }}</a>
+        <a class="btn btn--deep" href="{{ book_link() }}" target="_blank" rel="noopener" data-track="article_book">{{ icon('calendar')|safe }} {{ t.ui.book_discovery }}</a>
+        {% if art.cta == 'ehc' %}<a class="btn btn--ghost" href="{{ link('health_check') }}" data-track="article_ehc">{{ t.nav.health_check }} {{ icon('arrow')|safe }}</a>{% else %}<a class="btn btn--ghost" href="{{ link('products') }}" data-track="article_products">{{ t.nav.products }} {{ icon('arrow')|safe }}</a>{% endif %}
+      </div>
+    </div>
+
+    {% set u = canonical|urlencode %}{% set tt = c.title|urlencode %}
+    <div class="art-share" aria-label="{{ a.share }}">
+      <b>{{ a.share }}</b>
+      <a href="https://wa.me/?text={{ tt }}%20{{ u }}" target="_blank" rel="noopener" aria-label="WhatsApp" data-track="share_whatsapp">{{ icon('whatsapp')|safe }}</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" target="_blank" rel="noopener" aria-label="Facebook" data-track="share_facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8Z"/></svg></a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ u }}" target="_blank" rel="noopener" aria-label="LinkedIn" data-track="share_linkedin">{{ icon('linkedin')|safe }}</a>
+      <a href="https://x.com/intent/post?text={{ tt }}&amp;url={{ u }}" target="_blank" rel="noopener" aria-label="X" data-track="share_x">{{ icon('x')|safe }}</a>
+      <a href="https://t.me/share/url?url={{ u }}&amp;text={{ tt }}" target="_blank" rel="noopener" aria-label="Telegram" data-track="share_telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5Z"/></svg></a>
+      <button type="button" class="art-copy" data-url="{{ canonical }}" data-done="{{ a.copied }}" data-track="share_copy">{{ icon('file')|safe }}<span>{{ a.copy }}</span></button>
+    </div>
+    <p class="art-note">{{ a.note }}</p>
+    <nav class="pj-page__nav"><a class="btn btn--ghost btn--sm" href="{{ link('articles') }}">{{ icon('arrow')|safe }} {{ a.back }}</a></nav>
+  </div>
+</article>
+<script>
+document.querySelectorAll('.art-copy').forEach(function(b){b.addEventListener('click',function(){var s=b.querySelector('span'),u=b.getAttribute('data-url');
+function done(){var o=s.textContent;s.textContent=b.getAttribute('data-done');setTimeout(function(){s.textContent=o},2000);}
+if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(done);}});});
+</script>
+{% endblock %}

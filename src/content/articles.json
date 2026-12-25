@@ -1,0 +1,325 @@
+{
+ "tags": {
+  "article": [
+   "file-pen",
+   "Article",
+   "Artikel"
+  ],
+  "news": [
+   "present",
+   "News",
+   "Berita"
+  ],
+  "event": [
+   "calendar",
+   "Events",
+   "Acara"
+  ],
+  "scheduled-waste": [
+   "trash",
+   "Scheduled Waste",
+   "Buangan Terjadual"
+  ],
+  "wastewater": [
+   "drop",
+   "Wastewater & IETS",
+   "Air Sisa & IETS"
+  ],
+  "doe-compliance": [
+   "shield-check",
+   "DOE Compliance",
+   "Pematuhan JAS"
+  ],
+  "air": [
+   "wind",
+   "Air Pollution",
+   "Pencemaran Udara"
+  ],
+  "chemicals": [
+   "flask",
+   "Water Treatment Chemicals",
+   "Kimia Rawatan Air"
+  ],
+  "esg": [
+   "leaf",
+   "ESG & Sustainability",
+   "ESG & Kelestarian"
+  ]
+ },
+ "items": [
+  {
+   "slug": "scheduled-waste-codes-storage-records",
+   "date": "2026-12-25",
+   "type": "article",
+   "tags": [
+    "scheduled-waste",
+    "doe-compliance"
+   ],
+   "cover": "products/spill-store",
+   "inline": "",
+   "cta": "ehc",
+   "ms": {
+    "title": "Buangan Terjadual di Kilang: Kod, Penyimpanan dan Rekod yang Betul",
+    "description": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik…",
+    "lead": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik terpakai, enap cemar dari sistem rawatan air sisa, bekas bahan kimia yang tercemar dan kain majun berminyak. Kilang yang menjana buangan ini perlu mengurusnya ikut peraturan, dan Jabatan Alam Sekitar (JAS) selalu menyemak perkara ini semasa pemeriksaan.",
+    "body": "<p><b>1. Kenal pasti kod yang betul.</b> Setiap jenis buangan ada kod SW, contohnya SW 305 untuk minyak mineral terpakai. Kod yang salah boleh menyebabkan buangan dihantar ke fasiliti yang tidak sesuai dan rekod anda tidak tepat.</p>\n<p><b>2. Simpan dengan selamat.</b> Buangan perlu disimpan dalam bekas yang sesuai, bertutup, berlabel dan diletakkan di stor yang berbumbung, berlantai kedap dan berbendung. Buangan yang tidak serasi tidak boleh disimpan bersama.</p>\n<p><b>3. Patuhi had masa dan kuantiti.</b> Secara umum, buangan terjadual boleh disimpan di premis sehingga 180 hari atau sehingga 20 tan metrik, mana yang dahulu. Lebih daripada itu memerlukan kebenaran bertulis JAS.</p>\n<p><b>4. Rekod dan hantar melalui sistem yang betul.</b> Penjanaan dan penghantaran buangan direkodkan dalam sistem eSWIS (Electronic Scheduled Waste Information System) JAS. Buangan hanya boleh dihantar melalui kontraktor dan fasiliti yang dilesenkan.</p>\n<p><b>Kesilapan biasa yang kami jumpa:</b> label pudar atau tiada, bekas tidak bertutup, stor tanpa bendung, dan rekod eSWIS tidak sama dengan stok sebenar di stor.</p>\n<p>Tidak pasti sama ada stor buangan terjadual kilang anda sudah sedia untuk pemeriksaan? Pemeriksaan Kesihatan Alam Sekitar UNA menyemak stor, label dan rekod anda, dan memberi pelan tindakan yang jelas.</p>",
+    "points": [
+     [
+      "trash",
+      "Guna kod SW yang betul"
+     ],
+     [
+      "box",
+      "Bekas bertutup dan berlabel"
+     ],
+     [
+      "building",
+      "Stor berbumbung dan berbendung"
+     ],
+     [
+      "clock",
+      "180 hari atau 20 tan"
+     ],
+     [
+      "file-check",
+      "Rekod dalam eSWIS"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Scheduled Waste in Factories: Codes, Storage and Records Done Right",
+    "description": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from…",
+    "lead": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from wastewater treatment, contaminated chemical containers and oily rags. Factories that generate it must manage it by the rules, and the Department of Environment (DOE) checks this closely during inspections.",
+    "body": "<p><b>1. Use the right code.</b> Every waste type has an SW code, for example SW 305 for spent mineral oil. A wrong code can send waste to the wrong facility and leaves your records inaccurate.</p>\n<p><b>2. Store it safely.</b> Keep waste in suitable, closed and labelled containers, in a store that is roofed, has an impermeable floor and is bunded. Incompatible wastes must not be stored together.</p>\n<p><b>3. Respect time and quantity limits.</b> In general, scheduled waste may be stored on site for up to 180 days or up to 20 metric tonnes, whichever comes first. Anything beyond that needs written approval from the DOE.</p>\n<p><b>4. Record and send it the right way.</b> Generation and transfer of waste are recorded in the DOE’s eSWIS (Electronic Scheduled Waste Information System). Waste may only go through licensed contractors and facilities.</p>\n<p><b>Common gaps we find:</b> faded or missing labels, open containers, stores without bunding, and eSWIS records that do not match the actual stock in the store.</p>\n<p>Not sure whether your scheduled waste store is ready for inspection? The UNA Environmental Health Check reviews your store, labels and records, and gives you a clear action plan.</p>",
+    "points": [
+     [
+      "trash",
+      "Use the correct SW code"
+     ],
+     [
+      "box",
+      "Closed, labelled containers"
+     ],
+     [
+      "building",
+      "Roofed, bunded store"
+     ],
+     [
+      "clock",
+      "180 days or 20 tonnes"
+     ],
+     [
+      "file-check",
+      "Records in eSWIS"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "iets-failing-discharge-limits-causes",
+   "date": "2026-12-25",
+   "type": "article",
+   "tags": [
+    "wastewater",
+    "doe-compliance"
+   ],
+   "cover": "products/chem-plant",
+   "inline": "products/ph-strips",
+   "cta": "wa",
+   "ms": {
+    "title": "IETS Tidak Lulus Had Pelepasan? 6 Punca Biasa dan Cara Mengatasinya",
+    "description": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam…",
+    "lead": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Efluen Perindustrian) 2009, sama ada Standard A atau Standard B. Bila keputusan ujian melebihi had, kilang berdepan risiko notis dan tindakan daripada Jabatan Alam Sekitar (JAS). Ini enam punca yang paling kerap kami jumpa.",
+    "body": "<p><b>1. Dos bahan kimia tidak tepat.</b> Koagulan, flokulan atau bahan pelaras pH didos ikut kebiasaan, bukan ikut ujian balang (jar test). Bila kualiti air masuk berubah, dos lama tidak lagi sesuai.</p>\n<p><b>2. pH tidak stabil.</b> pH yang naik turun menjejaskan proses pengentalan dan rawatan biologi. Probe pH yang tidak dikalibrasi juga memberi bacaan palsu.</p>\n<p><b>3. Enap cemar tidak dibuang mengikut jadual.</b> Enap cemar yang terlalu banyak terbawa keluar bersama efluen dan menaikkan bacaan pepejal terampai (TSS).</p>\n<p><b>4. Beban berlebihan.</b> Pengeluaran bertambah tetapi IETS kekal saiz asal. Aliran atau beban organik, iaitu keperluan oksigen biokimia (BOD) dan keperluan oksigen kimia (COD), melebihi kapasiti reka bentuk.</p>\n<p><b>5. Minyak dan gris.</b> Perangkap minyak yang tidak diselenggara menyebabkan minyak masuk ke peringkat rawatan seterusnya.</p>\n<p><b>6. Pemantauan dan rekod lemah.</b> Tanpa bacaan harian, masalah hanya diketahui bila keputusan makmal keluar, iaitu sudah terlambat.</p>\n<p><b>Langkah pertama yang praktikal:</b> semak rekod operasi tiga bulan terakhir, kalibrasi semua meter, dan buat ujian balang untuk menyemak dos semasa. Banyak masalah boleh selesai tanpa pelaburan besar.</p>\n<p>Pasukan UNA membuat diagnosis IETS, kajian kebolehrawatan dan cadangan pengoptimuman untuk kilang di utara Malaysia dan Lembah Klang. Hubungi kami untuk perbincangan awal.</p>",
+    "points": [
+     [
+      "flask",
+      "Dos ikut ujian balang"
+     ],
+     [
+      "meter",
+      "pH stabil dan dikalibrasi"
+     ],
+     [
+      "recycle",
+      "Enap cemar dibuang ikut jadual"
+     ],
+     [
+      "factory",
+      "Beban dalam kapasiti"
+     ],
+     [
+      "clipboard",
+      "Bacaan harian"
+     ]
+    ]
+   },
+   "en": {
+    "title": "IETS Failing Discharge Limits? 6 Common Causes and How to Fix Them",
+    "description": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent)…",
+    "lead": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent) Regulations 2009, either Standard A or Standard B. When test results exceed the limits, the factory risks notices and action from the Department of Environment (DOE). These are the six causes we see most often.",
+    "body": "<p><b>1. Wrong chemical dosing.</b> Coagulant, flocculant or pH adjuster is dosed out of habit, not from a jar test. When the incoming water changes, the old dose no longer works.</p>\n<p><b>2. Unstable pH.</b> Swinging pH upsets coagulation and biological treatment. An uncalibrated pH probe also gives false readings.</p>\n<p><b>3. Sludge not removed on schedule.</b> Too much sludge is carried out with the effluent and pushes up total suspended solids (TSS).</p>\n<p><b>4. Overloading.</b> Production grows but the IETS stays at its original size. Flow or organic load, measured as biochemical oxygen demand (BOD) and chemical oxygen demand (COD), goes beyond the design capacity.</p>\n<p><b>5. Oil and grease.</b> A poorly maintained oil trap lets oil into the next treatment stages.</p>\n<p><b>6. Weak monitoring and records.</b> Without daily readings, problems only show up when the lab results arrive, which is too late.</p>\n<p><b>A practical first step:</b> review the last three months of operating records, calibrate every meter, and run a jar test to check the current dose. Many problems can be solved without a large investment.</p>\n<p>The UNA team carries out IETS diagnosis, treatability studies and optimisation for factories in Northern Malaysia and the Klang Valley. Contact us for an initial discussion.</p>",
+    "points": [
+     [
+      "flask",
+      "Dosing set by jar test"
+     ],
+     [
+      "meter",
+      "Stable, calibrated pH"
+     ],
+     [
+      "recycle",
+      "Sludge removed on time"
+     ],
+     [
+      "factory",
+      "Load within design"
+     ],
+     [
+      "clipboard",
+      "Daily readings"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "doe-inspection-checklist-factory",
+   "date": "2026-12-25",
+   "type": "article",
+   "tags": [
+    "doe-compliance",
+    "wastewater",
+    "air",
+    "scheduled-waste"
+   ],
+   "cover": "ph-team",
+   "inline": "products/spill-store",
+   "cta": "ehc",
+   "ms": {
+    "title": "Senarai Semak Sebelum Pemeriksaan JAS di Kilang Anda",
+    "description": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang…",
+    "lead": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang kemas. Gunakan senarai semak ringkas ini untuk menilai kesediaan anda.",
+    "body": "<h3>Dokumen dan kelulusan</h3>\n<ul><li>Kelulusan dan pemberitahuan JAS yang berkaitan dengan premis, sistem rawatan efluen perindustrian (IETS) dan peralatan pembakaran bahan api.</li><li>Nama orang kompeten yang dilantik, contohnya CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) dan CePSWaM (Certified Environmental Professional in Scheduled Waste Management), jika berkaitan.</li></ul>\n<h3>Air sisa</h3>\n<ul><li>Rekod operasi IETS harian dan keputusan makmal terkini.</li><li>Tiada saluran pintasan dan tiada efluen dibuang ke longkang hujan.</li></ul>\n<h3>Pencemaran udara</h3>\n<ul><li>Rekod penyelenggaraan sistem kawalan pencemaran udara, contohnya scrubber dan pengumpul habuk.</li><li>Keputusan pemantauan pelepasan yang terkini, jika diperlukan.</li></ul>\n<h3>Buangan terjadual</h3>\n<ul><li>Stor berbumbung, berbendung, bekas berlabel dan bertutup.</li><li>Rekod eSWIS (Electronic Scheduled Waste Information System) sama dengan stok sebenar.</li></ul>\n<h3>Tapak dan bahan kimia</h3>\n<ul><li>Kawasan simpanan bahan kimia berbendung dengan kit tumpahan yang mudah dicapai.</li><li>Longkang bersih dan tiada kesan tumpahan minyak.</li></ul>\n<p>Jika lebih daripada dua perkara di atas belum lengkap, lebih baik bertindak sekarang daripada menunggu pemeriksaan. Cuba Semakan Kendiri Kesediaan Alam Sekitar percuma kami di website ini, atau tempah Pemeriksaan Kesihatan Alam Sekitar UNA untuk penilaian penuh di tapak.</p>",
+    "points": [
+     [
+      "file",
+      "Kelulusan dan pemberitahuan"
+     ],
+     [
+      "users",
+      "Orang kompeten dilantik"
+     ],
+     [
+      "drop",
+      "Rekod IETS terkini"
+     ],
+     [
+      "wind",
+      "Kawalan udara diselenggara"
+     ],
+     [
+      "shield-check",
+      "Kimia berbendung"
+     ]
+    ]
+   },
+   "en": {
+    "title": "Checklist Before a DOE Inspection at Your Factory",
+    "description": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use…",
+    "lead": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use this short checklist to gauge your readiness.",
+    "body": "<h3>Documents and approvals</h3>\n<ul><li>Relevant DOE approvals and notifications for the premises, the industrial effluent treatment system (IETS) and fuel burning equipment.</li><li>Names of appointed competent persons, for example CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) and CePSWaM (Certified Environmental Professional in Scheduled Waste Management), where relevant.</li></ul>\n<h3>Wastewater</h3>\n<ul><li>Daily IETS operating records and the latest lab results.</li><li>No bypass line and no effluent going into storm drains.</li></ul>\n<h3>Air pollution</h3>\n<ul><li>Maintenance records for air pollution control systems, for example scrubbers and dust collectors.</li><li>Latest emission monitoring results, where required.</li></ul>\n<h3>Scheduled waste</h3>\n<ul><li>Roofed, bunded store with labelled and closed containers.</li><li>eSWIS (Electronic Scheduled Waste Information System) records that match the actual stock.</li></ul>\n<h3>Site and chemicals</h3>\n<ul><li>Bunded chemical storage with a spill kit within easy reach.</li><li>Clean drains and no signs of oil spills.</li></ul>\n<p>If more than two items above are not in place, it is better to act now than to wait for an inspection. Try our free Environmental Readiness Self-Check on this website, or book the UNA Environmental Health Check for a full on-site assessment.</p>",
+    "points": [
+     [
+      "file",
+      "Approvals and notifications"
+     ],
+     [
+      "users",
+      "Competent persons named"
+     ],
+     [
+      "drop",
+      "IETS records up to date"
+     ],
+     [
+      "wind",
+      "Air control maintained"
+     ],
+     [
+      "shield-check",
+      "Chemicals bunded"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "choosing-water-treatment-chemicals",
+   "date": "2026-12-25",
+   "type": "article",
+   "tags": [
+    "chemicals",
+    "wastewater"
+   ],
+   "cover": "products/chem-alum",
+   "inline": "products/chem-caustic",
+   "cta": "wa",
+   "ms": {
+    "title": "Cara Memilih Kimia Rawatan Air yang Sesuai untuk Kilang Anda",
+    "description": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had…",
+    "lead": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had pelepasan. Ini lima perkara yang perlu dinilai sebelum membeli.",
+    "body": "<p><b>1. Fahami fungsi setiap kimia.</b> Koagulan seperti alum dan PAC (polyaluminium chloride) menggumpalkan zarah halus. Flokulan atau polimer membentuk gumpalan yang lebih besar supaya mudah mendap. Soda kaustik, kapur dan asid sulfurik melaraskan pH, manakala natrium hipoklorit digunakan untuk pembasmian kuman.</p>\n<p><b>2. Buat ujian balang dahulu.</b> Ujian balang (jar test) menggunakan sampel air sisa sebenar kilang anda untuk mencari jenis dan dos kimia yang paling berkesan. Jangan bergantung pada dos daripada kilang lain.</p>\n<p><b>3. Nilai kos per meter padu, bukan harga per beg.</b> Kimia yang lebih murah tetapi perlu didos dua kali ganda akhirnya lebih mahal, dan menghasilkan lebih banyak enap cemar untuk dilupuskan.</p>\n<p><b>4. Pastikan dokumen keselamatan lengkap.</b> Setiap kimia perlu ada SDS (Safety Data Sheet) dan label yang betul. Simpan kimia di kawasan berbendung dan sediakan kit tumpahan berhampiran.</p>\n<p><b>5. Pilih pembekal yang memberi sokongan teknikal.</b> Pembekal yang baik membantu ujian balang, menyemak dos dari semasa ke semasa dan memberi nasihat bila kualiti air berubah.</p>\n<p>UNA membekalkan kimia rawatan air dan air sisa, karbon teraktif, resin penukar ion, kit ujian air dan kit tumpahan untuk kilang di utara Malaysia, dengan sokongan teknikal daripada pasukan kami. Minta sebut harga melalui WhatsApp.</p>",
+    "points": [
+     [
+      "flask",
+      "Fahami fungsi kimia"
+     ],
+     [
+      "search",
+      "Ujian balang dahulu"
+     ],
+     [
+      "chart-up",
+      "Kos per m³, bukan per beg"
+     ],
+     [
+      "file-check",
+      "SDS dan label"
+     ],
+     [
+      "handshake",
+      "Sokongan teknikal"
+     ]
+    ]
+   },
+   "en": {
+    "title": "How to Choose the Right Water Treatment Chemicals for Your Factory",
+    "description": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here…",
+    "lead": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here are five things to check before you buy.",
+    "body": "<p><b>1. Know what each chemical does.</b> Coagulants such as alum and PAC (polyaluminium chloride) clump fine particles together. Flocculants, or polymers, build larger flocs that settle easily. Caustic soda, lime and sulphuric acid adjust pH, while sodium hypochlorite is used for disinfection.</p>\n<p><b>2. Run a jar test first.</b> A jar test uses a sample of your factory’s actual wastewater to find the most effective chemical and dose. Do not rely on a dose that worked at another factory.</p>\n<p><b>3. Compare cost per cubic metre, not price per bag.</b> A cheaper chemical that needs twice the dose ends up costing more, and produces more sludge to dispose of.</p>\n<p><b>4. Keep safety documents complete.</b> Every chemical needs an SDS (Safety Data Sheet) and a proper label. Store chemicals in a bunded area with a spill kit nearby.</p>\n<p><b>5. Choose a supplier that gives technical support.</b> A good supplier helps with jar tests, reviews your dose over time and advises you when water quality changes.</p>\n<p>UNA supplies water and wastewater treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits to factories in Northern Malaysia, backed by technical support from our team. Request a quotation on WhatsApp.</p>",
+    "points": [
+     [
+      "flask",
+      "Know each chemical"
+     ],
+     [
+      "search",
+      "Jar test first"
+     ],
+     [
+      "chart-up",
+      "Cost per m³, not per bag"
+     ],
+     [
+      "file-check",
+      "SDS and labels"
+     ],
+     [
+      "handshake",
+      "Technical support"
+     ]
+    ]
+   }
+  }
+ ]
+}
