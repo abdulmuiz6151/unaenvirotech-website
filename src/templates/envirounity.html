@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% from "_macros.html" import wave, underline with context %}
+{% set e = t.eu %}
+{% set join = link('contact') ~ '?interest=9' %}
+{% block main %}
+<section class="page-hero eu-hero">
+  <svg class="leaf-deco" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+  <div class="container eu-hero__grid">
+    <div class="eu-hero__copy">
+      <div class="crumbs"><a href="{{ link('home') }}">{{ t.nav.home }}</a> / {{ t.nav.envirounity }}</div>
+      <span class="eu-badge">{{ e.badge|safe }}</span>
+      <h1>UNA <span>EnviroUnity</span></h1>
+      <p class="lead">{{ e.lead }}</p>
+      <div class="btn-row">
+        <a class="btn btn--green" href="{{ join }}" data-track="eu_pilot_click">{{ e.btn_join }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--outline" href="#screens">{{ e.btn_screens }} {{ icon('arrow')|safe }}</a>
+      </div>
+    </div>
+    <div class="eu-hero__media" aria-hidden="true">
+      <img class="eu-hero__desk" src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="" width="720" height="450">
+      <img class="eu-hero__phone" src="{{ root }}assets/img/envirounity/phone.webp" alt="" width="390" height="844">
+    </div>
+  </div>
+  {{ wave() }}
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.problem_eyebrow }}</span><h2>{{ e.problem_title|safe }}</h2>{{ underline() }}</div>
+    <div class="grid g-4 eu-problems">
+      {% for p in e.problems %}
+      <div class="card reveal"><div class="ico-circle {{ loop.cycle('', 'navy', 'cyan', 'amber') }}">{{ icon(p[0])|safe }}</div><h3>{{ p[1] }}</h3><p>{{ p[2] }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.platform_eyebrow }}</span><h2>{{ e.platform_title|safe }}</h2>{{ underline() }}<p class="lead" style="margin-top:14px">{{ e.platform_text }}</p></div>
+    <div class="eu-hub reveal" aria-hidden="true"><span>Environmental Command Centre</span></div>
+    <div class="grid g-4 eu-products">
+      {% for p in e.products %}
+      <article class="eu-prod eu-prod--{{ loop.index }} reveal">
+        <div class="eu-prod__top"><span class="eu-prod__ico">{{ icon(p[0])|safe }}</span><span class="eu-status{% if loop.index > 2 %} eu-status--dev{% endif %}">{{ p[4] }}</span></div>
+        <h3>{{ p[1] }}</h3>
+        <p class="eu-prod__tag">{{ p[2] }}</p>
+        <p>{{ p[3] }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.features_eyebrow }}</span><h2>{{ e.features_title|safe }}</h2>{{ underline() }}</div>
+    <ul class="eu-features">
+      {% for f in e.features %}
+      <li class="reveal"><span class="eu-features__ico">{{ icon(f[0])|safe }}</span><div><h3>{{ f[1] }}</h3><p>{{ f[2] }}</p></div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--soft" id="screens">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.gallery_eyebrow }}</span><h2>{{ e.gallery_title|safe }}</h2>{{ underline() }}</div>
+    <div class="eu-gallery">
+      {% for s in e.shots %}
+      <figure class="reveal">
+        <a href="{{ root }}assets/img/envirounity/{{ s[0] }}.webp" target="_blank" rel="noopener" aria-label="{{ e.view_larger }}: {{ s[1] }}"><img src="{{ root }}assets/img/envirounity/{{ s[0] }}-sm.webp" alt="{{ s[1] }}" width="720" height="450" loading="lazy"></a>
+        <figcaption>{{ s[1] }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="eu-note">{{ icon('info')|safe }} {{ e.gallery_note }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head"><span class="eyebrow">{{ e.diff_eyebrow }}</span><h2>{{ e.diff_title|safe }}</h2>{{ underline() }}</div>
+    <div class="grid g-3">
+      {% for d in e.diff %}
+      <div class="card center reveal"><div class="ico-circle {{ loop.cycle('', 'navy', 'cyan') }}">{{ icon(d[0])|safe }}</div><h3>{{ d[1] }}</h3><p>{{ d[2] }}</p><span class="bar"></span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section eu-pilot" id="pilot">
+  <div class="container eu-pilot__grid">
+    <div class="eu-pilot__copy reveal">
+      <span class="eyebrow">{{ e.pilot_eyebrow }}</span>
+      <h2>{{ e.pilot_title|safe }}</h2>
+      <p>{{ e.pilot_text }}</p>
+      <p class="eu-pilot__for">{{ icon('factory')|safe }} {{ e.pilot_for }}</p>
+      <div class="btn-row">
+        <a class="btn btn--white" href="{{ join }}" data-track="eu_pilot_click">{{ e.btn_join }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--wa" href="https://wa.me/{{ company.wa_number }}?text={{ e.wa_text|urlencode }}" target="_blank" rel="noopener">{{ icon('whatsapp')|safe }} {{ e.whatsapp }}</a>
+      </div>
+    </div>
+    <ol class="eu-steps reveal">
+      {% for s in e.pilot_steps %}<li><span>{{ loop.index }}</span>{{ s }}</li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container eu-credit reveal">
+    <p>{{ e.credit }} <a href="{{ link('about') }}#leadership">{{ e.credit_link }} {{ icon('arrow')|safe }}</a></p>
+    <p class="eu-note">{{ e.note }}</p>
+  </div>
+</section>
+{% endblock %}

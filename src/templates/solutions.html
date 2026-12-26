@@ -33,6 +33,18 @@
 </section>
 
 <section class="section">
+  <div class="container eu-sol reveal">
+    <div class="eu-sol__copy">
+      <span class="eyebrow">{{ s.digital_eyebrow }}</span>
+      <h2>{{ s.digital_title|safe }}</h2>
+      <p class="lead">{{ s.digital_text }}</p>
+      <a class="btn btn--green" href="{{ link('envirounity') }}">{{ s.digital_btn }} {{ icon('arrow')|safe }}</a>
+    </div>
+    <a class="eu-sol__media" href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="{{ t.home.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     <div class="sec-head"><span class="eyebrow">{{ s.sectors_eyebrow }}</span><h2>{{ s.sectors_title|safe }}</h2>{{ underline() }}</div>
     <ul class="pill-list" style="justify-content:center">

@@ -57,6 +57,31 @@
   </div>
 </section>
 
+<section class="hj">
+  <div class="container">
+    <div class="v2-head">
+      <span class="v2-eyebrow v2-eyebrow--rule">{{ h.journey_eyebrow }}</span>
+      <h2>{{ h.journey_title|safe }}</h2>
+      {{ underline() }}
+      <p class="v2-head__text">{{ h.journey_text }}</p>
+    </div>
+    <ol class="hj__list">
+      {% for j in h.journey %}
+      {% set ext = j[4] == 'book' and leads.booking_url %}
+      <li class="hj__item hj__item--{{ loop.index }} reveal">
+        <a href="{{ book_link() if j[4] == 'book' else link(j[4]) }}"{% if ext %} target="_blank" rel="noopener" data-track="booking_click"{% endif %}>
+          <span class="hj__num">{{ j[1] }}</span>
+          <span class="hj__ico">{{ icon(j[0])|safe }}</span>
+          <h3>{{ j[2]|safe }}</h3>
+          <p>{{ j[3] }}</p>
+          <span class="hj__more">{{ j[5] }} {{ icon('arrow')|safe }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
 <section class="v2-sol">
   <div class="container">
     <div class="v2-head">
@@ -117,6 +142,25 @@
       {% endfor %}
     </div>
     <div class="v2-center"><a class="btn btn--navy" href="{{ link('products') }}">{{ t.v2.prod_all }} {{ icon('arrow')|safe }}</a></div>
+  </div>
+</section>
+
+<section class="hj-eu">
+  <div class="container hj-eu__grid">
+    <div class="hj-eu__copy reveal">
+      <span class="hj-eu__badge">{{ h.eu_badge }}</span>
+      <span class="v2-eyebrow">{{ h.eu_eyebrow }}</span>
+      <h2>{{ h.eu_title|safe }}</h2>
+      <p>{{ h.eu_text }}</p>
+      <div class="btn-row">
+        <a class="btn btn--white" href="{{ link('envirounity') }}">{{ h.eu_btn1 }} {{ icon('arrow')|safe }}</a>
+        <a class="btn btn--ghost-w" href="{{ link('contact') }}?interest=9" data-track="eu_pilot_click">{{ h.eu_btn2 }} {{ icon('arrow')|safe }}</a>
+      </div>
+    </div>
+    <figure class="hj-eu__media reveal">
+      <a href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="{{ h.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
+      <figcaption>{{ h.eu_caption|safe }}</figcaption>
+    </figure>
   </div>
 </section>
 

@@ -58,7 +58,8 @@
     "health_check": "Health Check",
     "projects": "Projects",
     "contact": "Contact",
-    "articles": "Articles"
+    "articles": "Articles",
+    "envirounity": "EnviroUnity"
   },
   "home": {
     "title": "Environmental Consultant in Penang | UNA Envirotech",
@@ -66,7 +67,7 @@
     "hero_h1_a": "Innovating Green",
     "hero_h1_b": "Solution",
     "hero_sub": "Environmental Solutions for a <b class=\"hl-blue\">Cleaner</b>, <b class=\"hl-green\">Greener</b> Future",
-    "hero_desc": "We integrate engineering expertise, scientific research and sustainable technologies to deliver reliable, cost-effective and practical environmental solutions.",
+    "hero_desc": "We combine engineering expertise, scientific research, environmental products and digital technology to deliver reliable, cost-effective and practical environmental solutions.",
     "hero_btn1": "Our Solutions",
     "hero_btn2": "Contact Us",
     "strip": [
@@ -97,7 +98,7 @@
     ],
     "who_eyebrow": "Who We Are",
     "who_title": "Environmental Technology & Engineering <span class=\"script\">Solutions</span> Provider",
-    "who_text": "UNA Envirotech delivers innovative and practical environmental solutions that help industries achieve environmental excellence, operational efficiency and sustainable growth. We are not just a consultant, and not just a supplier: we are your Environmental Technology Partner.",
+    "who_text": "UNA Envirotech delivers innovative and practical environmental solutions that help industries achieve environmental excellence, operational efficiency and sustainable growth. We are not just a consultant, and not just a supplier: we advise, supply and build environmental technology as your Environmental Technology Partner.",
     "who_checks": [
       "Cleaner Processes",
       "Sustainable Operations",
@@ -208,7 +209,52 @@
         "leaf",
         "Sustainable Impact"
       ]
-    ]
+    ],
+    "journey_eyebrow": "How we work with you",
+    "journey_title": "From first conversation to <span class=\"script\">smart monitoring</span>",
+    "journey_text": "UNA is more than a consultancy. We advise, assess, supply products and build environmental technology, so you can start where you need and grow with us.",
+    "journey": [
+      [
+        "chat",
+        "01",
+        "Consultation & Free Discovery",
+        "A free 30 to 60 minute session to understand your site, your challenges and your goals.",
+        "book",
+        "Book a session"
+      ],
+      [
+        "clipboard",
+        "02",
+        "Environmental Health Check&trade;",
+        "A structured check of your premises with a clear report and prioritised actions.",
+        "health_check",
+        "About the Health Check"
+      ],
+      [
+        "box",
+        "03",
+        "Products & Engineering",
+        "Five product categories, from water treatment chemicals to spill kits, plus practical engineering improvements.",
+        "products",
+        "View products"
+      ],
+      [
+        "monitor",
+        "04",
+        "Digital Solutions",
+        "UNA EnviroUnity, our platform for compliance, monitoring and cost performance, now open for the 2027 pilot programme.",
+        "envirounity",
+        "Explore EnviroUnity"
+      ]
+    ],
+    "eu_eyebrow": "Environmental technology",
+    "eu_title": "Introducing UNA <span class=\"script\">EnviroUnity</span>",
+    "eu_text": "One platform for your factory's compliance, monitoring and cost performance, with four products: EnviroCheck, EnviroSense, EnviroValue and EnviroAssist.",
+    "eu_badge": "2027 Pilot Programme",
+    "eu_btn1": "Explore EnviroUnity",
+    "eu_btn2": "Join the pilot",
+    "eu_img_alt": "UNA EnviroUnity Environmental Command Centre, pilot version with simulated data",
+    "eu_caption": "Pilot version &middot; simulated data"
   },
   "values": [
     [
@@ -237,7 +283,7 @@
     "story": [
       "UNA Envirotech Sdn Bhd was incorporated in 2026 and is based in Kepala Batas, Pulau Pinang. We were founded on a simple idea: industries should not have to choose between growth and protecting the environment.",
       "We help our clients improve compliance, reduce operational costs and reach their sustainability goals. Our team brings together experience in chemical and environmental engineering, applied research, and the management of large public programmes.",
-      "We are not just a consultant and not just a supplier. We work alongside our clients from the first conversation to long-term partnership."
+      "We are not just a consultant and not just a supplier. We advise, supply environmental products and build our own digital tools, including the UNA EnviroUnity platform, and we work alongside our clients from the first conversation to long-term partnership."
     ],
     "facts": [
       [
@@ -274,12 +320,12 @@
       [
         "Solution",
         "Engineering & Improvement",
-        "Practical, cost-effective solutions designed and implemented with your team."
+        "Practical, cost-effective solutions and environmental products, designed and implemented with your team."
       ],
       [
         "Partnership",
         "Continued Support",
-        "Monitoring, training and continuous improvement as your operations grow."
+        "Monitoring, training and continuous improvement as your operations grow, including digital monitoring through UNA EnviroUnity (2027 pilot programme)."
       ]
     ],
     "lead_eyebrow": "Leadership",
@@ -316,6 +362,7 @@
             "Mu'iz leads UNA Envirotech's strategy, business development, finance and partnerships. He brings more than 15 years of experience in managing public funding programmes, with portfolios of nearly RM200 million across two national initiatives.",
             "At the Northern Corridor Implementation Authority (NCIA), he led the RM95 million Dana Usahawan NCER programme from 2019 to 2025. The programme helped realise more than RM1.5 billion in investments and over 4,000 jobs across the northern region. Earlier, at CREST, he managed a RM100 million research and development (R&amp;D) grant portfolio that supported 165 electrical and electronics projects, linking universities, industry and government.",
             "His work has always sat where government, industry, financial institutions and academia meet. That network now helps UNA's clients move from findings to funded, practical action.",
+            "UNA EnviroUnity, including EnviroCheck, EnviroSense, EnviroValue and EnviroAssist, is the brainchild of Mu'iz, who conceived, designed and built the platform. It brings together his experience in programme management, finance and digital systems with UNA's engineering work.",
             "Mu'iz holds an MBA from Universiti Sains Malaysia (USM), completed with distinction, and a Bachelor of Finance from Universiti Tenaga Nasional (UNITEN). He is a PhD candidate in Accounting at USM and a candidate of the Chartered Institute of Management Accountants (CIMA)."
           ]
         },
@@ -355,7 +402,8 @@
         [
           "MBA (USM), Bachelor of Finance (UNITEN); PhD candidate (USM)",
           "15+ years managing government grant programmes and portfolios",
-          "Leads marketing, sales and client relationships"
+          "Leads marketing, sales and client relationships",
+          "Conceived, designed and built UNA EnviroUnity"
         ]
       ],
       [
@@ -479,7 +527,11 @@
       "SMEs",
       "Government Agencies",
       "Universities & Research"
-    ]
+    ],
+    "digital_eyebrow": "Digital Solutions",
+    "digital_title": "UNA <span class=\"script\">EnviroUnity</span>",
+    "digital_text": "Our environmental platform for factories brings compliance tracking (EnviroCheck), monitoring (EnviroSense), cost and value (EnviroValue) and an AI assistant layer (EnviroAssist) together. Now open for the 2027 pilot programme.",
+    "digital_btn": "Explore EnviroUnity"
   },
   "ehc": {
     "title": "Environmental Health Check for Factories | UNA Envirotech",
@@ -1339,6 +1391,7 @@
       "Training",
       "Products & Supplies (Quotation)",
       "Free Environmental Discovery Session",
+      "UNA EnviroUnity 2027 Pilot Programme",
       "Other"
     ],
     "f_message": "Message",
@@ -1507,5 +1560,161 @@
     "copied": "Link copied",
     "back": "All articles",
     "note": "This article is general information, not legal advice. Check the latest Department of Environment (DOE) requirements for your premises."
+  },
+  "eu": {
+    "title": "UNA EnviroUnity | Environmental Monitoring Platform",
+    "description": "UNA EnviroUnity brings compliance, monitoring and cost performance for Malaysian factories into one platform. Join the 2027 pilot programme.",
+    "h1": "UNA EnviroUnity",
+    "lead": "One platform that brings your factory's environmental compliance, monitoring and cost performance into a single view, built by an environmental technology company for the people who run the plant.",
+    "badge": "2027 Pilot Programme &middot; In development",
+    "btn_join": "Join the 2027 pilot programme",
+    "btn_screens": "See the screens",
+    "problem_eyebrow": "Why we are building it",
+    "problem_title": "Environmental work is still <span class=\"script\">scattered</span>",
+    "problems": [
+      [
+        "file",
+        "Records in too many places",
+        "Readings, logbooks, permits and test results sit in spreadsheets, paper files and chat groups."
+      ],
+      [
+        "clock",
+        "Problems found late",
+        "Issues often surface only after a failed sample, a complaint or a Department of Environment (DOE) inspection."
+      ],
+      [
+        "users",
+        "Officers buried in paperwork",
+        "Environmental officers spend hours compiling records instead of improving the plant."
+      ],
+      [
+        "chart-up",
+        "Costs not linked to results",
+        "Chemical, energy and waste costs are rarely tied to how the treatment system actually performs."
+      ]
+    ],
+    "platform_eyebrow": "One platform, four products",
+    "platform_title": "Built around how a factory <span class=\"script\">really works</span>",
+    "platform_text": "Everything starts from the Environmental Command Centre: one home screen that shows what is critical today, what is due and what is under investigation. Each product adds its own layer.",
+    "products": [
+      [
+        "clipboard",
+        "EnviroCheck",
+        "Compliance tracking",
+        "Turns Environmental Health Check (EHC) findings into a live tracker: legal register, findings, actions and evidence, each with an owner and a due date.",
+        "Pilot 2027"
+      ],
+      [
+        "meter",
+        "EnviroSense",
+        "Monitoring & compliance",
+        "Daily readings, chemical stock, permits and early warnings for the industrial effluent treatment system (IETS), air pollution control and scheduled waste, checked against your limits. Sensor connection is being developed with pilot sites.",
+        "Pilot 2027"
+      ],
+      [
+        "chart-up",
+        "EnviroValue",
+        "Cost & value",
+        "Shows the money side of environmental performance: treatment costs, resource use, improvement projects and savings, with verified savings kept apart from estimates.",
+        "In development"
+      ],
+      [
+        "chat",
+        "EnviroAssist",
+        "AI assistant layer",
+        "Summarises, answers questions from your own records with references, and drafts routine documents for a person to review. It never signs off compliance on its own.",
+        "In development"
+      ]
+    ],
+    "features_eyebrow": "Inside the pilot version",
+    "features_title": "Designed for the <span class=\"script\">whole team</span>",
+    "features": [
+      [
+        "calendar",
+        "Workbench & calendar",
+        "Tasks, inspections, calibrations, and permit and contract expiry dates in one calendar."
+      ],
+      [
+        "search",
+        "Investigation cases",
+        "Follow an issue from detection to a verified close, with the root cause and evidence attached."
+      ],
+      [
+        "lock",
+        "Evidence vault",
+        "Keep test reports, photos and records with version history and approvals."
+      ],
+      [
+        "book",
+        "Factory memory",
+        "Search your own site's past incidents, decisions and records."
+      ],
+      [
+        "users",
+        "Shift handover",
+        "Pass open issues clearly from one shift to the next."
+      ],
+      [
+        "helmet",
+        "UNA Expert Connect",
+        "Ask UNA engineers to review a finding or support corrective action."
+      ]
+    ],
+    "gallery_eyebrow": "Pilot version",
+    "gallery_title": "A look at the <span class=\"script\">screens</span>",
+    "gallery_note": "Screens from the pilot version in Bahasa Malaysia, using a sample factory and simulated data. They show no real client data and are not DOE certification.",
+    "shots": [
+      [
+        "command-centre",
+        "Environmental Command Centre"
+      ],
+      [
+        "envirocheck",
+        "EnviroCheck: legal register"
+      ],
+      [
+        "envirosense",
+        "EnviroSense: IETS readings (simulated)"
+      ],
+      [
+        "investigation",
+        "Shared investigation case"
+      ]
+    ],
+    "diff_eyebrow": "What makes it different",
+    "diff_title": "Software backed by <span class=\"script\">engineers</span>",
+    "diff": [
+      [
+        "helmet",
+        "Engineers behind it",
+        "Built by an environmental technology company that also carries out site assessments, supplies products and delivers engineering work."
+      ],
+      [
+        "shield-check",
+        "People stay in charge",
+        "Every finding is closed by a named person with evidence. The platform supports decisions; it does not replace them."
+      ],
+      [
+        "handshake",
+        "Connected to our services",
+        "Works hand in hand with the Discovery Session, the Environmental Health Check and UNA products."
+      ]
+    ],
+    "pilot_eyebrow": "2027 pilot programme",
+    "pilot_title": "Help us <span class=\"script\">shape it</span>",
+    "pilot_text": "We are inviting a small group of factories in Northern Malaysia and the Klang Valley to use EnviroUnity at one plant during 2027 and tell us what works. Pilot sites help decide which features come first.",
+    "pilot_for": "Suited to factories with an IETS, an air pollution control system or scheduled waste, and a plant team ready to share feedback.",
+    "pilot_steps": [
+      "Register your interest",
+      "Short call about your site",
+      "We set up your site profile",
+      "Pilot runs at your plant in 2027"
+    ],
+    "wa_text": "Hi UNA Envirotech, I am interested in the UNA EnviroUnity 2027 pilot programme.",
+    "whatsapp": "WhatsApp us",
+    "credit": "UNA EnviroUnity, including EnviroCheck, EnviroSense, EnviroValue and EnviroAssist, is the brainchild of Abdul Mu'iz Abu Bakar, Managing Director of UNA Envirotech, who conceived, designed and built the platform.",
+    "credit_link": "Meet our leadership",
+    "note": "UNA EnviroUnity is in development. Features, names and availability may change before launch. Demo screens use simulated data.",
+    "view_larger": "View larger"
   }
 }

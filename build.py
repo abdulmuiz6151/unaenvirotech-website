@@ -42,6 +42,7 @@ PAGES = {
     "prod_test": ("product_category.html", "products/test-kits/", "prod_test"),
     "prod_spill": ("product_category.html", "products/spill-kits/", "prod_spill"),
     "health_check": ("health_check.html", "health-check/", "ehc"),
+    "envirounity": ("envirounity.html", "envirounity/", "eu"),
     "projects": ("projects.html", "projects/", "projects"),
     "self_check": ("self_check.html", "self-check/", "self_check"),
     "contact": ("contact.html", "contact/", "contact"),
@@ -194,10 +195,11 @@ def org_jsonld():
                 "UNA Environmental Health Check", "Environmental compliance advisory (DOE)",
                 "Industrial wastewater and IETS treatment", "Air pollution control systems",
                 "Scheduled waste management", "Sustainability and ESG reporting", "Environmental monitoring",
-                "Environmental training"]]},
+                "Environmental training", "Environmental products and supplies",
+                "UNA EnviroUnity environmental monitoring platform (2027 pilot programme)"]]},
         "sameAs": [COMPANY["linkedin"]],
         "knowsAbout": ["Environmental consultancy", "Wastewater treatment", "Air pollution control",
-                        "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring"],
+                        "Environmental compliance", "ESG", "Sustainability", "Environmental monitoring", "Environmental monitoring software"],
     }
     return data
 

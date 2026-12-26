@@ -58,7 +58,8 @@
     "health_check": "Pemeriksaan Kesihatan",
     "projects": "Projek",
     "contact": "Hubungi",
-    "articles": "Artikel"
+    "articles": "Artikel",
+    "envirounity": "EnviroUnity"
   },
   "home": {
     "title": "Perunding Alam Sekitar Pulau Pinang | UNA Envirotech",
@@ -66,7 +67,7 @@
     "hero_h1_a": "Innovating Green",
     "hero_h1_b": "Solution",
     "hero_sub": "Penyelesaian Alam Sekitar untuk Masa Depan yang <b class=\"hl-blue\">Lebih Bersih</b> dan <b class=\"hl-green\">Lebih Hijau</b>",
-    "hero_desc": "Kami menggabungkan kepakaran kejuruteraan, penyelidikan saintifik dan teknologi lestari untuk menyampaikan penyelesaian alam sekitar yang boleh dipercayai, kos efektif dan praktikal.",
+    "hero_desc": "Kami menggabungkan kepakaran kejuruteraan, penyelidikan saintifik, produk alam sekitar dan teknologi digital untuk menyampaikan penyelesaian alam sekitar yang boleh dipercayai, kos efektif dan praktikal.",
     "hero_btn1": "Penyelesaian Kami",
     "hero_btn2": "Hubungi Kami",
     "strip": [
@@ -97,7 +98,7 @@
     ],
     "who_eyebrow": "Siapa Kami",
     "who_title": "Penyedia <span class=\"script\">Penyelesaian</span> Teknologi & Kejuruteraan Alam Sekitar",
-    "who_text": "UNA Envirotech menyampaikan penyelesaian alam sekitar yang inovatif dan praktikal bagi membantu industri mencapai kecemerlangan alam sekitar, kecekapan operasi dan pertumbuhan lestari. Kami bukan sekadar perunding, dan bukan sekadar pembekal: kami Rakan Teknologi Alam Sekitar anda.",
+    "who_text": "UNA Envirotech menyampaikan penyelesaian alam sekitar yang inovatif dan praktikal bagi membantu industri mencapai kecemerlangan alam sekitar, kecekapan operasi dan pertumbuhan lestari. Kami bukan sekadar perunding, dan bukan sekadar pembekal: kami menasihati, membekal dan membina teknologi alam sekitar sebagai Rakan Teknologi Alam Sekitar anda.",
     "who_checks": [
       "Proses Lebih Bersih",
       "Operasi Lestari",
@@ -208,7 +209,52 @@
         "leaf",
         "Impak Lestari"
       ]
-    ]
+    ],
+    "journey_eyebrow": "Cara kami bekerja bersama anda",
+    "journey_title": "Dari perbincangan pertama hingga <span class=\"script\">pemantauan pintar</span>",
+    "journey_text": "UNA lebih daripada sebuah firma perunding. Kami menasihati, menilai, membekalkan produk dan membina teknologi alam sekitar, supaya anda boleh bermula di mana perlu dan berkembang bersama kami.",
+    "journey": [
+      [
+        "chat",
+        "01",
+        "Konsultasi & Sesi Penerokaan Percuma",
+        "Sesi percuma 30 hingga 60 minit untuk memahami tapak, cabaran dan matlamat anda.",
+        "book",
+        "Tempah sesi"
+      ],
+      [
+        "clipboard",
+        "02",
+        "Pemeriksaan Kesihatan Alam Sekitar&trade;",
+        "Pemeriksaan berstruktur premis anda dengan laporan jelas dan tindakan mengikut keutamaan.",
+        "health_check",
+        "Tentang Pemeriksaan"
+      ],
+      [
+        "box",
+        "03",
+        "Produk & Kejuruteraan",
+        "Lima kategori produk, dari bahan kimia rawatan air hingga kit tumpahan, serta penambahbaikan kejuruteraan yang praktikal.",
+        "products",
+        "Lihat produk"
+      ],
+      [
+        "monitor",
+        "04",
+        "Penyelesaian Digital",
+        "UNA EnviroUnity, platform kami untuk pematuhan, pemantauan dan prestasi kos, kini dibuka untuk program perintis 2027.",
+        "envirounity",
+        "Terokai EnviroUnity"
+      ]
+    ],
+    "eu_eyebrow": "Teknologi alam sekitar",
+    "eu_title": "Memperkenalkan UNA <span class=\"script\">EnviroUnity</span>",
+    "eu_text": "Satu platform untuk pematuhan, pemantauan dan prestasi kos alam sekitar kilang anda, dengan empat produk: EnviroCheck, EnviroSense, EnviroValue dan EnviroAssist.",
+    "eu_badge": "Program Perintis 2027",
+    "eu_btn1": "Terokai EnviroUnity",
+    "eu_btn2": "Sertai perintis",
+    "eu_img_alt": "Environmental Command Centre UNA EnviroUnity, versi perintis dengan data simulasi",
+    "eu_caption": "Versi perintis &middot; data simulasi"
   },
   "values": [
     [
@@ -237,7 +283,7 @@
     "story": [
       "UNA Envirotech Sdn Bhd ditubuhkan pada 2026 dan berpangkalan di Kepala Batas, Pulau Pinang. Kami bermula dengan satu idea mudah: industri tidak sepatutnya perlu memilih antara pertumbuhan dan melindungi alam sekitar.",
       "Kami membantu pelanggan meningkatkan pematuhan, mengurangkan kos operasi dan mencapai matlamat kelestarian. Pasukan kami menghimpunkan pengalaman dalam kejuruteraan kimia dan alam sekitar, penyelidikan gunaan, serta pengurusan program awam berskala besar.",
-      "Kami bukan sekadar perunding dan bukan sekadar pembekal. Kami bersama pelanggan dari perbincangan pertama hingga perkongsian jangka panjang."
+      "Kami bukan sekadar perunding dan bukan sekadar pembekal. Kami menasihati, membekalkan produk alam sekitar dan membina alat digital kami sendiri, termasuk platform UNA EnviroUnity, serta bersama pelanggan dari perbincangan pertama hingga perkongsian jangka panjang."
     ],
     "facts": [
       [
@@ -274,12 +320,12 @@
       [
         "Penyelesaian",
         "Kejuruteraan & Penambahbaikan",
-        "Penyelesaian praktikal dan kos efektif, direka dan dilaksanakan bersama pasukan anda."
+        "Penyelesaian praktikal dan kos efektif serta produk alam sekitar, direka dan dilaksanakan bersama pasukan anda."
       ],
       [
         "Perkongsian",
         "Sokongan Berterusan",
-        "Pemantauan, latihan dan penambahbaikan berterusan seiring pertumbuhan operasi anda."
+        "Pemantauan, latihan dan penambahbaikan berterusan seiring pertumbuhan operasi anda, termasuk pemantauan digital melalui UNA EnviroUnity (program perintis 2027)."
       ]
     ],
     "lead_eyebrow": "Kepimpinan",
@@ -316,6 +362,7 @@
             "Mu'iz menerajui strategi, pembangunan perniagaan, kewangan dan perkongsian UNA Envirotech. Beliau membawa lebih 15 tahun pengalaman mengurus program pembiayaan awam, dengan portfolio hampir RM200 juta di bawah dua inisiatif nasional.",
             "Di Northern Corridor Implementation Authority (NCIA), beliau menerajui program Dana Usahawan NCER bernilai RM95 juta dari 2019 hingga 2025. Program ini membantu merealisasikan lebih RM1.5 bilion pelaburan dan lebih 4,000 peluang pekerjaan di wilayah utara. Sebelum itu, di CREST, beliau mengurus portfolio geran penyelidikan dan pembangunan (R&amp;D) bernilai RM100 juta yang menyokong 165 projek elektrik dan elektronik, menghubungkan universiti, industri dan kerajaan.",
             "Kerja beliau sentiasa berada di titik pertemuan kerajaan, industri, institusi kewangan dan akademia. Rangkaian ini kini membantu pelanggan UNA bergerak daripada dapatan kepada tindakan praktikal yang dibiayai.",
+            "UNA EnviroUnity, termasuk EnviroCheck, EnviroSense, EnviroValue dan EnviroAssist, ialah cetusan idea Mu'iz, yang mencipta konsep, mereka bentuk dan membina platform ini. Ia menggabungkan pengalaman beliau dalam pengurusan program, kewangan dan sistem digital dengan kerja kejuruteraan UNA.",
             "Mu'iz memiliki MBA dari Universiti Sains Malaysia (USM) dengan kepujian (distinction) dan Ijazah Sarjana Muda Kewangan dari Universiti Tenaga Nasional (UNITEN). Beliau calon PhD Perakaunan di USM dan calon Chartered Institute of Management Accountants (CIMA)."
           ]
         },
@@ -355,7 +402,8 @@
         [
           "MBA (USM), Ijazah Sarjana Muda Kewangan (UNITEN); calon PhD (USM)",
           "15+ tahun mengurus program dan portfolio geran kerajaan",
-          "Menerajui pemasaran, jualan dan hubungan pelanggan"
+          "Menerajui pemasaran, jualan dan hubungan pelanggan",
+          "Mencipta konsep, mereka bentuk dan membina UNA EnviroUnity"
         ]
       ],
       [
@@ -479,7 +527,11 @@
       "PKS",
       "Agensi Kerajaan",
       "Universiti & Penyelidikan"
-    ]
+    ],
+    "digital_eyebrow": "Penyelesaian Digital",
+    "digital_title": "UNA <span class=\"script\">EnviroUnity</span>",
+    "digital_text": "Platform alam sekitar kami untuk kilang menghimpunkan penjejakan pematuhan (EnviroCheck), pemantauan (EnviroSense), kos dan nilai (EnviroValue) serta lapisan pembantu AI (EnviroAssist). Kini dibuka untuk program perintis 2027.",
+    "digital_btn": "Terokai EnviroUnity"
   },
   "ehc": {
     "title": "Pemeriksaan Kesihatan Alam Sekitar Kilang | UNA Envirotech",
@@ -1339,6 +1391,7 @@
       "Latihan",
       "Produk & Bekalan (Sebut Harga)",
       "Sesi Penerokaan Alam Sekitar Percuma",
+      "Program Perintis UNA EnviroUnity 2027",
       "Lain-lain"
     ],
     "f_message": "Mesej",
@@ -1507,5 +1560,161 @@
     "copied": "Pautan disalin",
     "back": "Semua artikel",
     "note": "Artikel ini ialah maklumat umum, bukan nasihat undang-undang. Semak keperluan terkini Jabatan Alam Sekitar (JAS) untuk premis anda."
+  },
+  "eu": {
+    "title": "UNA EnviroUnity | Platform Pemantauan Alam Sekitar",
+    "description": "UNA EnviroUnity menghimpunkan pematuhan, pemantauan dan prestasi kos alam sekitar kilang dalam satu platform. Sertai program perintis 2027.",
+    "h1": "UNA EnviroUnity",
+    "lead": "Satu platform yang menghimpunkan pematuhan, pemantauan dan prestasi kos alam sekitar kilang anda dalam satu paparan, dibina oleh syarikat teknologi alam sekitar untuk pasukan yang mengendalikan loji.",
+    "badge": "Program Perintis 2027 &middot; Dalam pembangunan",
+    "btn_join": "Sertai program perintis 2027",
+    "btn_screens": "Lihat paparan",
+    "problem_eyebrow": "Mengapa kami membinanya",
+    "problem_title": "Kerja alam sekitar masih <span class=\"script\">berselerak</span>",
+    "problems": [
+      [
+        "file",
+        "Rekod di terlalu banyak tempat",
+        "Bacaan, buku log, permit dan keputusan ujian disimpan dalam hamparan, fail kertas dan kumpulan sembang."
+      ],
+      [
+        "clock",
+        "Masalah dikesan lewat",
+        "Isu selalunya hanya muncul selepas sampel gagal, aduan atau pemeriksaan Jabatan Alam Sekitar (JAS)."
+      ],
+      [
+        "users",
+        "Pegawai tenggelam dalam kertas kerja",
+        "Pegawai alam sekitar menghabiskan berjam-jam menyusun rekod, bukan menambah baik loji."
+      ],
+      [
+        "chart-up",
+        "Kos tidak dikaitkan dengan hasil",
+        "Kos bahan kimia, tenaga dan sisa jarang dikaitkan dengan prestasi sebenar sistem rawatan."
+      ]
+    ],
+    "platform_eyebrow": "Satu platform, empat produk",
+    "platform_title": "Dibina mengikut cara kilang <span class=\"script\">sebenarnya bekerja</span>",
+    "platform_text": "Semuanya bermula di Environmental Command Centre: satu skrin utama yang menunjukkan perkara kritikal hari ini, tugasan yang perlu disiapkan dan kes yang sedang disiasat. Setiap produk menambah lapisannya sendiri.",
+    "products": [
+      [
+        "clipboard",
+        "EnviroCheck",
+        "Penjejakan pematuhan",
+        "Menukar dapatan Pemeriksaan Kesihatan Alam Sekitar (EHC) kepada penjejak langsung: daftar perundangan, dapatan, tindakan dan bukti, masing-masing dengan pemilik dan tarikh akhir.",
+        "Perintis 2027"
+      ],
+      [
+        "meter",
+        "EnviroSense",
+        "Pemantauan & pematuhan",
+        "Bacaan harian, stok bahan kimia, permit dan amaran awal untuk sistem rawatan efluen industri (IETS), kawalan pencemaran udara dan buangan terjadual, disemak berbanding had anda. Sambungan sensor sedang dibangunkan bersama tapak perintis.",
+        "Perintis 2027"
+      ],
+      [
+        "chart-up",
+        "EnviroValue",
+        "Kos & nilai",
+        "Menunjukkan sisi kewangan prestasi alam sekitar: kos rawatan, penggunaan sumber, projek penambahbaikan dan penjimatan, dengan penjimatan yang disahkan diasingkan daripada anggaran.",
+        "Dalam pembangunan"
+      ],
+      [
+        "chat",
+        "EnviroAssist",
+        "Lapisan pembantu AI",
+        "Meringkaskan, menjawab soalan daripada rekod anda sendiri berserta rujukan, dan mendraf dokumen rutin untuk disemak oleh manusia. Ia tidak sekali-kali mengesahkan pematuhan sendiri.",
+        "Dalam pembangunan"
+      ]
+    ],
+    "features_eyebrow": "Dalam versi perintis",
+    "features_title": "Direka untuk <span class=\"script\">seluruh pasukan</span>",
+    "features": [
+      [
+        "calendar",
+        "Workbench & kalendar",
+        "Tugasan, pemeriksaan, kalibrasi, serta tarikh tamat permit dan kontrak dalam satu kalendar."
+      ],
+      [
+        "search",
+        "Kes siasatan",
+        "Jejaki isu dari pengesanan hingga penutupan yang disahkan, berserta punca dan bukti."
+      ],
+      [
+        "lock",
+        "Evidence vault",
+        "Simpan laporan ujian, gambar dan rekod dengan sejarah versi dan kelulusan."
+      ],
+      [
+        "book",
+        "Factory memory",
+        "Cari insiden, keputusan dan rekod lampau tapak anda sendiri."
+      ],
+      [
+        "users",
+        "Serah tugas syif",
+        "Serahkan isu terbuka dengan jelas dari satu syif ke syif seterusnya."
+      ],
+      [
+        "helmet",
+        "UNA Expert Connect",
+        "Minta jurutera UNA menyemak dapatan atau membantu tindakan pembetulan."
+      ]
+    ],
+    "gallery_eyebrow": "Versi perintis",
+    "gallery_title": "Tinjauan <span class=\"script\">paparan</span>",
+    "gallery_note": "Paparan daripada versi perintis, menggunakan kilang contoh dan data simulasi. Tiada data pelanggan sebenar dan bukan pensijilan JAS.",
+    "shots": [
+      [
+        "command-centre",
+        "Environmental Command Centre"
+      ],
+      [
+        "envirocheck",
+        "EnviroCheck: daftar perundangan"
+      ],
+      [
+        "envirosense",
+        "EnviroSense: bacaan IETS (simulasi)"
+      ],
+      [
+        "investigation",
+        "Kes siasatan dikongsi"
+      ]
+    ],
+    "diff_eyebrow": "Apa yang membezakannya",
+    "diff_title": "Perisian disokong <span class=\"script\">jurutera</span>",
+    "diff": [
+      [
+        "helmet",
+        "Jurutera di belakangnya",
+        "Dibina oleh syarikat teknologi alam sekitar yang turut menjalankan penilaian tapak, membekalkan produk dan melaksanakan kerja kejuruteraan."
+      ],
+      [
+        "shield-check",
+        "Manusia tetap memutuskan",
+        "Setiap dapatan ditutup oleh individu yang dinamakan berserta bukti. Platform menyokong keputusan, bukan menggantikannya."
+      ],
+      [
+        "handshake",
+        "Bersambung dengan servis kami",
+        "Bergerak seiring dengan Sesi Penerokaan, Pemeriksaan Kesihatan Alam Sekitar dan produk UNA."
+      ]
+    ],
+    "pilot_eyebrow": "Program perintis 2027",
+    "pilot_title": "Bantu kami <span class=\"script\">membentuknya</span>",
+    "pilot_text": "Kami menjemput sekumpulan kecil kilang di Utara Malaysia dan Lembah Klang untuk menggunakan EnviroUnity di satu loji sepanjang 2027 dan berkongsi apa yang berkesan. Tapak perintis membantu menentukan ciri mana didahulukan.",
+    "pilot_for": "Sesuai untuk kilang yang mempunyai IETS, sistem kawalan pencemaran udara atau buangan terjadual, dan pasukan loji yang bersedia berkongsi maklum balas.",
+    "pilot_steps": [
+      "Daftar minat anda",
+      "Panggilan ringkas tentang tapak anda",
+      "Kami sediakan profil tapak anda",
+      "Perintis berjalan di loji anda pada 2027"
+    ],
+    "wa_text": "Hai UNA Envirotech, saya berminat dengan program perintis UNA EnviroUnity 2027.",
+    "whatsapp": "WhatsApp kami",
+    "credit": "UNA EnviroUnity, termasuk EnviroCheck, EnviroSense, EnviroValue dan EnviroAssist, ialah cetusan idea Abdul Mu'iz Abu Bakar, Pengarah Urusan UNA Envirotech, yang mencipta konsep, mereka bentuk dan membina platform ini.",
+    "credit_link": "Kenali kepimpinan kami",
+    "note": "UNA EnviroUnity masih dalam pembangunan. Ciri, nama dan ketersediaan mungkin berubah sebelum pelancaran. Paparan demo menggunakan data simulasi.",
+    "view_larger": "Lihat lebih besar"
   }
 }
