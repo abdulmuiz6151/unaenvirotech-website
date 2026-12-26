@@ -158,7 +158,7 @@
       </div>
     </div>
     <figure class="hj-eu__media reveal">
-      <a href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="{{ h.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
+      <a href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}command-centre-sm.webp" alt="{{ h.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
       <figcaption>{{ h.eu_caption|safe }}</figcaption>
     </figure>
   </div>

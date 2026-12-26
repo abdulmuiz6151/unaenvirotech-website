@@ -40,7 +40,7 @@
       <p class="lead">{{ s.digital_text }}</p>
       <a class="btn btn--green" href="{{ link('envirounity') }}">{{ s.digital_btn }} {{ icon('arrow')|safe }}</a>
     </div>
-    <a class="eu-sol__media" href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="{{ t.home.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
+    <a class="eu-sol__media" href="{{ link('envirounity') }}"><img src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}command-centre-sm.webp" alt="{{ t.home.eu_img_alt }}" width="720" height="450" loading="lazy"></a>
   </div>
 </section>
 

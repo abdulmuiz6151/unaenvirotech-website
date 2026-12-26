@@ -17,8 +17,8 @@
       </div>
     </div>
     <div class="eu-hero__media" aria-hidden="true">
-      <img class="eu-hero__desk" src="{{ root }}assets/img/envirounity/command-centre-sm.webp" alt="" width="720" height="450">
-      <img class="eu-hero__phone" src="{{ root }}assets/img/envirounity/phone.webp" alt="" width="390" height="844">
+      <img class="eu-hero__desk" src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}command-centre-sm.webp" alt="" width="720" height="450">
+      <img class="eu-hero__phone" src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}phone.webp" alt="" width="390" height="844">
     </div>
   </div>
   {{ wave() }}
@@ -69,7 +69,7 @@
     <div class="eu-gallery">
       {% for s in e.shots %}
       <figure class="reveal">
-        <a href="{{ root }}assets/img/envirounity/{{ s[0] }}.webp" target="_blank" rel="noopener" aria-label="{{ e.view_larger }}: {{ s[1] }}"><img src="{{ root }}assets/img/envirounity/{{ s[0] }}-sm.webp" alt="{{ s[1] }}" width="720" height="450" loading="lazy"></a>
+        <a href="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}{{ s[0] }}.webp" target="_blank" rel="noopener" aria-label="{{ e.view_larger }}: {{ s[1] }}"><img src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}{{ s[0] }}-sm.webp" alt="{{ s[1] }}" width="720" height="450" loading="lazy"></a>
         <figcaption>{{ s[1] }}</figcaption>
       </figure>
       {% endfor %}
