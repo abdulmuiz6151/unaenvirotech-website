@@ -715,3 +715,10 @@ a.offer-badge u { color: var(--green-dark); font-weight: 700; }
   font-size: 1.6rem; line-height: 1; color: #8a96a3; cursor: pointer; }
 @keyframes a2hs-in { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (max-width: 560px) { .a2hs { bottom: 86px; } }
+/* EnviroUnity demo link (private, behind login): same pill as Staff Portal, in UNA green */
+.staff-link--demo { border-color: var(--green, #1E7A46); color: var(--green, #1E7A46); }
+.staff-link--demo:hover { background: var(--green, #1E7A46); color: #fff; }
+/* Header room: the CTA was being cut off at 1441-1919px; with the Demo link added, keep the two pills icon-only until there is space */
+@media (min-width: 1081px) and (max-width: 1919px) { .staff-link span { display: none; } .staff-link { padding: 8px; } .header-actions { gap: 10px; } }
+@media (min-width: 1081px) and (max-width: 2100px) { .staff-link--demo span { display: none; } .staff-link--demo { padding: 8px; } }
+@media (min-width: 1081px) and (max-width: 1919px) { .header-actions .btn { display: none; } }

@@ -47,6 +47,7 @@
     </nav>
     <div class="header-actions">
       <a class="staff-link" href="{{ company.staff_portal }}" rel="nofollow noopener" title="{{ t.ui.staff_portal }}">{{ icon('lock')|safe }}<span>{{ t.ui.staff_portal }}</span></a>
+      <a class="staff-link staff-link--demo" href="{{ company.envirounity_demo }}" rel="nofollow noopener" title="{{ t.ui.envirounity_demo }}" aria-label="{{ t.ui.envirounity_demo }}">{{ icon('present')|safe }}<span>Demo</span></a>
       <div class="lang" role="navigation" aria-label="Language">
         {% for l in languages %}<a href="{{ lang_link(l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == t.lang %} class="active" aria-current="true"{% endif %}>{{ l.label }}</a>{% endfor %}
       </div>
@@ -108,6 +109,7 @@
         <a href="{{ link('disclaimer') }}">{{ t.ui.disclaimer }}</a>
         {% if analytics.ga4 or analytics.clarity %}<button type="button" class="link-btn" data-cookie-settings>{{ t.ui.cookie_settings }}</button>{% endif %}
         <a class="footer-staff" href="{{ company.staff_portal }}" rel="nofollow noopener">{{ icon('lock')|safe }}{{ t.ui.staff_portal }}</a>
+        <a class="footer-staff" href="{{ company.envirounity_demo }}" rel="nofollow noopener">{{ icon('present')|safe }}{{ t.ui.envirounity_demo }}</a>
       </nav>
       <p>{{ t.ui.footer_disclaimer }} <a href="{{ link('disclaimer') }}">{{ t.ui.disclaimer }}</a>.</p>
     </div>

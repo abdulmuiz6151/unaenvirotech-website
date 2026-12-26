@@ -107,6 +107,7 @@ COMPANY = {
     "email": "info@unaenvirotech.com",
     "linkedin": "https://www.linkedin.com/company/143883030/",
     "staff_portal": "https://una-uems.abdulmuiz6151.workers.dev/",
+    "envirounity_demo": "https://una-envirounity.abdulmuiz6151.workers.dev/",
 }
 
 
