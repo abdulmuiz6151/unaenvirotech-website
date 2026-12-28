@@ -715,7 +715,8 @@ html.pj-lock { overflow: hidden; }
 .art-cta b { font-size: 1.1rem; }
 .art-cta p { margin: 4px 0 0; opacity: .9; }
 .art-cta__btns { display: flex; flex-wrap: wrap; gap: 10px; }
-.art-cta .btn--ghost { color: #fff; border-color: rgba(255,255,255,.6); }
+.art-cta .btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.6); }
+.art-cta .btn--ghost:hover { background: rgba(255,255,255,.15); color: #fff; }
 .art-cta .btn svg { width: 18px; height: 18px; }
 .art-share { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 16px 0; border-top: 1px solid #E3EAF0; border-bottom: 1px solid #E3EAF0; }
 .art-share b { margin-right: 6px; }
@@ -864,3 +865,24 @@ html.pj-lock { overflow: hidden; }
 .eu-uf__hi svg { flex: none; width: 20px; height: 20px; stroke: #fff; }
 @media (max-width: 960px) { .eu-uf ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 600px) { .eu-uf ul { grid-template-columns: 1fr; } .eu-uf { padding: 24px 20px; } }
+
+/* Article brochure, related articles and accessible long-form tables */
+.art-body h2 { font-size: clamp(1.25rem, 2.6vw, 1.55rem); color: var(--navy-deep); margin: 1.6em 0 .55em; }
+.art-body p { overflow-wrap: anywhere; }
+.art-body a, .art-related a { color: #0D5C33; text-decoration: underline; text-underline-offset: 3px; }
+.art-table { overflow-x: auto; margin: 1.25rem 0; }
+.art-table table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.art-table th, .art-table td { text-align: left; padding: 12px; border: 1px solid #D6EADB; vertical-align: top; }
+.art-table th { background: #0D5C33; color: #fff; }
+.art-table tbody tr:nth-child(even) { background: #F3F9F5; }
+.art-brochure { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 20px; background: #F1F8F3; border: 1px solid #D6EADB; border-radius: 16px; margin-top: 28px; color: var(--navy-deep); }
+.art-brochure__icon { width: 42px; height: 42px; flex: 0 0 42px; color: #0D5C33; }
+.art-brochure__icon svg { width: 100%; height: 100%; }
+.art-brochure p { margin: 3px 0 0; font-size: .85rem; color: var(--muted); }
+.art-brochure .btn { margin-left: auto; }
+.art-related { margin: 28px 0; }
+.art-related h2 { font-size: 1.2rem; }
+.art-related ul { padding: 0; list-style: none; }
+.art-related li { padding: 10px 0; border-bottom: 1px solid #E3EAF0; }
+.art-related svg { width: 16px; height: 16px; vertical-align: middle; }
+@media (max-width: 550px) { .art-brochure .btn { width: 100%; margin-left: 0; justify-content: center; } }

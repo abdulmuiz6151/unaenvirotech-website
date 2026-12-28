@@ -1,325 +1,525 @@
 {
- "tags": {
-  "article": [
-   "file-pen",
-   "Article",
-   "Artikel"
-  ],
-  "news": [
-   "present",
-   "News",
-   "Berita"
-  ],
-  "event": [
-   "calendar",
-   "Events",
-   "Acara"
-  ],
-  "scheduled-waste": [
-   "trash",
-   "Scheduled Waste",
-   "Buangan Terjadual"
-  ],
-  "wastewater": [
-   "drop",
-   "Wastewater & IETS",
-   "Air Sisa & IETS"
-  ],
-  "doe-compliance": [
-   "shield-check",
-   "DOE Compliance",
-   "Pematuhan JAS"
-  ],
-  "air": [
-   "wind",
-   "Air Pollution",
-   "Pencemaran Udara"
-  ],
-  "chemicals": [
-   "flask",
-   "Water Treatment Chemicals",
-   "Kimia Rawatan Air"
-  ],
-  "esg": [
-   "leaf",
-   "ESG & Sustainability",
-   "ESG & Kelestarian"
+  "tags": {
+    "article": [
+      "file-pen",
+      "Article",
+      "Artikel"
+    ],
+    "news": [
+      "present",
+      "News",
+      "Berita"
+    ],
+    "event": [
+      "calendar",
+      "Events",
+      "Acara"
+    ],
+    "scheduled-waste": [
+      "trash",
+      "Scheduled Waste",
+      "Buangan Terjadual"
+    ],
+    "wastewater": [
+      "drop",
+      "Wastewater & IETS",
+      "Air Sisa & IETS"
+    ],
+    "doe-compliance": [
+      "shield-check",
+      "DOE Compliance",
+      "Pematuhan JAS"
+    ],
+    "air": [
+      "wind",
+      "Air Pollution",
+      "Pencemaran Udara"
+    ],
+    "chemicals": [
+      "flask",
+      "Water Treatment Chemicals",
+      "Kimia Rawatan Air"
+    ],
+    "esg": [
+      "leaf",
+      "ESG & Sustainability",
+      "ESG & Kelestarian"
+    ],
+    "solutions": [
+      "gear",
+      "Environmental Solutions",
+      "Penyelesaian Alam Sekitar"
+    ],
+    "health-check": [
+      "clipboard",
+      "Environmental Health Check",
+      "Pemeriksaan Kesihatan Alam Sekitar"
+    ],
+    "digital": [
+      "monitor",
+      "Digital Monitoring",
+      "Pemantauan Digital"
+    ],
+    "products": [
+      "box",
+      "Products & Supplies",
+      "Produk & Bekalan"
+    ]
+  },
+  "items": [
+    {
+      "slug": "industrial-environmental-solutions-malaysia",
+      "date": "2026-12-28",
+      "type": "article",
+      "tags": [
+        "solutions",
+        "wastewater",
+        "doe-compliance"
+      ],
+      "cover": "articles/services-and-products",
+      "inline": "",
+      "cta": "solutions",
+      "brochure": {
+        "file": "una-envirotech-services-and-products.pdf",
+        "title": "UNA Services & Products Brochure"
+      },
+      "related": [
+        "environmental-health-check-malaysia",
+        "industrial-water-treatment-chemicals-and-supplies",
+        "una-envirounity-environmental-monitoring-system"
+      ],
+      "illustrative": true,
+      "en": {
+        "title": "Industrial Environmental Solutions in Malaysia: Check, Improve and Monitor with UNA Envirotech",
+        "seo_title": "Industrial Environmental Solutions Malaysia | UNA Envirotech",
+        "description": "Explore UNA Envirotech's environmental health checks, treatment products and planned digital monitoring platform for Malaysian industrial facilities.",
+        "lead": "Industrial environmental management is about more than keeping records or responding when an operational problem occurs. It requires an understanding of site conditions, the right treatment approach, suitable products and dependable information to guide everyday decisions.",
+        "points": [
+          [
+            "clipboard",
+            "Environmental checking"
+          ],
+          [
+            "box",
+            "Treatment products and supplies"
+          ],
+          [
+            "monitor",
+            "Digital monitoring (2027 pilot)"
+          ]
+        ],
+        "body": "<p>For factory owners, plant managers, environmental officers and engineering teams, the challenge is often knowing where to begin. A treatment issue may involve equipment, operating practices, chemical selection or monitoring. Addressing only one part of the picture may not reveal the underlying problem.</p>\n<p><strong>UNA Envirotech Sdn. Bhd.</strong>, based in Kepala Batas, Pulau Pinang, brings together three complementary environmental offerings for industrial facilities in Malaysia: environmental checking and engineering solutions, environmental products and supplies, and a digital environmental monitoring platform in development.</p>\n<h2>1. Environmental checking and engineering solutions</h2>\n<p>Every industrial site is different. An environmental assessment helps establish a clearer picture of existing conditions, highlight gaps and identify practical opportunities for improvement.</p>\n<p>Our starting point is the <strong>Free Environmental Discovery Session</strong>: a 30–60 minute discussion with our technical team, at no cost and without obligation. We discuss your facility, treatment systems, current challenges and objectives before advising on a suitable next step.</p>\n<p>The UNA Environmental Health Check™ (EHC) provides a structured site assessment across six key areas: environmental management, water and wastewater, air pollution control, waste management, sustainability and ESG, and site conditions.</p>\n<p>Clients can select a general Environmental Health Check (Package A), a focused Technical Health Check (Package B), or Corrective Action &amp; Improvement support (Package C). Each package is quoted in writing based on the site.</p>\n<p>Our engineering solution areas include:</p>\n<ul>\n<li>Water and wastewater treatment.</li>\n<li>Air pollution control and energy audits.</li>\n<li>Environmental monitoring and sampling.</li>\n<li>Sustainability and environmental, social and governance (ESG) support.</li>\n<li>Engineering and environmental compliance consultancy.</li>\n<li>Research and technology.</li>\n</ul>\n<p>The objective is not simply to produce a report. It is to help clients understand their priorities and identify practical next steps.</p>\n<h2>2. Environmental products and supplies</h2>\n<p>Effective treatment also depends on the suitability of the materials and instruments used in daily operations. UNA Envirotech supplies products that support environmental treatment and operational monitoring, including:</p>\n<ul>\n<li>Water treatment chemicals such as coagulants, flocculants and pH adjusters.</li>\n<li>Granular, powdered and acid-washed activated carbon.</li>\n<li>Ion exchange resin and regeneration salt.</li>\n<li>Test kits, meters and reagents for operational monitoring.</li>\n<li>Spill kits, absorbents and spill containment products.</li>\n</ul>\n<p>Rather than recommending a chemical solely on its price or name, our approach is to understand the process and its requirements. Where appropriate, a site jar test helps inform chemical selection and dosing recommendations. Hazardous products are supplied with safety data sheets in Bahasa Malaysia and English.</p>\n<p>Products are quoted according to grade, quantity and application.</p>\n<h2>3. Digital environmental monitoring with UNA EnviroUnity</h2>\n<p>Our third offering, <strong>UNA EnviroUnity</strong>, is a modular digital environmental platform being developed for a 2027 industrial pilot programme.</p>\n<p>The platform is designed to bring environmental records, monitoring data, corrective actions and treatment cost information into a connected operational view. Its four components are EnviroCheck, EnviroSense, EnviroValue and EnviroAssist.</p>\n<p>The planned implementation options range from a digital foundation for existing records to connecting compatible instruments through an Internet of Things (IoT) gateway and integrating selected online sensors.</p>\n<p>This approach is intended to help facilities start with their current infrastructure and expand according to their needs. EnviroUnity is currently in development; pilot participation and available functionality will be discussed with each participating site.</p>\n<h2>One practical journey, tailored to your site</h2>\n<p>These three offerings are designed to complement one another without requiring customers to purchase them as a bundle.</p>\n<p>A facility can begin with a discovery session or Environmental Health Check, obtain a prioritised action plan, select appropriate treatment products or engineering support, and later explore digital monitoring where suitable. Customers who already know their requirements can also request a product quotation directly.</p>\n<p>By connecting assessment, implementation and monitoring, UNA Envirotech aims to support informed environmental decisions at every stage of industrial operations.</p>\n<h2>Start with a free environmental discovery session</h2>\n<p>Whether you are reviewing an industrial effluent treatment system (IETS), sourcing treatment chemicals or exploring digital environmental monitoring, we welcome the opportunity to understand your requirements.</p>\n<p><strong>UNA Envirotech Sdn. Bhd. — Innovating Green Solution</strong></p>\n<ul>\n<li>Telephone: 04-518 4947 / 011-1211 8547</li>\n<li>Email: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a></li>\n<li>Website: <a href=\"/\">www.unaenvirotech.com</a></li>\n<li>Location: No. 29, Lorong Sena Jaya 1, Taman Sena Jaya, 13200 Kepala Batas, Pulau Pinang, Malaysia.</li>\n</ul>\n<p>Contact our team to arrange your complimentary 30–60 minute discovery session.</p>",
+        "cover_alt": "Environmental engineer reviewing an industrial wastewater treatment facility in Malaysia"
+      }
+    },
+    {
+      "slug": "environmental-health-check-malaysia",
+      "date": "2026-12-28",
+      "type": "article",
+      "tags": [
+        "health-check",
+        "doe-compliance",
+        "wastewater"
+      ],
+      "cover": "articles/environmental-health-check",
+      "inline": "",
+      "cta": "ehc",
+      "brochure": {
+        "file": "una-environmental-health-check.pdf",
+        "title": "Environmental Health Check Brochure"
+      },
+      "related": [
+        "industrial-environmental-solutions-malaysia",
+        "industrial-water-treatment-chemicals-and-supplies",
+        "una-envirounity-environmental-monitoring-system"
+      ],
+      "illustrative": true,
+      "en": {
+        "title": "Environmental Health Check for Malaysian Factories: From Site Assessment to Action Plan",
+        "seo_title": "Environmental Health Check Malaysia | UNA Envirotech",
+        "description": "Understand UNA's Environmental Health Check for factories: six assessment areas, three packages, a site visit and a prioritised action plan.",
+        "lead": "When plant operators face recurring treatment issues, incomplete environmental records or uncertainty about which improvement to prioritise, it can be difficult to decide what to address first. An Environmental Health Check offers a structured starting point.",
+        "points": [
+          [
+            "clipboard",
+            "Six assessment areas"
+          ],
+          [
+            "list",
+            "Three independent packages"
+          ],
+          [
+            "clock",
+            "Report within five working days"
+          ]
+        ],
+        "body": "<p>Unlike a generic checklist, the <strong>UNA Environmental Health Check™ (EHC)</strong> is intended to help industrial facilities understand their site conditions, identify gaps and translate findings into practical next steps.</p>\n<p>It is particularly relevant to factory management, environmental officers, EHS teams, maintenance teams and plant engineers reviewing environmental performance.</p>\n<h2>Begin with a free environmental discovery session</h2>\n<p>Before recommending an assessment, UNA Envirotech offers a complimentary 30–60 minute Environmental Discovery Session with our technical team. We discuss your operations, treatment systems, current challenges and objectives.</p>\n<p>This discussion helps define what should be assessed and whether a broader environmental screening or a focused technical review is more appropriate. The session comes with no cost or obligation.</p>\n<h2>What does the Environmental Health Check assess?</h2>\n<p>Our general assessment covers six key areas:</p>\n<div class=\"art-table\" role=\"region\" aria-label=\"Article comparison table\" tabindex=\"0\"><table>\n<thead>\n<tr>\n<th>Assessment area</th>\n<th>Examples of matters reviewed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Environmental management</td>\n<td>Existing environmental records, responsibilities and action tracking</td>\n</tr>\n<tr>\n<td>Water and wastewater</td>\n<td>Treatment processes, operational records and areas of concern</td>\n</tr>\n<tr>\n<td>Air pollution control</td>\n<td>Relevant control systems, available operating information and maintenance practices</td>\n</tr>\n<tr>\n<td>Waste management</td>\n<td>Waste handling, storage practices and available documentation</td>\n</tr>\n<tr>\n<td>Sustainability and ESG</td>\n<td>Existing initiatives, available information and improvement opportunities</td>\n</tr>\n<tr>\n<td>Site conditions</td>\n<td>Observable site practices and environmental conditions</td>\n</tr>\n</tbody>\n</table></div>\n<p>The exact scope is established according to the agreed assessment package, site characteristics and information available.</p>\n<h2>Three independent assessment and improvement packages</h2>\n<h3>Package A: Environmental Health Check (General)</h3>\n<p>Package A screens all six assessment areas. It is available in three levels, A1 to A3, to suit the site's needs.</p>\n<p>This package is a practical starting point for organisations that want an overall picture of environmental management and a structured list of priorities rather than focusing immediately on a single treatment process.</p>\n<h3>Package B: Technical Health Check</h3>\n<p>Package B offers a more focused review of a selected technical or management area. Depending on the agreed scope, it may address:</p>\n<ul>\n<li>Industrial Effluent Treatment Systems (IETS).</li>\n<li>Air Pollution Control Systems (APCS).</li>\n<li>Scheduled waste management.</li>\n<li>An environmental, social and governance (ESG) baseline.</li>\n</ul>\n<p>This option is appropriate when a site already understands its general challenges but requires a deeper review of a specific area.</p>\n<h3>Package C: Corrective Action &amp; Improvement</h3>\n<p>Once the gaps or improvement opportunities are understood, Package C supports implementation through agreed action plans, training, monitoring and technical studies.</p>\n<p>A client may select this package independently when the improvement requirement is already known. The scope and quotation are agreed in writing before work begins.</p>\n<h2>How an Environmental Health Check works</h2>\n<p><strong>Step 1 — Pre-assessment.</strong> The client shares relevant site information and key documents before the visit so that the team can prepare for the agreed scope.</p>\n<p><strong>Step 2 — Site assessment.</strong> A site visit typically takes half a day to two days, depending on the facility size and assessment requirements.</p>\n<p><strong>Step 3 — Findings and action plan.</strong> UNA provides a report with findings and a prioritised action plan within five working days of the site assessment, as described in our EHC offering.</p>\n<p><strong>Step 4 — Presentation.</strong> Our team explains the findings, discusses the recommended priorities and helps the client understand possible next steps.</p>\n<p>The EHC supports decision-making and improvement planning. It is not a regulatory certification or a guarantee of compliance, and any specialist testing or formal verification should be agreed separately where required.</p>\n<h2>What happens after the Environmental Health Check?</h2>\n<p>Finding a gap is only the beginning. Depending on the findings and agreed scope, UNA Envirotech can provide further support in water and wastewater treatment, air pollution control and energy, environmental monitoring, sustainability and ESG, engineering consultancy, or research and technology.</p>\n<p>We also supply treatment products and monitoring equipment. For participating pilot sites, the planned EnviroCheck component of UNA EnviroUnity is intended to convert selected EHC findings into an organised tracker with owners, due dates and supporting evidence.</p>\n<h2>Request a free discovery session</h2>\n<p>If you want a clearer understanding of your site's environmental performance and practical improvement priorities, start by speaking with our technical team.</p>\n<p><strong>UNA Envirotech Sdn. Bhd. — Innovating Green Solution</strong></p>\n<ul>\n<li>Telephone: 04-518 4947 / 011-1211 8547</li>\n<li>Email: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a></li>\n<li>Website: <a href=\"/\">www.unaenvirotech.com</a></li>\n</ul>\n<p>Based in Kepala Batas, Pulau Pinang, Malaysia. Every Environmental Health Check package is quoted in writing based on the specific site.</p>",
+        "cover_alt": "Environmental engineer and site operator conducting an industrial environmental health check"
+      }
+    },
+    {
+      "slug": "industrial-water-treatment-chemicals-and-supplies",
+      "date": "2026-12-28",
+      "type": "article",
+      "tags": [
+        "products",
+        "chemicals",
+        "wastewater"
+      ],
+      "cover": "articles/environmental-products",
+      "inline": "",
+      "cta": "products",
+      "brochure": {
+        "file": "una-environmental-products.pdf",
+        "title": "Environmental Products & Supplies Brochure"
+      },
+      "related": [
+        "industrial-environmental-solutions-malaysia",
+        "environmental-health-check-malaysia",
+        "una-envirounity-environmental-monitoring-system"
+      ],
+      "illustrative": true,
+      "en": {
+        "title": "Industrial Water Treatment Chemicals, Activated Carbon, Resin and Environmental Supplies in Malaysia",
+        "seo_title": "Water Treatment Chemicals & Industrial Supplies Malaysia | UNA",
+        "description": "Explore UNA's treatment chemicals, activated carbon, ion exchange resin, test kits and spill response supplies, with technical selection support.",
+        "lead": "Choosing the right treatment material involves more than comparing prices. Water and wastewater treatment systems vary in their incoming water characteristics, treatment objectives, existing equipment and operating conditions. A product that fits one application may not be the best option for another.",
+        "points": [
+          [
+            "flask",
+            "Treatment chemicals"
+          ],
+          [
+            "granules",
+            "Activated carbon and resin"
+          ],
+          [
+            "meter",
+            "Monitoring and spill supplies"
+          ]
+        ],
+        "body": "<p>UNA Envirotech supplies environmental products and operational consumables for industrial facilities, with technical support to help customers select products suited to their treatment systems.</p>\n<p>Our product offering is organised into five principal categories.</p>\n<h2>1. Water and wastewater treatment chemicals</h2>\n<p>Chemical selection plays a role in many Industrial Effluent Treatment Systems (IETS). Our product range includes:</p>\n<ul>\n<li>Coagulants and flocculants (polymers).</li>\n<li>pH adjustment chemicals.</li>\n<li>Antifoam products.</li>\n<li>Nutrients and bacteria for relevant biological treatment applications.</li>\n<li>Disinfectants and odour control products.</li>\n</ul>\n<p>Selection depends on the treatment process, its objectives and operating information. Where suitable, our team can discuss site jar testing before recommending a product and dose. Recommendations must be validated under the actual site conditions.</p>\n<p>This approach is intended to help clients make more informed purchasing decisions instead of relying solely on price or a previous product's dosage.</p>\n<h2>2. Activated carbon</h2>\n<p>Activated carbon is used in suitable water, wastewater and air or odour treatment applications. UNA Envirotech offers coconut-shell activated carbon in several forms, including:</p>\n<ul>\n<li>Granular activated carbon (GAC).</li>\n<li>Powdered activated carbon (PAC).</li>\n<li>Acid-washed activated carbon.</li>\n<li>Carbon for odour and air filters.</li>\n</ul>\n<p>We also offer change-out support. Customers should share their existing carbon specifications, application and operating conditions so that a suitable grade can be discussed.</p>\n<p>Material selection and replacement planning are based on application requirements rather than assuming that all activated carbon products are interchangeable.</p>\n<h2>3. Ion exchange resin and regeneration salt</h2>\n<p>Our ion exchange offering supports suitable boiler feedwater and process-water treatment applications.</p>\n<p>Product options include softener resin, demineralisation resin, mixed-bed resin and regeneration salt. Replacement service is also available.</p>\n<p>For resin replacement or regeneration-related enquiries, information about the existing treatment vessel, resin specification, incoming water and treatment requirements helps guide selection.</p>\n<h2>4. Environmental test kits and meters</h2>\n<p>Routine operational readings help teams understand how a treatment process is behaving. UNA Envirotech supplies equipment and consumables for selected daily monitoring requirements, including:</p>\n<ul>\n<li>pH and conductivity meters.</li>\n<li>Dissolved oxygen (DO) meters.</li>\n<li>Chemical Oxygen Demand (COD) test kits.</li>\n<li>Reagents and operator training.</li>\n</ul>\n<p>The appropriate selection depends on the intended measurement, range, method and operating environment. Routine operational checks should not be treated as a substitute for independently required testing or formal reporting.</p>\n<h2>5. Spill kits and absorbents</h2>\n<p>Industrial facilities need spill response products suitable for the materials they handle. Our range includes oil, universal and chemical spill response supplies:</p>\n<ul>\n<li>Absorbent pads, rolls, socks, booms and pillows.</li>\n<li>Spill kits and spill pallets.</li>\n</ul>\n<p>We can discuss product compatibility and provide advice on the handling and storage of used materials. Used absorbents, spent carbon and containers should be assessed against applicable waste management requirements before disposal.</p>\n<h2>More than a product supplier</h2>\n<p>Our product offering is complemented by the technical assessment and engineering services of UNA Envirotech.</p>\n<p>Where needed, our team can review the customer's system, discuss the appropriate product grade and dose, and carry out suitable jar testing before making a recommendation. Hazardous products come with safety data sheets (SDS) in Bahasa Malaysia and English. We work with established Malaysian manufacturers and licensed suppliers.</p>\n<p>Each quotation is prepared around the requested grade, quantity, application and relevant support.</p>\n<h2>How to request a product quotation</h2>\n<p>To help us understand your requirements, share:</p>\n<ol>\n<li>The product type, grade or specification currently used.</li>\n<li>The treatment application and relevant operating information.</li>\n<li>Estimated monthly consumption or required quantity.</li>\n<li>Your site location and any specific technical requirements.</li>\n</ol>\n<p>Our team will review the information and provide a written quotation for the agreed product and support.</p>\n<p><strong>UNA Envirotech Sdn. Bhd. — Innovating Green Solution</strong></p>\n<ul>\n<li>Telephone: 04-518 4947 / 011-1211 8547</li>\n<li>Email: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a></li>\n<li>Website: <a href=\"/\">www.unaenvirotech.com</a></li>\n</ul>\n<p>Contact us for a product quotation or a complimentary Environmental Discovery Session.</p>",
+        "cover_alt": "Industrial water treatment chemicals, activated carbon, ion exchange resin and monitoring supplies"
+      }
+    },
+    {
+      "slug": "una-envirounity-environmental-monitoring-system",
+      "date": "2026-12-28",
+      "type": "article",
+      "tags": [
+        "digital",
+        "wastewater",
+        "esg"
+      ],
+      "cover": "articles/envirounity",
+      "inline": "",
+      "cta": "envirounity",
+      "brochure": {
+        "file": "una-envirounity.pdf",
+        "title": "UNA EnviroUnity Brochure"
+      },
+      "related": [
+        "industrial-environmental-solutions-malaysia",
+        "environmental-health-check-malaysia",
+        "industrial-water-treatment-chemicals-and-supplies"
+      ],
+      "illustrative": true,
+      "en": {
+        "title": "UNA EnviroUnity: A Connected Environmental Monitoring Platform for Industrial Facilities",
+        "seo_title": "UNA EnviroUnity | Industrial Environmental Monitoring Malaysia",
+        "description": "Discover UNA EnviroUnity, a modular environmental platform in development for a 2027 pilot, connecting records, monitoring, costs and AI assistance.",
+        "lead": "Environmental teams often work with information from different sources: site assessment reports, spreadsheets, paper forms, laboratory results, instrument readings and treatment costs. When records are scattered, following up actions and understanding operational trends can become difficult.",
+        "points": [
+          [
+            "monitor",
+            "Four connected components"
+          ],
+          [
+            "chip",
+            "Three implementation levels"
+          ],
+          [
+            "calendar",
+            "2027 pilot programme — in development"
+          ]
+        ],
+        "body": "<p><strong>UNA EnviroUnity</strong> is a modular environmental platform being developed by UNA Envirotech Sdn. Bhd. to bring these information streams into a more connected view of factory environmental operations.</p>\n<p>The platform's vision is to connect compliance-related records, daily monitoring and cost performance, while keeping engineers and appointed personnel involved in technical review and decisions.</p>\n<p><strong>Development status:</strong> UNA EnviroUnity is in development for a 2027 pilot programme. Demonstration screens use simulated data. The features below describe the pilot scope and development roadmap; actual availability and integrations will be confirmed with participating facilities.</p>\n<h2>Four components, one platform</h2>\n<h3>EnviroCheck — from findings to follow-up</h3>\n<p>EnviroCheck is planned for the 2027 pilot. It is intended to help teams transfer Environmental Health Check findings into a structured action tracker.</p>\n<p>Selected legal register items, findings, corrective actions and supporting evidence can be organised with responsible owners and due dates. The aim is to make outstanding items and their progress easier for appointed staff to review.</p>\n<h3>EnviroSense — daily environmental monitoring</h3>\n<p>EnviroSense is in development to help organise operational readings, chemical stock information, permits and early warnings for relevant industrial environmental activities.</p>\n<p>Its intended scope covers effluent treatment, air pollution control and scheduled waste, with inputs from manual records, laboratory results and compatible connected instruments where implemented.</p>\n<p>The purpose is to support earlier review of potential operational issues, rather than replacing site monitoring responsibilities or requiring every plant to install a new set of instruments.</p>\n<h3>EnviroValue — environmental financial performance</h3>\n<p>EnviroValue is in development to connect treatment costs, resource use and improvement projects with financial performance information.</p>\n<p>It is designed to help management understand the relationship between operational improvements and their associated costs. Estimated savings will be distinguished from verified savings, rather than treating projections as achieved financial results.</p>\n<h3>EnviroAssist — AI-assisted environmental support</h3>\n<p>EnviroAssist is included in the planned pilot version. Its intended role is to summarise available records, answer questions with references where available, suggest possible corrective actions and draft routine documents for human review.</p>\n<p>It does not independently certify or sign off compliance. Technical recommendations and generated documents must be reviewed by appropriately responsible personnel before use.</p>\n<h2>Three implementation levels</h2>\n<p>Factories have different levels of digital readiness. UNA EnviroUnity is designed around three implementation levels so that participating sites can explore an appropriate starting point.</p>\n<div class=\"art-table\" role=\"region\" aria-label=\"Article comparison table\" tabindex=\"0\"><table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Planned approach</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Level 1: Digital Foundation</td>\n<td>Digitise existing records, forms and laboratory reports without requiring new equipment; portal onboarding.</td>\n</tr>\n<tr>\n<td>Level 2: Retrofit &amp; Connect</td>\n<td>Connect suitable existing instruments through an IoT gateway, supplemented by manual and laboratory data.</td>\n</tr>\n<tr>\n<td>Level 3: Integrated Monitoring</td>\n<td>Combine suitable online instruments, a gateway and selected additional sensors for more comprehensive monitoring within the agreed scope.</td>\n</tr>\n</tbody>\n</table></div>\n<p>The retrofit approach is intended to make use of existing equipment where technically compatible, potentially reducing the need for unnecessary replacement. Required interfaces, connectivity and instrumentation depend on each site.</p>\n<h2>How connected monitoring is intended to work</h2>\n<p>For a suitable treatment facility, the planned workflow begins with collecting information from existing records and, where supported, connected instruments.</p>\n<p>An IoT gateway can be used to transfer selected compatible instrument data to the platform. Operational dashboards may then present readings, changes over time and configured warnings for appointed staff. EnviroAssist is intended to help interpret available records and suggest follow-up for review.</p>\n<p>UNA engineers are intended to review and monitor system reports under the agreed service scope. Alerts and AI suggestions support human decision-making; they do not replace plant controls, emergency procedures, statutory monitoring or professional judgement. Actual alert delivery, data coverage and review arrangements will depend on the pilot configuration.</p>\n<h2>Join the UNA EnviroUnity 2027 pilot programme</h2>\n<p>UNA Envirotech is inviting a small group of factories in Northern Malaysia and the Klang Valley to participate in a one-plant pilot in 2027.</p>\n<p>Suitable sites may operate an industrial effluent treatment system, air pollution control system or scheduled waste management activities and have a team willing to provide feedback during the programme.</p>\n<p>The proposed onboarding journey is:</p>\n<ol>\n<li>Register your interest.</li>\n<li>Attend a short discussion about your site and objectives.</li>\n<li>Establish a site profile and confirm the pilot scope.</li>\n<li>Participate in the agreed 2027 pilot at your plant.</li>\n</ol>\n<p>Pilot selection, timing and scope are subject to confirmation.</p>\n<p><strong>Interested in exploring digital environmental monitoring?</strong> Book a complimentary 30–60 minute Environmental Discovery Session with the UNA Envirotech technical team.</p>\n<ul>\n<li>Telephone: 04-518 4947 / 011-1211 8547</li>\n<li>Email: <a href=\"mailto:info@unaenvirotech.com\">info@unaenvirotech.com</a></li>\n<li>Website: <a href=\"/\">www.unaenvirotech.com</a></li>\n</ul>\n<p><strong>UNA Envirotech Sdn. Bhd. — Innovating Green Solution</strong></p>",
+        "cover_alt": "Industrial environmental monitoring concept combining site instruments with UNA EnviroUnity dashboards"
+      }
+    },
+    {
+      "slug": "scheduled-waste-codes-storage-records",
+      "date": "2026-12-25",
+      "type": "article",
+      "tags": [
+        "scheduled-waste",
+        "doe-compliance"
+      ],
+      "cover": "products/spill-store",
+      "inline": "",
+      "cta": "ehc",
+      "ms": {
+        "title": "Buangan Terjadual di Kilang: Kod, Penyimpanan dan Rekod yang Betul",
+        "description": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik…",
+        "lead": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik terpakai, enap cemar dari sistem rawatan air sisa, bekas bahan kimia yang tercemar dan kain majun berminyak. Kilang yang menjana buangan ini perlu mengurusnya ikut peraturan, dan Jabatan Alam Sekitar (JAS) selalu menyemak perkara ini semasa pemeriksaan.",
+        "body": "<p><b>1. Kenal pasti kod yang betul.</b> Setiap jenis buangan ada kod SW, contohnya SW 305 untuk minyak mineral terpakai. Kod yang salah boleh menyebabkan buangan dihantar ke fasiliti yang tidak sesuai dan rekod anda tidak tepat.</p>\n<p><b>2. Simpan dengan selamat.</b> Buangan perlu disimpan dalam bekas yang sesuai, bertutup, berlabel dan diletakkan di stor yang berbumbung, berlantai kedap dan berbendung. Buangan yang tidak serasi tidak boleh disimpan bersama.</p>\n<p><b>3. Patuhi had masa dan kuantiti.</b> Secara umum, buangan terjadual boleh disimpan di premis sehingga 180 hari atau sehingga 20 tan metrik, mana yang dahulu. Lebih daripada itu memerlukan kebenaran bertulis JAS.</p>\n<p><b>4. Rekod dan hantar melalui sistem yang betul.</b> Penjanaan dan penghantaran buangan direkodkan dalam sistem eSWIS (Electronic Scheduled Waste Information System) JAS. Buangan hanya boleh dihantar melalui kontraktor dan fasiliti yang dilesenkan.</p>\n<p><b>Kesilapan biasa yang kami jumpa:</b> label pudar atau tiada, bekas tidak bertutup, stor tanpa bendung, dan rekod eSWIS tidak sama dengan stok sebenar di stor.</p>\n<p>Tidak pasti sama ada stor buangan terjadual kilang anda sudah sedia untuk pemeriksaan? Pemeriksaan Kesihatan Alam Sekitar UNA menyemak stor, label dan rekod anda, dan memberi pelan tindakan yang jelas.</p>",
+        "points": [
+          [
+            "trash",
+            "Guna kod SW yang betul"
+          ],
+          [
+            "box",
+            "Bekas bertutup dan berlabel"
+          ],
+          [
+            "building",
+            "Stor berbumbung dan berbendung"
+          ],
+          [
+            "clock",
+            "180 hari atau 20 tan"
+          ],
+          [
+            "file-check",
+            "Rekod dalam eSWIS"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Scheduled Waste in Factories: Codes, Storage and Records Done Right",
+        "description": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from…",
+        "lead": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from wastewater treatment, contaminated chemical containers and oily rags. Factories that generate it must manage it by the rules, and the Department of Environment (DOE) checks this closely during inspections.",
+        "body": "<p><b>1. Use the right code.</b> Every waste type has an SW code, for example SW 305 for spent mineral oil. A wrong code can send waste to the wrong facility and leaves your records inaccurate.</p>\n<p><b>2. Store it safely.</b> Keep waste in suitable, closed and labelled containers, in a store that is roofed, has an impermeable floor and is bunded. Incompatible wastes must not be stored together.</p>\n<p><b>3. Respect time and quantity limits.</b> In general, scheduled waste may be stored on site for up to 180 days or up to 20 metric tonnes, whichever comes first. Anything beyond that needs written approval from the DOE.</p>\n<p><b>4. Record and send it the right way.</b> Generation and transfer of waste are recorded in the DOE’s eSWIS (Electronic Scheduled Waste Information System). Waste may only go through licensed contractors and facilities.</p>\n<p><b>Common gaps we find:</b> faded or missing labels, open containers, stores without bunding, and eSWIS records that do not match the actual stock in the store.</p>\n<p>Not sure whether your scheduled waste store is ready for inspection? The UNA Environmental Health Check reviews your store, labels and records, and gives you a clear action plan.</p>",
+        "points": [
+          [
+            "trash",
+            "Use the correct SW code"
+          ],
+          [
+            "box",
+            "Closed, labelled containers"
+          ],
+          [
+            "building",
+            "Roofed, bunded store"
+          ],
+          [
+            "clock",
+            "180 days or 20 tonnes"
+          ],
+          [
+            "file-check",
+            "Records in eSWIS"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "iets-failing-discharge-limits-causes",
+      "date": "2026-12-25",
+      "type": "article",
+      "tags": [
+        "wastewater",
+        "doe-compliance"
+      ],
+      "cover": "products/chem-plant",
+      "inline": "products/ph-strips",
+      "cta": "wa",
+      "ms": {
+        "title": "IETS Tidak Lulus Had Pelepasan? 6 Punca Biasa dan Cara Mengatasinya",
+        "description": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam…",
+        "lead": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Efluen Perindustrian) 2009, sama ada Standard A atau Standard B. Bila keputusan ujian melebihi had, kilang berdepan risiko notis dan tindakan daripada Jabatan Alam Sekitar (JAS). Ini enam punca yang paling kerap kami jumpa.",
+        "body": "<p><b>1. Dos bahan kimia tidak tepat.</b> Koagulan, flokulan atau bahan pelaras pH didos ikut kebiasaan, bukan ikut ujian balang (jar test). Bila kualiti air masuk berubah, dos lama tidak lagi sesuai.</p>\n<p><b>2. pH tidak stabil.</b> pH yang naik turun menjejaskan proses pengentalan dan rawatan biologi. Probe pH yang tidak dikalibrasi juga memberi bacaan palsu.</p>\n<p><b>3. Enap cemar tidak dibuang mengikut jadual.</b> Enap cemar yang terlalu banyak terbawa keluar bersama efluen dan menaikkan bacaan pepejal terampai (TSS).</p>\n<p><b>4. Beban berlebihan.</b> Pengeluaran bertambah tetapi IETS kekal saiz asal. Aliran atau beban organik, iaitu keperluan oksigen biokimia (BOD) dan keperluan oksigen kimia (COD), melebihi kapasiti reka bentuk.</p>\n<p><b>5. Minyak dan gris.</b> Perangkap minyak yang tidak diselenggara menyebabkan minyak masuk ke peringkat rawatan seterusnya.</p>\n<p><b>6. Pemantauan dan rekod lemah.</b> Tanpa bacaan harian, masalah hanya diketahui bila keputusan makmal keluar, iaitu sudah terlambat.</p>\n<p><b>Langkah pertama yang praktikal:</b> semak rekod operasi tiga bulan terakhir, kalibrasi semua meter, dan buat ujian balang untuk menyemak dos semasa. Banyak masalah boleh selesai tanpa pelaburan besar.</p>\n<p>Pasukan UNA membuat diagnosis IETS, kajian kebolehrawatan dan cadangan pengoptimuman untuk kilang di utara Malaysia dan Lembah Klang. Hubungi kami untuk perbincangan awal.</p>",
+        "points": [
+          [
+            "flask",
+            "Dos ikut ujian balang"
+          ],
+          [
+            "meter",
+            "pH stabil dan dikalibrasi"
+          ],
+          [
+            "recycle",
+            "Enap cemar dibuang ikut jadual"
+          ],
+          [
+            "factory",
+            "Beban dalam kapasiti"
+          ],
+          [
+            "clipboard",
+            "Bacaan harian"
+          ]
+        ]
+      },
+      "en": {
+        "title": "IETS Failing Discharge Limits? 6 Common Causes and How to Fix Them",
+        "description": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent)…",
+        "lead": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent) Regulations 2009, either Standard A or Standard B. When test results exceed the limits, the factory risks notices and action from the Department of Environment (DOE). These are the six causes we see most often.",
+        "body": "<p><b>1. Wrong chemical dosing.</b> Coagulant, flocculant or pH adjuster is dosed out of habit, not from a jar test. When the incoming water changes, the old dose no longer works.</p>\n<p><b>2. Unstable pH.</b> Swinging pH upsets coagulation and biological treatment. An uncalibrated pH probe also gives false readings.</p>\n<p><b>3. Sludge not removed on schedule.</b> Too much sludge is carried out with the effluent and pushes up total suspended solids (TSS).</p>\n<p><b>4. Overloading.</b> Production grows but the IETS stays at its original size. Flow or organic load, measured as biochemical oxygen demand (BOD) and chemical oxygen demand (COD), goes beyond the design capacity.</p>\n<p><b>5. Oil and grease.</b> A poorly maintained oil trap lets oil into the next treatment stages.</p>\n<p><b>6. Weak monitoring and records.</b> Without daily readings, problems only show up when the lab results arrive, which is too late.</p>\n<p><b>A practical first step:</b> review the last three months of operating records, calibrate every meter, and run a jar test to check the current dose. Many problems can be solved without a large investment.</p>\n<p>The UNA team carries out IETS diagnosis, treatability studies and optimisation for factories in Northern Malaysia and the Klang Valley. Contact us for an initial discussion.</p>",
+        "points": [
+          [
+            "flask",
+            "Dosing set by jar test"
+          ],
+          [
+            "meter",
+            "Stable, calibrated pH"
+          ],
+          [
+            "recycle",
+            "Sludge removed on time"
+          ],
+          [
+            "factory",
+            "Load within design"
+          ],
+          [
+            "clipboard",
+            "Daily readings"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "doe-inspection-checklist-factory",
+      "date": "2026-12-25",
+      "type": "article",
+      "tags": [
+        "doe-compliance",
+        "wastewater",
+        "air",
+        "scheduled-waste"
+      ],
+      "cover": "ph-team",
+      "inline": "products/spill-store",
+      "cta": "ehc",
+      "ms": {
+        "title": "Senarai Semak Sebelum Pemeriksaan JAS di Kilang Anda",
+        "description": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang…",
+        "lead": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang kemas. Gunakan senarai semak ringkas ini untuk menilai kesediaan anda.",
+        "body": "<h3>Dokumen dan kelulusan</h3>\n<ul><li>Kelulusan dan pemberitahuan JAS yang berkaitan dengan premis, sistem rawatan efluen perindustrian (IETS) dan peralatan pembakaran bahan api.</li><li>Nama orang kompeten yang dilantik, contohnya CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) dan CePSWaM (Certified Environmental Professional in Scheduled Waste Management), jika berkaitan.</li></ul>\n<h3>Air sisa</h3>\n<ul><li>Rekod operasi IETS harian dan keputusan makmal terkini.</li><li>Tiada saluran pintasan dan tiada efluen dibuang ke longkang hujan.</li></ul>\n<h3>Pencemaran udara</h3>\n<ul><li>Rekod penyelenggaraan sistem kawalan pencemaran udara, contohnya scrubber dan pengumpul habuk.</li><li>Keputusan pemantauan pelepasan yang terkini, jika diperlukan.</li></ul>\n<h3>Buangan terjadual</h3>\n<ul><li>Stor berbumbung, berbendung, bekas berlabel dan bertutup.</li><li>Rekod eSWIS (Electronic Scheduled Waste Information System) sama dengan stok sebenar.</li></ul>\n<h3>Tapak dan bahan kimia</h3>\n<ul><li>Kawasan simpanan bahan kimia berbendung dengan kit tumpahan yang mudah dicapai.</li><li>Longkang bersih dan tiada kesan tumpahan minyak.</li></ul>\n<p>Jika lebih daripada dua perkara di atas belum lengkap, lebih baik bertindak sekarang daripada menunggu pemeriksaan. Cuba Semakan Kendiri Kesediaan Alam Sekitar percuma kami di website ini, atau tempah Pemeriksaan Kesihatan Alam Sekitar UNA untuk penilaian penuh di tapak.</p>",
+        "points": [
+          [
+            "file",
+            "Kelulusan dan pemberitahuan"
+          ],
+          [
+            "users",
+            "Orang kompeten dilantik"
+          ],
+          [
+            "drop",
+            "Rekod IETS terkini"
+          ],
+          [
+            "wind",
+            "Kawalan udara diselenggara"
+          ],
+          [
+            "shield-check",
+            "Kimia berbendung"
+          ]
+        ]
+      },
+      "en": {
+        "title": "Checklist Before a DOE Inspection at Your Factory",
+        "description": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use…",
+        "lead": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use this short checklist to gauge your readiness.",
+        "body": "<h3>Documents and approvals</h3>\n<ul><li>Relevant DOE approvals and notifications for the premises, the industrial effluent treatment system (IETS) and fuel burning equipment.</li><li>Names of appointed competent persons, for example CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) and CePSWaM (Certified Environmental Professional in Scheduled Waste Management), where relevant.</li></ul>\n<h3>Wastewater</h3>\n<ul><li>Daily IETS operating records and the latest lab results.</li><li>No bypass line and no effluent going into storm drains.</li></ul>\n<h3>Air pollution</h3>\n<ul><li>Maintenance records for air pollution control systems, for example scrubbers and dust collectors.</li><li>Latest emission monitoring results, where required.</li></ul>\n<h3>Scheduled waste</h3>\n<ul><li>Roofed, bunded store with labelled and closed containers.</li><li>eSWIS (Electronic Scheduled Waste Information System) records that match the actual stock.</li></ul>\n<h3>Site and chemicals</h3>\n<ul><li>Bunded chemical storage with a spill kit within easy reach.</li><li>Clean drains and no signs of oil spills.</li></ul>\n<p>If more than two items above are not in place, it is better to act now than to wait for an inspection. Try our free Environmental Readiness Self-Check on this website, or book the UNA Environmental Health Check for a full on-site assessment.</p>",
+        "points": [
+          [
+            "file",
+            "Approvals and notifications"
+          ],
+          [
+            "users",
+            "Competent persons named"
+          ],
+          [
+            "drop",
+            "IETS records up to date"
+          ],
+          [
+            "wind",
+            "Air control maintained"
+          ],
+          [
+            "shield-check",
+            "Chemicals bunded"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "choosing-water-treatment-chemicals",
+      "date": "2026-12-25",
+      "type": "article",
+      "tags": [
+        "chemicals",
+        "wastewater"
+      ],
+      "cover": "products/chem-alum",
+      "inline": "products/chem-caustic",
+      "cta": "wa",
+      "ms": {
+        "title": "Cara Memilih Kimia Rawatan Air yang Sesuai untuk Kilang Anda",
+        "description": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had…",
+        "lead": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had pelepasan. Ini lima perkara yang perlu dinilai sebelum membeli.",
+        "body": "<p><b>1. Fahami fungsi setiap kimia.</b> Koagulan seperti alum dan PAC (polyaluminium chloride) menggumpalkan zarah halus. Flokulan atau polimer membentuk gumpalan yang lebih besar supaya mudah mendap. Soda kaustik, kapur dan asid sulfurik melaraskan pH, manakala natrium hipoklorit digunakan untuk pembasmian kuman.</p>\n<p><b>2. Buat ujian balang dahulu.</b> Ujian balang (jar test) menggunakan sampel air sisa sebenar kilang anda untuk mencari jenis dan dos kimia yang paling berkesan. Jangan bergantung pada dos daripada kilang lain.</p>\n<p><b>3. Nilai kos per meter padu, bukan harga per beg.</b> Kimia yang lebih murah tetapi perlu didos dua kali ganda akhirnya lebih mahal, dan menghasilkan lebih banyak enap cemar untuk dilupuskan.</p>\n<p><b>4. Pastikan dokumen keselamatan lengkap.</b> Setiap kimia perlu ada SDS (Safety Data Sheet) dan label yang betul. Simpan kimia di kawasan berbendung dan sediakan kit tumpahan berhampiran.</p>\n<p><b>5. Pilih pembekal yang memberi sokongan teknikal.</b> Pembekal yang baik membantu ujian balang, menyemak dos dari semasa ke semasa dan memberi nasihat bila kualiti air berubah.</p>\n<p>UNA membekalkan kimia rawatan air dan air sisa, karbon teraktif, resin penukar ion, kit ujian air dan kit tumpahan untuk kilang di utara Malaysia, dengan sokongan teknikal daripada pasukan kami. Minta sebut harga melalui WhatsApp.</p>",
+        "points": [
+          [
+            "flask",
+            "Fahami fungsi kimia"
+          ],
+          [
+            "search",
+            "Ujian balang dahulu"
+          ],
+          [
+            "chart-up",
+            "Kos per m³, bukan per beg"
+          ],
+          [
+            "file-check",
+            "SDS dan label"
+          ],
+          [
+            "handshake",
+            "Sokongan teknikal"
+          ]
+        ]
+      },
+      "en": {
+        "title": "How to Choose the Right Water Treatment Chemicals for Your Factory",
+        "description": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here…",
+        "lead": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here are five things to check before you buy.",
+        "body": "<p><b>1. Know what each chemical does.</b> Coagulants such as alum and PAC (polyaluminium chloride) clump fine particles together. Flocculants, or polymers, build larger flocs that settle easily. Caustic soda, lime and sulphuric acid adjust pH, while sodium hypochlorite is used for disinfection.</p>\n<p><b>2. Run a jar test first.</b> A jar test uses a sample of your factory’s actual wastewater to find the most effective chemical and dose. Do not rely on a dose that worked at another factory.</p>\n<p><b>3. Compare cost per cubic metre, not price per bag.</b> A cheaper chemical that needs twice the dose ends up costing more, and produces more sludge to dispose of.</p>\n<p><b>4. Keep safety documents complete.</b> Every chemical needs an SDS (Safety Data Sheet) and a proper label. Store chemicals in a bunded area with a spill kit nearby.</p>\n<p><b>5. Choose a supplier that gives technical support.</b> A good supplier helps with jar tests, reviews your dose over time and advises you when water quality changes.</p>\n<p>UNA supplies water and wastewater treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits to factories in Northern Malaysia, backed by technical support from our team. Request a quotation on WhatsApp.</p>",
+        "points": [
+          [
+            "flask",
+            "Know each chemical"
+          ],
+          [
+            "search",
+            "Jar test first"
+          ],
+          [
+            "chart-up",
+            "Cost per m³, not per bag"
+          ],
+          [
+            "file-check",
+            "SDS and labels"
+          ],
+          [
+            "handshake",
+            "Technical support"
+          ]
+        ]
+      }
+    }
   ]
- },
- "items": [
-  {
-   "slug": "scheduled-waste-codes-storage-records",
-   "date": "2026-12-25",
-   "type": "article",
-   "tags": [
-    "scheduled-waste",
-    "doe-compliance"
-   ],
-   "cover": "products/spill-store",
-   "inline": "",
-   "cta": "ehc",
-   "ms": {
-    "title": "Buangan Terjadual di Kilang: Kod, Penyimpanan dan Rekod yang Betul",
-    "description": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik…",
-    "lead": "Buangan terjadual ialah sisa yang disenaraikan dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Buangan Terjadual) 2005. Contohnya minyak hidraulik terpakai, enap cemar dari sistem rawatan air sisa, bekas bahan kimia yang tercemar dan kain majun berminyak. Kilang yang menjana buangan ini perlu mengurusnya ikut peraturan, dan Jabatan Alam Sekitar (JAS) selalu menyemak perkara ini semasa pemeriksaan.",
-    "body": "<p><b>1. Kenal pasti kod yang betul.</b> Setiap jenis buangan ada kod SW, contohnya SW 305 untuk minyak mineral terpakai. Kod yang salah boleh menyebabkan buangan dihantar ke fasiliti yang tidak sesuai dan rekod anda tidak tepat.</p>\n<p><b>2. Simpan dengan selamat.</b> Buangan perlu disimpan dalam bekas yang sesuai, bertutup, berlabel dan diletakkan di stor yang berbumbung, berlantai kedap dan berbendung. Buangan yang tidak serasi tidak boleh disimpan bersama.</p>\n<p><b>3. Patuhi had masa dan kuantiti.</b> Secara umum, buangan terjadual boleh disimpan di premis sehingga 180 hari atau sehingga 20 tan metrik, mana yang dahulu. Lebih daripada itu memerlukan kebenaran bertulis JAS.</p>\n<p><b>4. Rekod dan hantar melalui sistem yang betul.</b> Penjanaan dan penghantaran buangan direkodkan dalam sistem eSWIS (Electronic Scheduled Waste Information System) JAS. Buangan hanya boleh dihantar melalui kontraktor dan fasiliti yang dilesenkan.</p>\n<p><b>Kesilapan biasa yang kami jumpa:</b> label pudar atau tiada, bekas tidak bertutup, stor tanpa bendung, dan rekod eSWIS tidak sama dengan stok sebenar di stor.</p>\n<p>Tidak pasti sama ada stor buangan terjadual kilang anda sudah sedia untuk pemeriksaan? Pemeriksaan Kesihatan Alam Sekitar UNA menyemak stor, label dan rekod anda, dan memberi pelan tindakan yang jelas.</p>",
-    "points": [
-     [
-      "trash",
-      "Guna kod SW yang betul"
-     ],
-     [
-      "box",
-      "Bekas bertutup dan berlabel"
-     ],
-     [
-      "building",
-      "Stor berbumbung dan berbendung"
-     ],
-     [
-      "clock",
-      "180 hari atau 20 tan"
-     ],
-     [
-      "file-check",
-      "Rekod dalam eSWIS"
-     ]
-    ]
-   },
-   "en": {
-    "title": "Scheduled Waste in Factories: Codes, Storage and Records Done Right",
-    "description": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from…",
-    "lead": "Scheduled waste is waste listed under the Environmental Quality (Scheduled Wastes) Regulations 2005. Examples include used hydraulic oil, sludge from wastewater treatment, contaminated chemical containers and oily rags. Factories that generate it must manage it by the rules, and the Department of Environment (DOE) checks this closely during inspections.",
-    "body": "<p><b>1. Use the right code.</b> Every waste type has an SW code, for example SW 305 for spent mineral oil. A wrong code can send waste to the wrong facility and leaves your records inaccurate.</p>\n<p><b>2. Store it safely.</b> Keep waste in suitable, closed and labelled containers, in a store that is roofed, has an impermeable floor and is bunded. Incompatible wastes must not be stored together.</p>\n<p><b>3. Respect time and quantity limits.</b> In general, scheduled waste may be stored on site for up to 180 days or up to 20 metric tonnes, whichever comes first. Anything beyond that needs written approval from the DOE.</p>\n<p><b>4. Record and send it the right way.</b> Generation and transfer of waste are recorded in the DOE’s eSWIS (Electronic Scheduled Waste Information System). Waste may only go through licensed contractors and facilities.</p>\n<p><b>Common gaps we find:</b> faded or missing labels, open containers, stores without bunding, and eSWIS records that do not match the actual stock in the store.</p>\n<p>Not sure whether your scheduled waste store is ready for inspection? The UNA Environmental Health Check reviews your store, labels and records, and gives you a clear action plan.</p>",
-    "points": [
-     [
-      "trash",
-      "Use the correct SW code"
-     ],
-     [
-      "box",
-      "Closed, labelled containers"
-     ],
-     [
-      "building",
-      "Roofed, bunded store"
-     ],
-     [
-      "clock",
-      "180 days or 20 tonnes"
-     ],
-     [
-      "file-check",
-      "Records in eSWIS"
-     ]
-    ]
-   }
-  },
-  {
-   "slug": "iets-failing-discharge-limits-causes",
-   "date": "2026-12-25",
-   "type": "article",
-   "tags": [
-    "wastewater",
-    "doe-compliance"
-   ],
-   "cover": "products/chem-plant",
-   "inline": "products/ph-strips",
-   "cta": "wa",
-   "ms": {
-    "title": "IETS Tidak Lulus Had Pelepasan? 6 Punca Biasa dan Cara Mengatasinya",
-    "description": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam…",
-    "lead": "Sistem rawatan efluen perindustrian atau IETS (Industrial Effluent Treatment System) perlu memastikan air sisa kilang mematuhi had dalam Peraturan-Peraturan Kualiti Alam Sekeliling (Efluen Perindustrian) 2009, sama ada Standard A atau Standard B. Bila keputusan ujian melebihi had, kilang berdepan risiko notis dan tindakan daripada Jabatan Alam Sekitar (JAS). Ini enam punca yang paling kerap kami jumpa.",
-    "body": "<p><b>1. Dos bahan kimia tidak tepat.</b> Koagulan, flokulan atau bahan pelaras pH didos ikut kebiasaan, bukan ikut ujian balang (jar test). Bila kualiti air masuk berubah, dos lama tidak lagi sesuai.</p>\n<p><b>2. pH tidak stabil.</b> pH yang naik turun menjejaskan proses pengentalan dan rawatan biologi. Probe pH yang tidak dikalibrasi juga memberi bacaan palsu.</p>\n<p><b>3. Enap cemar tidak dibuang mengikut jadual.</b> Enap cemar yang terlalu banyak terbawa keluar bersama efluen dan menaikkan bacaan pepejal terampai (TSS).</p>\n<p><b>4. Beban berlebihan.</b> Pengeluaran bertambah tetapi IETS kekal saiz asal. Aliran atau beban organik, iaitu keperluan oksigen biokimia (BOD) dan keperluan oksigen kimia (COD), melebihi kapasiti reka bentuk.</p>\n<p><b>5. Minyak dan gris.</b> Perangkap minyak yang tidak diselenggara menyebabkan minyak masuk ke peringkat rawatan seterusnya.</p>\n<p><b>6. Pemantauan dan rekod lemah.</b> Tanpa bacaan harian, masalah hanya diketahui bila keputusan makmal keluar, iaitu sudah terlambat.</p>\n<p><b>Langkah pertama yang praktikal:</b> semak rekod operasi tiga bulan terakhir, kalibrasi semua meter, dan buat ujian balang untuk menyemak dos semasa. Banyak masalah boleh selesai tanpa pelaburan besar.</p>\n<p>Pasukan UNA membuat diagnosis IETS, kajian kebolehrawatan dan cadangan pengoptimuman untuk kilang di utara Malaysia dan Lembah Klang. Hubungi kami untuk perbincangan awal.</p>",
-    "points": [
-     [
-      "flask",
-      "Dos ikut ujian balang"
-     ],
-     [
-      "meter",
-      "pH stabil dan dikalibrasi"
-     ],
-     [
-      "recycle",
-      "Enap cemar dibuang ikut jadual"
-     ],
-     [
-      "factory",
-      "Beban dalam kapasiti"
-     ],
-     [
-      "clipboard",
-      "Bacaan harian"
-     ]
-    ]
-   },
-   "en": {
-    "title": "IETS Failing Discharge Limits? 6 Common Causes and How to Fix Them",
-    "description": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent)…",
-    "lead": "An industrial effluent treatment system, or IETS, must keep factory wastewater within the limits of the Environmental Quality (Industrial Effluent) Regulations 2009, either Standard A or Standard B. When test results exceed the limits, the factory risks notices and action from the Department of Environment (DOE). These are the six causes we see most often.",
-    "body": "<p><b>1. Wrong chemical dosing.</b> Coagulant, flocculant or pH adjuster is dosed out of habit, not from a jar test. When the incoming water changes, the old dose no longer works.</p>\n<p><b>2. Unstable pH.</b> Swinging pH upsets coagulation and biological treatment. An uncalibrated pH probe also gives false readings.</p>\n<p><b>3. Sludge not removed on schedule.</b> Too much sludge is carried out with the effluent and pushes up total suspended solids (TSS).</p>\n<p><b>4. Overloading.</b> Production grows but the IETS stays at its original size. Flow or organic load, measured as biochemical oxygen demand (BOD) and chemical oxygen demand (COD), goes beyond the design capacity.</p>\n<p><b>5. Oil and grease.</b> A poorly maintained oil trap lets oil into the next treatment stages.</p>\n<p><b>6. Weak monitoring and records.</b> Without daily readings, problems only show up when the lab results arrive, which is too late.</p>\n<p><b>A practical first step:</b> review the last three months of operating records, calibrate every meter, and run a jar test to check the current dose. Many problems can be solved without a large investment.</p>\n<p>The UNA team carries out IETS diagnosis, treatability studies and optimisation for factories in Northern Malaysia and the Klang Valley. Contact us for an initial discussion.</p>",
-    "points": [
-     [
-      "flask",
-      "Dosing set by jar test"
-     ],
-     [
-      "meter",
-      "Stable, calibrated pH"
-     ],
-     [
-      "recycle",
-      "Sludge removed on time"
-     ],
-     [
-      "factory",
-      "Load within design"
-     ],
-     [
-      "clipboard",
-      "Daily readings"
-     ]
-    ]
-   }
-  },
-  {
-   "slug": "doe-inspection-checklist-factory",
-   "date": "2026-12-25",
-   "type": "article",
-   "tags": [
-    "doe-compliance",
-    "wastewater",
-    "air",
-    "scheduled-waste"
-   ],
-   "cover": "ph-team",
-   "inline": "products/spill-store",
-   "cta": "ehc",
-   "ms": {
-    "title": "Senarai Semak Sebelum Pemeriksaan JAS di Kilang Anda",
-    "description": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang…",
-    "lead": "Pegawai Jabatan Alam Sekitar (JAS) boleh datang ke kilang pada bila-bila masa. Kilang yang bersedia biasanya mempunyai dokumen yang lengkap dan tapak yang kemas. Gunakan senarai semak ringkas ini untuk menilai kesediaan anda.",
-    "body": "<h3>Dokumen dan kelulusan</h3>\n<ul><li>Kelulusan dan pemberitahuan JAS yang berkaitan dengan premis, sistem rawatan efluen perindustrian (IETS) dan peralatan pembakaran bahan api.</li><li>Nama orang kompeten yang dilantik, contohnya CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) dan CePSWaM (Certified Environmental Professional in Scheduled Waste Management), jika berkaitan.</li></ul>\n<h3>Air sisa</h3>\n<ul><li>Rekod operasi IETS harian dan keputusan makmal terkini.</li><li>Tiada saluran pintasan dan tiada efluen dibuang ke longkang hujan.</li></ul>\n<h3>Pencemaran udara</h3>\n<ul><li>Rekod penyelenggaraan sistem kawalan pencemaran udara, contohnya scrubber dan pengumpul habuk.</li><li>Keputusan pemantauan pelepasan yang terkini, jika diperlukan.</li></ul>\n<h3>Buangan terjadual</h3>\n<ul><li>Stor berbumbung, berbendung, bekas berlabel dan bertutup.</li><li>Rekod eSWIS (Electronic Scheduled Waste Information System) sama dengan stok sebenar.</li></ul>\n<h3>Tapak dan bahan kimia</h3>\n<ul><li>Kawasan simpanan bahan kimia berbendung dengan kit tumpahan yang mudah dicapai.</li><li>Longkang bersih dan tiada kesan tumpahan minyak.</li></ul>\n<p>Jika lebih daripada dua perkara di atas belum lengkap, lebih baik bertindak sekarang daripada menunggu pemeriksaan. Cuba Semakan Kendiri Kesediaan Alam Sekitar percuma kami di website ini, atau tempah Pemeriksaan Kesihatan Alam Sekitar UNA untuk penilaian penuh di tapak.</p>",
-    "points": [
-     [
-      "file",
-      "Kelulusan dan pemberitahuan"
-     ],
-     [
-      "users",
-      "Orang kompeten dilantik"
-     ],
-     [
-      "drop",
-      "Rekod IETS terkini"
-     ],
-     [
-      "wind",
-      "Kawalan udara diselenggara"
-     ],
-     [
-      "shield-check",
-      "Kimia berbendung"
-     ]
-    ]
-   },
-   "en": {
-    "title": "Checklist Before a DOE Inspection at Your Factory",
-    "description": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use…",
-    "lead": "Department of Environment (DOE) officers can visit your factory at any time. Factories that are ready usually have complete documents and a tidy site. Use this short checklist to gauge your readiness.",
-    "body": "<h3>Documents and approvals</h3>\n<ul><li>Relevant DOE approvals and notifications for the premises, the industrial effluent treatment system (IETS) and fuel burning equipment.</li><li>Names of appointed competent persons, for example CePIETSO (Certified Environmental Professional in Industrial Effluent Treatment System Operation) and CePSWaM (Certified Environmental Professional in Scheduled Waste Management), where relevant.</li></ul>\n<h3>Wastewater</h3>\n<ul><li>Daily IETS operating records and the latest lab results.</li><li>No bypass line and no effluent going into storm drains.</li></ul>\n<h3>Air pollution</h3>\n<ul><li>Maintenance records for air pollution control systems, for example scrubbers and dust collectors.</li><li>Latest emission monitoring results, where required.</li></ul>\n<h3>Scheduled waste</h3>\n<ul><li>Roofed, bunded store with labelled and closed containers.</li><li>eSWIS (Electronic Scheduled Waste Information System) records that match the actual stock.</li></ul>\n<h3>Site and chemicals</h3>\n<ul><li>Bunded chemical storage with a spill kit within easy reach.</li><li>Clean drains and no signs of oil spills.</li></ul>\n<p>If more than two items above are not in place, it is better to act now than to wait for an inspection. Try our free Environmental Readiness Self-Check on this website, or book the UNA Environmental Health Check for a full on-site assessment.</p>",
-    "points": [
-     [
-      "file",
-      "Approvals and notifications"
-     ],
-     [
-      "users",
-      "Competent persons named"
-     ],
-     [
-      "drop",
-      "IETS records up to date"
-     ],
-     [
-      "wind",
-      "Air control maintained"
-     ],
-     [
-      "shield-check",
-      "Chemicals bunded"
-     ]
-    ]
-   }
-  },
-  {
-   "slug": "choosing-water-treatment-chemicals",
-   "date": "2026-12-25",
-   "type": "article",
-   "tags": [
-    "chemicals",
-    "wastewater"
-   ],
-   "cover": "products/chem-alum",
-   "inline": "products/chem-caustic",
-   "cta": "wa",
-   "ms": {
-    "title": "Cara Memilih Kimia Rawatan Air yang Sesuai untuk Kilang Anda",
-    "description": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had…",
-    "lead": "Kimia rawatan air ialah kos operasi yang berulang setiap bulan. Pilihan yang salah bukan sahaja membazir, malah boleh menyebabkan efluen gagal had pelepasan. Ini lima perkara yang perlu dinilai sebelum membeli.",
-    "body": "<p><b>1. Fahami fungsi setiap kimia.</b> Koagulan seperti alum dan PAC (polyaluminium chloride) menggumpalkan zarah halus. Flokulan atau polimer membentuk gumpalan yang lebih besar supaya mudah mendap. Soda kaustik, kapur dan asid sulfurik melaraskan pH, manakala natrium hipoklorit digunakan untuk pembasmian kuman.</p>\n<p><b>2. Buat ujian balang dahulu.</b> Ujian balang (jar test) menggunakan sampel air sisa sebenar kilang anda untuk mencari jenis dan dos kimia yang paling berkesan. Jangan bergantung pada dos daripada kilang lain.</p>\n<p><b>3. Nilai kos per meter padu, bukan harga per beg.</b> Kimia yang lebih murah tetapi perlu didos dua kali ganda akhirnya lebih mahal, dan menghasilkan lebih banyak enap cemar untuk dilupuskan.</p>\n<p><b>4. Pastikan dokumen keselamatan lengkap.</b> Setiap kimia perlu ada SDS (Safety Data Sheet) dan label yang betul. Simpan kimia di kawasan berbendung dan sediakan kit tumpahan berhampiran.</p>\n<p><b>5. Pilih pembekal yang memberi sokongan teknikal.</b> Pembekal yang baik membantu ujian balang, menyemak dos dari semasa ke semasa dan memberi nasihat bila kualiti air berubah.</p>\n<p>UNA membekalkan kimia rawatan air dan air sisa, karbon teraktif, resin penukar ion, kit ujian air dan kit tumpahan untuk kilang di utara Malaysia, dengan sokongan teknikal daripada pasukan kami. Minta sebut harga melalui WhatsApp.</p>",
-    "points": [
-     [
-      "flask",
-      "Fahami fungsi kimia"
-     ],
-     [
-      "search",
-      "Ujian balang dahulu"
-     ],
-     [
-      "chart-up",
-      "Kos per m³, bukan per beg"
-     ],
-     [
-      "file-check",
-      "SDS dan label"
-     ],
-     [
-      "handshake",
-      "Sokongan teknikal"
-     ]
-    ]
-   },
-   "en": {
-    "title": "How to Choose the Right Water Treatment Chemicals for Your Factory",
-    "description": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here…",
-    "lead": "Water treatment chemicals are a cost that comes back every month. The wrong choice wastes money and can make your effluent fail its discharge limits. Here are five things to check before you buy.",
-    "body": "<p><b>1. Know what each chemical does.</b> Coagulants such as alum and PAC (polyaluminium chloride) clump fine particles together. Flocculants, or polymers, build larger flocs that settle easily. Caustic soda, lime and sulphuric acid adjust pH, while sodium hypochlorite is used for disinfection.</p>\n<p><b>2. Run a jar test first.</b> A jar test uses a sample of your factory’s actual wastewater to find the most effective chemical and dose. Do not rely on a dose that worked at another factory.</p>\n<p><b>3. Compare cost per cubic metre, not price per bag.</b> A cheaper chemical that needs twice the dose ends up costing more, and produces more sludge to dispose of.</p>\n<p><b>4. Keep safety documents complete.</b> Every chemical needs an SDS (Safety Data Sheet) and a proper label. Store chemicals in a bunded area with a spill kit nearby.</p>\n<p><b>5. Choose a supplier that gives technical support.</b> A good supplier helps with jar tests, reviews your dose over time and advises you when water quality changes.</p>\n<p>UNA supplies water and wastewater treatment chemicals, activated carbon, ion exchange resin, water test kits and spill kits to factories in Northern Malaysia, backed by technical support from our team. Request a quotation on WhatsApp.</p>",
-    "points": [
-     [
-      "flask",
-      "Know each chemical"
-     ],
-     [
-      "search",
-      "Jar test first"
-     ],
-     [
-      "chart-up",
-      "Cost per m³, not per bag"
-     ],
-     [
-      "file-check",
-      "SDS and labels"
-     ],
-     [
-      "handshake",
-      "Technical support"
-     ]
-    ]
-   }
-  }
- ]
 }

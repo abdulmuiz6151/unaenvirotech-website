@@ -17,12 +17,12 @@
       </div>
     </aside>
     <div class="art-grid">
-      {% for it in arts['items'] %}{% set c = it[lang] %}{% set tg = arts.tags[it.type] %}
+      {% for it in arts['items'] %}{% set c = it[lang] if lang in it else it.en %}{% set tg = arts.tags[it.type] %}
       <a class="art-card reveal" href="{{ link('art_' ~ it.slug) }}" data-tags="{{ it.type }} {{ it.tags|join(' ') }}">
-        <span class="art-card__img"><img src="{{ root }}assets/img/{{ it.cover }}.webp" alt="{{ c.title }}" loading="lazy"><span class="art-card__type">{{ icon(tg[0])|safe }}{{ tg[1] if lang == 'en' else tg[2] }}</span></span>
+        <span class="art-card__img"><img src="{{ root }}assets/img/{{ it.cover }}.webp" alt="{{ c.cover_alt|default(c.title) }}" loading="lazy"><span class="art-card__type">{{ icon(tg[0])|safe }}{{ tg[1] if lang == 'en' else tg[2] }}</span></span>
         <span class="art-card__body">
           <span class="art-card__date">{{ icon('calendar')|safe }}<time datetime="{{ it.date }}">{{ fmt_date(it.date) }}</time></span>
-          <span class="art-card__title">{{ c.title }}</span>
+          <span class="art-card__title">{{ c.title }}{% if lang not in it %} <small lang="en">(EN)</small>{% endif %}</span>
           <span class="art-card__desc">{{ c.description }}</span>
           <span class="art-card__tags">{% for k in it.tags %}<i>{{ arts.tags[k][1] if lang == 'en' else arts.tags[k][2] }}</i>{% endfor %}</span>
           <span class="art-card__more">{{ a.read_more }} {{ icon('arrow')|safe }}</span>

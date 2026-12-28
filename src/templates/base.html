@@ -9,12 +9,15 @@
 <link rel="canonical" href="{{ canonical }}">
 {% for alt in alternates %}<link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}">
 {% endfor %}<meta name="theme-color" content="#0B2F73">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ 'article' if art else 'website' }}">
 <meta property="og:site_name" content="UNA Envirotech">
 <meta property="og:title" content="{{ meta.title }}">
 <meta property="og:description" content="{{ meta.description }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ site_url }}/assets/img/og-image.jpg">
+<meta property="og:image" content="{{ site_url }}/assets/img/{{ art.cover ~ ('.jpg' if art.illustrative else '.webp') if art else 'og-image.jpg' }}">
+{% if art %}<meta property="og:image:alt" content="{{ art[lang].cover_alt|default(art[lang].title) }}">
+<meta property="article:published_time" content="{{ art.date }}">
+{% endif %}
 <meta property="og:locale" content="{{ t.html_lang | replace('-', '_') }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ root }}favicon.png" type="image/png">

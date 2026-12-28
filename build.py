@@ -68,6 +68,7 @@ for _a in ARTICLES["items"]:
     for _k in [_a["type"]] + _a["tags"]:
         ARTICLES["counts"][_k] = ARTICLES["counts"].get(_k, 0) + 1
 PAGES["articles"] = ("articles.html", "articles/", "articles")
+ARTICLE_BY_KEY = {"art_" + a["slug"]: a for a in ARTICLES["items"]}
 for _a in ARTICLES["items"]:
     PAGES["art_" + _a["slug"]] = ("article.html", "articles/%s/" % _a["slug"], "articles")
 CREDITS = {x["f"]: x for v in json.loads((ROOT / "src" / "content" / "product_images.json").read_text(encoding="utf-8")).values() for x in v}
@@ -226,25 +227,34 @@ def build():
         for key, (tpl, path, meta_key) in list(PAGES.items()) + [("404", ("404.html", "404.html", "notfound"))]:
             if key == "404" and L is not LANGUAGES[0]:
                 continue
+            if key in ARTICLE_BY_KEY and L["code"] not in ARTICLE_BY_KEY[key]:
+                continue
             rel = lang_prefix(L["code"]) + path            # e.g. "ms/about/"
             out_file = OUT / (rel if rel.endswith(".html") else rel + "index.html")
             depth = 0 if key == "404" else rel.count("/")
             root = "../" * depth if key != "404" else "/"
 
             def link(k, _L=L, _root=root):
-                return _root + lang_prefix(_L["code"]) + PAGES[k][1]
+                code = _L["code"]
+                if k in ARTICLE_BY_KEY and code not in ARTICLE_BY_KEY[k]:
+                    code = "en"
+                return _root + lang_prefix(code) + PAGES[k][1]
 
             def book_link(_link=link):
                 return LEADS["booking_url"] or (_link("contact") + "?interest=8")
 
             def lang_link(code, _key=key, _root=root):
                 p = PAGES.get(_key, ("", "", ""))[1]
+                if _key in ARTICLE_BY_KEY and code not in ARTICLE_BY_KEY[_key]:
+                    p = PAGES["articles"][1]
                 return _root + lang_prefix(code) + p
 
             canonical = SITE_URL + "/" + rel
             alternates = []
             if key in PAGES:
                 for A in LANGUAGES:
+                    if key in ARTICLE_BY_KEY and A["code"] not in ARTICLE_BY_KEY[key]:
+                        continue
                     alternates.append({"hreflang": A["hreflang"], "href": SITE_URL + "/" + lang_prefix(A["code"]) + path})
                 alternates.append({"hreflang": "x-default", "href": SITE_URL + "/" + path})
                 sitemap.append((canonical, alternates))
@@ -262,7 +272,7 @@ def build():
             art = None
             if key.startswith("art_"):
                 art = next(x for x in ARTICLES["items"] if "art_" + x["slug"] == key)
-                meta = {"title": "%s | UNA Envirotech" % art[L["code"]]["title"], "description": art[L["code"]]["description"]}
+                meta = {"title": art[L["code"]].get("seo_title", "%s | UNA Envirotech" % art[L["code"]]["title"]), "description": art[L["code"]]["description"]}
             wa_text = t["contact"]["f_intro"]
             html = env.get_template(tpl).render(
                 t=t, page=key, meta=meta, svc=svc, svc_ui=SERVICES["ui"], page_jsonld=page_jsonld(key, t, meta, canonical, L), proj=proj, proj_prev=proj_prev, proj_next=proj_next, art=art, arts=ARTICLES, credits=CREDITS,
