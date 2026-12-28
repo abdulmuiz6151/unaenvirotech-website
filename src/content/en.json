@@ -1718,6 +1718,41 @@
     "credit": "UNA EnviroUnity, including EnviroCheck, EnviroSense, EnviroValue and EnviroAssist, is the brainchild of Abdul Mu'iz Abu Bakar, Managing Director of UNA Envirotech, who conceived, designed and built the platform.",
     "credit_link": "Meet our leadership",
     "note": "UNA EnviroUnity is in development. Features, names and availability may change before launch. Demo screens use simulated data.",
-    "view_larger": "View larger"
+    "view_larger": "View larger",
+    "uf_title": "Our Unique Features",
+    "uf": [
+      [
+        "list",
+        "Modular, sized to your business",
+        "Start with Digital Foundation, grow to Retrofit & Connect or Integrated Monitoring."
+      ],
+      [
+        "chip",
+        "AI suggestions with EnviroAssist",
+        "EnviroAssist suggests corrective actions and drafts routine documents for your team."
+      ],
+      [
+        "shield-check",
+        "Verified by UNA engineers",
+        "System reports are reviewed and monitored by UNA engineers."
+      ],
+      [
+        "zap",
+        "Instant alerts to your staff",
+        "Warnings and emergencies go straight to your appointed staff, with suggested actions."
+      ],
+      [
+        "phone",
+        "View it anywhere",
+        "Works on desktop, laptop, tablet and mobile phone."
+      ],
+      [
+        "gear",
+        "Big savings: we retrofit what you have",
+        "We link your existing equipment and sensors to the system through an Internet of Things (IoT) gateway, so you save on new instruments."
+      ]
+    ],
+    "uf_hi": "Total integrated solution: from sensors to monitoring system, verified by UNA engineers.",
+    "dev_cap": "UNA EnviroUnity on desktop, laptop and iPad (demo, simulated data)"
   }
 }

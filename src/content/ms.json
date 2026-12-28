@@ -1718,6 +1718,41 @@
     "credit": "UNA EnviroUnity, termasuk EnviroCheck, EnviroSense, EnviroValue dan EnviroAssist, ialah cetusan idea Abdul Mu'iz Abu Bakar, Pengarah Urusan UNA Envirotech, yang mencipta konsep, mereka bentuk dan membina platform ini.",
     "credit_link": "Kenali kepimpinan kami",
     "note": "UNA EnviroUnity masih dalam pembangunan. Ciri, nama dan ketersediaan mungkin berubah sebelum pelancaran. Paparan demo menggunakan data simulasi.",
-    "view_larger": "Lihat lebih besar"
+    "view_larger": "Lihat lebih besar",
+    "uf_title": "Ciri Unik Kami",
+    "uf": [
+      [
+        "list",
+        "Modular, ikut saiz perniagaan anda",
+        "Mula dengan Digital Foundation, berkembang ke Retrofit & Connect atau Integrated Monitoring."
+      ],
+      [
+        "chip",
+        "Cadangan AI melalui EnviroAssist",
+        "EnviroAssist mencadangkan tindakan pembetulan dan mendraf dokumen rutin untuk pasukan anda."
+      ],
+      [
+        "shield-check",
+        "Disahkan oleh jurutera UNA",
+        "Laporan sistem disemak dan dipantau oleh jurutera UNA."
+      ],
+      [
+        "zap",
+        "Amaran segera kepada staf anda",
+        "Amaran dan kecemasan dihantar terus kepada staf yang dilantik, berserta cadangan tindakan."
+      ],
+      [
+        "phone",
+        "Boleh dilihat di mana-mana",
+        "Boleh digunakan pada desktop, laptop, tablet dan telefon bimbit."
+      ],
+      [
+        "gear",
+        "Jimat besar: kami retrofit peralatan sedia ada",
+        "Kami sambungkan peralatan dan sensor sedia ada anda ke sistem melalui gateway Internet of Things (IoT), jadi anda jimat kos instrumen baharu."
+      ]
+    ],
+    "uf_hi": "Penyelesaian bersepadu menyeluruh: dari sensor hingga sistem pemantauan, disahkan oleh jurutera UNA.",
+    "dev_cap": "UNA EnviroUnity pada desktop, laptop dan iPad (demo, data simulasi)"
   }
 }

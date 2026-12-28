@@ -16,13 +16,27 @@
         <a class="btn btn--outline" href="#screens">{{ e.btn_screens }} {{ icon('arrow')|safe }}</a>
       </div>
     </div>
-    <div class="eu-hero__media" aria-hidden="true">
-      <img class="eu-hero__desk" src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}command-centre-sm.webp" alt="" width="720" height="450">
-      <img class="eu-hero__phone" src="{{ root }}assets/img/envirounity/{{ 'en/' if t.lang == 'en' else '' }}phone.webp" alt="" width="390" height="844">
-    </div>
+    <figure class="eu-hero__media eu-devs-fig">
+      <div class="eu-devs" aria-hidden="true">
+        <div class="mon"><div class="scr"><img src="{{ root }}assets/img/envirounity/devices/eu-desk-{{ 'en' if t.lang == 'en' else 'ms' }}.webp" alt="" width="1100" height="688"></div><div class="stand"></div><div class="foot-s"></div></div>
+        <div class="lap"><div class="scr"><img src="{{ root }}assets/img/envirounity/devices/eu-lap-{{ 'en' if t.lang == 'en' else 'ms' }}.webp" alt="" width="760" height="475"></div><div class="base"></div></div>
+        <div class="tab"><div class="scr"><img src="{{ root }}assets/img/envirounity/devices/eu-ipad-{{ 'en' if t.lang == 'en' else 'ms' }}.webp" alt="" width="760" height="528"></div></div>
+      </div>
+      <figcaption>{{ e.dev_cap }}</figcaption>
+    </figure>
   </div>
   {{ wave() }}
 </section>
+<section class="eu-uf-wrap">
+  <div class="container">
+    <div class="eu-uf reveal">
+      <h2>{{ e.uf_title }}</h2>
+      <ul>{% for f in e.uf %}<li><span class="eu-uf__ic">{{ icon(f[0])|safe }}</span><span><b>{{ f[1] }}</b><small>{{ f[2] }}</small></span></li>{% endfor %}</ul>
+      <p class="eu-uf__hi">{{ icon('shield-check')|safe }}<span>{{ e.uf_hi }}</span></p>
+    </div>
+  </div>
+</section>
+
 
 <section class="section">
   <div class="container">
