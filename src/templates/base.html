@@ -36,6 +36,8 @@
 {% if analytics.gsc_verify %}<meta name="google-site-verification" content="{{ analytics.gsc_verify }}">{% endif %}
 {% if analytics.cf_beacon %}<!-- Cloudflare Web Analytics: cookieless visitor count and referrer, used for the daily visitor report -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics.cf_beacon }}"}'></script>{% endif %}
+<!-- UTM landing counter (daily totals only, no personal data) -->
+{% raw %}<script>(function(){try{var q=new URLSearchParams(location.search),s=q.get('utm_source');if(!s||sessionStorage.getItem('utm_hit'))return;sessionStorage.setItem('utm_hit','1');var d=JSON.stringify({s:s,m:q.get('utm_medium'),c:q.get('utm_campaign'),t:q.get('utm_content'),p:location.pathname});fetch('https://site-utm.abdulmuiz6151.workers.dev/hit',{method:'POST',body:d,keepalive:true,mode:'cors'}).catch(function(){});}catch(e){}})();</script>{% endraw %}
 </head>
 <body class="v2 page-{{ page }}">
 <a class="skip" href="#main">{{ t.ui.skip }}</a>
