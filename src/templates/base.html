@@ -34,6 +34,8 @@
 {% if page_jsonld %}{% for j in page_jsonld %}<script type="application/ld+json">{{ j|tojson }}</script>
 {% endfor %}{% endif %}
 {% if analytics.gsc_verify %}<meta name="google-site-verification" content="{{ analytics.gsc_verify }}">{% endif %}
+{% if analytics.cf_beacon %}<!-- Cloudflare Web Analytics: cookieless visitor count and referrer, used for the daily visitor report -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics.cf_beacon }}"}'></script>{% endif %}
 </head>
 <body class="v2 page-{{ page }}">
 <a class="skip" href="#main">{{ t.ui.skip }}</a>

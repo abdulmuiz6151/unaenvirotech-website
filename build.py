@@ -93,6 +93,7 @@ LEADS = {
 ANALYTICS = {
     "ga4": "G-B886ZVJPKK", # Google Analytics 4 Measurement ID, e.g. "G-XXXXXXXXXX"
     "clarity": "zx0jfrbg8u", # Microsoft Clarity project ID, e.g. "abcd1234ef"
+    "cf_beacon": "0586c7cfb7994a2d95e6c29fdff2825f", # Cloudflare Web Analytics token (cookieless, no consent needed), site www.unaenvirotech.com
     "gsc_verify": "XAFznvb2sfrw3RnNLbKeq3vezl-ZtK__FZK47_BOpCs", # Google Search Console HTML-tag verification code (content="...")
 }
 
