@@ -893,7 +893,8 @@ html.pj-lock { overflow: hidden; }
 .art-flow__n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--g1), #0D5C33); color: #fff; font-weight: 700; margin-bottom: 8px; }
 .art-flow b { display: block; color: var(--navy-deep); margin-bottom: 4px; }
 .art-flow p { margin: 0; font-size: .9rem; line-height: 1.55; }
-.art-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 1.2rem 0; }
+.art-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 1.2rem 0; }
+@media (max-width: 480px) { .art-gallery { grid-template-columns: 1fr 1fr; } .art-gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1; } .art-gallery figure:last-child:nth-child(odd) img { aspect-ratio: 16 / 9; } }
 .art-gallery figure { margin: 0; }
 .art-gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; box-shadow: var(--sh-1); }
 .art-gallery figcaption { margin-top: 6px; font-size: .8rem; color: var(--muted); line-height: 1.4; }
