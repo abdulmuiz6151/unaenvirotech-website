@@ -886,3 +886,22 @@ html.pj-lock { overflow: hidden; }
 .art-related li { padding: 10px 0; border-bottom: 1px solid #E3EAF0; }
 .art-related svg { width: 16px; height: 16px; vertical-align: middle; }
 @media (max-width: 550px) { .art-brochure .btn { width: 100%; margin-left: 0; justify-content: center; } }
+
+/* Article: workflow steps, photo gallery, project cards (research showcase) */
+.art-flow { list-style: none; padding: 0; margin: 1.4rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; counter-reset: none; }
+.art-flow li { position: relative; margin: 0; padding: 18px 16px 14px; border-radius: 16px; background: linear-gradient(160deg, #EAF5EE, #fff); border: 1px solid #D6EADB; }
+.art-flow__n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--g1), #0D5C33); color: #fff; font-weight: 700; margin-bottom: 8px; }
+.art-flow b { display: block; color: var(--navy-deep); margin-bottom: 4px; }
+.art-flow p { margin: 0; font-size: .9rem; line-height: 1.55; }
+.art-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 1.2rem 0; }
+.art-gallery figure { margin: 0; }
+.art-gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; box-shadow: var(--sh-1); }
+.art-gallery figcaption { margin-top: 6px; font-size: .8rem; color: var(--muted); line-height: 1.4; }
+.art-proj { display: flex; gap: 14px; margin: 1rem 0; padding: 16px 18px; border-radius: 16px; border: 1px solid #D6EADB; border-left: 4px solid var(--g1); background: #fff; }
+.art-proj__code { flex: none; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: var(--navy-deep); color: #fff; font-weight: 700; font-size: .82rem; }
+.art-proj h3 { margin: 0 0 2px; }
+.art-proj__meta { margin: 0 0 6px; font-size: .84rem; color: var(--muted); }
+.art-proj p { margin: 0 0 6px; }
+.art-proj ul { margin: 4px 0 8px; }
+.art-proj a { font-weight: 600; font-size: .9rem; }
+@media (max-width: 520px) { .art-proj { flex-direction: column; gap: 8px; } }
