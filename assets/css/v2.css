@@ -3,7 +3,7 @@
    with a script accent, imagery fades into white instead of sitting in hard boxes. */
 
 .v2 {
-  --g1: #078C45; --g2: #0B8A43; --gf: #39A935; --gdeep: #0A4A2A; --gink: #06331D;
+  --g1: #067A3B; --g2: #0B8A43; --gf: #39A935; --gdeep: #0A4A2A; --gink: #06331D;
   --n1: #0B2F73; --n2: #082C63; --nink: #061E45; --b1: #0A43A8; --cy: #0096C7;
   --soft: #F3F8F5; --soft-b: #EEF4FB;
   --script: "Great Vibes", "Dancing Script", cursive;
@@ -743,8 +743,8 @@ html.pj-lock { overflow: hidden; }
 .hj__item--4 a { border-top-color: var(--n1); background: linear-gradient(160deg, #0B2F73 0%, #082C63 60%, #06331D 100%); color: #fff; }
 .hj__item a:hover { transform: translateY(-4px); box-shadow: var(--sh-2); }
 .hj__item:not(:last-child) a::after { content: ""; position: absolute; top: 50%; right: -16px; width: 12px; height: 12px; border-top: 2px solid #B7C6D6; border-right: 2px solid #B7C6D6; transform: translateY(-50%) rotate(45deg); }
-.hj__num { position: absolute; top: 18px; right: 22px; font-weight: 800; font-size: 1.6rem; color: rgba(11, 47, 115, .12); }
-.hj__item--4 .hj__num { color: rgba(255, 255, 255, .18); }
+.hj__num { position: absolute; top: 18px; right: 22px; font-weight: 800; font-size: 1.6rem; color: #66758F; }
+.hj__item--4 .hj__num { color: rgba(255, 255, 255, .85); }
 .hj__ico { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; margin-bottom: 16px; color: #fff; background: linear-gradient(135deg, var(--gf), var(--g1)); }
 .hj__item--2 .hj__ico { background: linear-gradient(135deg, var(--cy), var(--b1)); }
 .hj__item--3 .hj__ico { background: linear-gradient(135deg, var(--b1), var(--n2)); }

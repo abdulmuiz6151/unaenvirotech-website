@@ -44,7 +44,11 @@
     </div>
   </div>
   <div class="container" style="margin-top:32px">
-    <iframe class="map" title="{{ c.map_title }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lorong+Sena+Jaya+1,+Taman+Sena+Jaya,+13200+Kepala+Batas,+Pulau+Pinang&output=embed"></iframe>
+    <div class="map map-ask" id="map" data-title="{{ c.map_title }}" data-src="https://www.google.com/maps?q=Lorong+Sena+Jaya+1,+Taman+Sena+Jaya,+13200+Kepala+Batas,+Pulau+Pinang&amp;output=embed">
+      <p>{{ c.map_ask }}</p>
+      <div class="btn-row"><button type="button" class="btn btn--green" data-map-load>{{ c.map_show }}</button>
+      <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Lorong+Sena+Jaya+1,+Taman+Sena+Jaya,+13200+Kepala+Batas,+Pulau+Pinang" target="_blank" rel="noopener">{{ c.map_open }}</a></div>
+    </div>
   </div>
 </section>
 {% endblock %}

@@ -5,6 +5,7 @@
 {{ page_hero(s.h1, s.lead, t.nav.solutions, 'ph-plant') }}
 
 <section class="section">
+  <h2 class="sr-only">{{ t.nav.solutions }}</h2>
   <div class="container grid g-3">
     {% for sv in s.services %}
     <article class="tcard reveal" id="s{{ loop.index }}">

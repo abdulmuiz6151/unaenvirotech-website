@@ -123,7 +123,7 @@
 (function () {
   var KEY = 'una_cookie_consent';
   var banner = document.getElementById('cookie-banner');
-  var loaded = false;
+  var loaded = false, opener = null;
   window.unaTrack = function (name, params) {
     if (window.gtag) window.gtag('event', name, params || {});
     if (window.clarity) window.clarity('event', name);
@@ -160,12 +160,13 @@
         var v = b.getAttribute('data-consent');
         var was = get();
         set(v); banner.hidden = true;
+        if (opener) { opener.focus(); opener = null; }
         if (v === 'granted') load();
         else if (was === 'granted' && loaded) location.reload(); // stop tools already running
       });
     });
     document.querySelectorAll('[data-cookie-settings]').forEach(function (b) {
-      b.addEventListener('click', function () { banner.hidden = false; });
+      b.addEventListener('click', function () { opener = b; banner.hidden = false; banner.querySelector('[data-consent]').focus(); });
     });
   }
 
@@ -249,6 +250,17 @@
   }
 })();
 
+// Map on the contact page: Google Maps loads only when the visitor asks for it.
+(function () {
+  var box = document.getElementById('map');
+  if (!box) return;
+  box.querySelector('[data-map-load]').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.className = 'map'; f.title = box.getAttribute('data-title'); f.referrerPolicy = 'no-referrer-when-downgrade'; f.src = box.getAttribute('data-src'); f.tabIndex = 0;
+    box.replaceWith(f); f.focus();
+  });
+})();
+
 // Lead capture: saves form submissions to the Google Sheet behind the Apps Script endpoint (set in build.py LEADS).
 (function () {
   var t0 = Date.now();
@@ -288,7 +300,7 @@
       if (v < 2) gaps.push(meta.questions[i]);
     });
     var err = document.getElementById('sc-error');
-    if (missing) { err.hidden = false; var first = sc.querySelector('.sc-q.missing'); if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+    if (missing) { err.hidden = false; var first = sc.querySelector('.sc-q.missing'); if (first) { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); first.querySelector('input').focus({ preventScroll: true }); } return; }
     err.hidden = true;
     var b = total >= 16 ? 2 : total >= 10 ? 1 : 0;
     state = { score: total, band: meta.bands[b][0], bandCode: ['higher_risk', 'some_gaps', 'good'][b], answers: ans.join(' ') };

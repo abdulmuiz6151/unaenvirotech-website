@@ -15,6 +15,7 @@
 <section class="pj-page">
   <div class="container">
     <div class="pj-page__box" data-project="{{ p.code }}" data-cat="{{ p.cat }}">
+      <h2 class="sr-only">{{ t.ui.proj_details }}</h2>
       {{ proj_detail(p) }}
       <div class="pj-modal__cta">
         <p><b>{{ t.v2.cta_title }}</b> {{ t.v2.cta_text }}</p>
