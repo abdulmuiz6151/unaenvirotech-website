@@ -22,3 +22,10 @@ Copy `src/content/en.json` to `zh.json` or `ta.json`, translate, then uncomment 
 
 ## Never publish
 Prices (Package A levels are quoted on request), client names per project, internal pricing, financials, risk analysis, bank details, IC numbers, personal phone numbers/emails, share capital.
+
+## Privacy, data deletion and accessibility (2 Jan 2027)
+- The privacy notice (`src/content/en.json` and `ms.json`, key `privacy`) lists every outside service. Add a service to both languages and change `updated` before it goes live.
+- Google Analytics, Clarity and the contact-page map load only after the visitor agrees or asks. Test with the Network tab open and "Reject" pressed.
+- Delete one person's data: `Privacy` menu in the leads Google Sheet (from `tools/leads-apps-script.gs`, steps 5 and 6), then Gmail, Calendar and UEMS. Reply within 21 days.
+- Brand green for text is `#067A3B` (the older `#078C45` is too light for small text). WhatsApp buttons use `#0B7A3B`.
+- Headings go h1, h2, h3 without skipping. Every field has a label. Every image has `alt` in the page's language.
